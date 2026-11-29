@@ -186,6 +186,12 @@ summary:focus-visible {
   gap: clamp(var(--space-4), 2.4vw, var(--space-7));
 }
 
+.library-article-card {
+  height: 100%;
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(48, 38, 41, 0.08);
+}
+
 .library-category-card {
   min-height: 210px;
   border-color: var(--color-border);
@@ -273,6 +279,100 @@ summary:focus-visible {
   margin-top: var(--space-2);
   color: var(--color-text-muted);
   font-size: var(--text-caption);
+}
+
+.content-subcategories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-primary);
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+  overflow-wrap: anywhere;
+}
+
+.library-article-browser__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.library-article-browser__field {
+  display: grid;
+  gap: var(--space-2);
+  width: min(100%, 360px);
+  min-width: 0;
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+}
+
+.library-article-browser__field select {
+  width: 100%;
+  min-width: 0;
+}
+
+.library-article-browser__filters--general {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.library-article-browser__filters--general .library-article-browser__field {
+  width: 100%;
+}
+
+.library-article-browser__filters--general .control {
+  font-size: var(--text-small);
+}
+
+.library-article-browser__field--search {
+  grid-column: 1 / -1;
+}
+
+.library-article-browser__filters--general > button {
+  justify-self: start;
+}
+
+@media (min-width: 720px) {
+  .library-article-browser__filters--general {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .library-article-browser__filters--general {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.library-article-browser__count {
+  margin-bottom: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+.library-general-action {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
+.library-general-action p {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+.library-general-action .btn {
+  min-height: var(--control-lg);
+  max-width: 100%;
+  padding-inline: var(--space-6);
+  border-radius: 999px;
+  text-align: center;
 }
 
 .scientific-article__container {
@@ -816,13 +916,33 @@ summary:focus-visible {
 
 .category-filter {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
   gap: var(--space-2);
   margin-bottom: var(--space-4);
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding: var(--space-2);
+  scroll-padding-inline: var(--space-2);
+  scrollbar-width: none;
+}
+
+.category-filter::-webkit-scrollbar {
+  display: none;
+}
+
+.category-filter > :first-child {
+  margin-inline-start: auto;
+}
+
+.category-filter > :last-child {
+  margin-inline-end: auto;
 }
 
 .category-filter__button {
+  flex-shrink: 0;
+  white-space: nowrap;
   min-height: var(--control-md);
   padding: var(--space-2) var(--space-4);
   border: 1px solid var(--color-border-warm);
@@ -834,6 +954,13 @@ summary:focus-visible {
   font-weight: var(--weight-semibold);
 }
 
+.category-filter .category-filter__button {
+  height: var(--control-sm);
+  min-height: var(--control-sm);
+  padding-block: 0;
+  font-size: 11px;
+}
+
 .category-filter__button[aria-pressed="true"] {
   border-color: var(--color-primary);
   background: var(--color-primary);
@@ -842,13 +969,6 @@ summary:focus-visible {
 
 .category-filter__button:hover:not([aria-pressed="true"]) {
   background: var(--color-highlight);
-}
-
-.catalog-browser__count {
-  margin-bottom: var(--space-4);
-  color: var(--color-text-muted);
-  font-size: var(--text-small);
-  text-align: center;
 }
 
 .catalog-browser__empty {
@@ -932,7 +1052,7 @@ summary:focus-visible {
 }
 
 .product-detail__short-description {
-  color: var(--color-primary);
+  color: var(--color-brand-olive);
   font-size: clamp(1.1rem, 2.2vw, 1.35rem);
   font-weight: var(--weight-semibold);
 }
@@ -947,8 +1067,19 @@ summary:focus-visible {
 .product-highlights h2,
 .product-sample h2 {
   margin-bottom: var(--space-3);
-  color: var(--color-primary);
   font-size: var(--text-h4);
+}
+
+.product-highlights h2 {
+  color: var(--color-brand-olive);
+}
+
+.product-sample h2 {
+  color: var(--color-primary);
+}
+
+.product-detail__content > .btn {
+  border-radius: 999px;
 }
 
 .product-highlights ul {

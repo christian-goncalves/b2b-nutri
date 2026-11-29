@@ -1,0 +1,61 @@
+
+> b2b-nutris-web@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 40ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1461ms
+  Running TypeScript ...
+  Finished TypeScript in 4.6s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/43) ...
+  Generating static pages using 7 workers (10/43) 
+  Generating static pages using 7 workers (21/43) 
+  Generating static pages using 7 workers (32/43) 
+✓ Generating static pages using 7 workers (43/43) in 1522ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/contato
+├ ƒ /api/jobs/anonymize-resolved-contacts
+├ ƒ /api/newsletter
+├ ƒ /api/newsletter/unsubscribe
+├ ○ /biblioteca
+├   /biblioteca/[slug]
+│ ├ ● /biblioteca/comportamento-alimentar
+│ ├ ● /biblioteca/nutrientes-e-metabolismo
+│ ├ ● /biblioteca/suplementacao-nutricional
+│ └ ● [+3 more paths]
+├   /biblioteca/artigos/[slug]
+│ ├ ● /biblioteca/artigos/vitamina-b1-sinais-deficiencia-fatores-risco
+│ ├ ● /biblioteca/artigos/como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica
+│ ├ ● /biblioteca/artigos/creatina-quando-considerar-suplementacao
+│ └ ● [+5 more paths]
+├ ○ /ebooks
+├   /ebooks/[slug]
+│ ├ ● /ebooks/antes-da-consulta
+│ ├ ● /ebooks/o-olhar-comportamental-na-consulta-nutricional
+│ ├ ● /ebooks/por-tras-do-comportamento-alimentar
+│ └ ● [+4 more paths]
+├   /ebooks/[slug]/amostra
+│ ├ ● /ebooks/antes-da-consulta/amostra
+│ ├ ● /ebooks/o-olhar-comportamental-na-consulta-nutricional/amostra
+│ ├ ● /ebooks/por-tras-do-comportamento-alimentar/amostra
+│ └ ● [+4 more paths]
+├ ○ /icon.png
+├ ○ /opengraph-image
+├ ○ /privacidade
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+└ ○ /termos
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

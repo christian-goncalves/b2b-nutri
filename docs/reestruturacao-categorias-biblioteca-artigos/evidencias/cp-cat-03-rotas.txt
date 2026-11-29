@@ -1,0 +1,44 @@
+{
+  "routes": 75,
+  "filters": 18,
+  "redirects": [
+    {
+      "source": "/biblioteca/micronutrientes",
+      "destination": "/biblioteca/nutrientes-e-metabolismo",
+      "status": 308,
+      "destinationStatus": 200
+    },
+    {
+      "source": "/biblioteca/suplementacao",
+      "destination": "/biblioteca/suplementacao-nutricional",
+      "status": 308,
+      "destinationStatus": 200
+    },
+    {
+      "source": "/biblioteca/pratica-clinica",
+      "destination": "/biblioteca/pratica-e-raciocinio-clinico",
+      "status": 308,
+      "destinationStatus": 200
+    }
+  ],
+  "samples": 7,
+  "notFound": [
+    {
+      "route": "/biblioteca/artigos/nao-existe",
+      "status": 404
+    },
+    {
+      "route": "/ebooks/nao-existe",
+      "status": 404
+    },
+    {
+      "route": "/biblioteca/nao-existe",
+      "status": 404
+    },
+    {
+      "route": "/biblioteca/artigos/library-article-fake",
+      "status": 404
+    }
+  ],
+  "errors": []
+}

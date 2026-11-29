@@ -1,4 +1,5 @@
 import type { StaticImageData } from "next/image";
+import type { ContentClassification } from "@/data/content-taxonomy";
 
 export type EbookCoverCollection =
   | "Comportamento Alimentar"
@@ -11,7 +12,8 @@ export type HomeBook = {
   slug: string;
   title: string;
   heroTitle?: string;
-  category: string;
+  category: ContentClassification["category"];
+  subcategories: ContentClassification["subcategories"];
   description: string;
   heroDescription?: string;
   longDescription: string;

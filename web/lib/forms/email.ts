@@ -12,7 +12,7 @@ type SubmissionEmailResult = {
 
 let transporter: Transporter | undefined;
 
-function smtpTransport(): Transporter {
+export function smtpTransport(): Transporter {
   if (transporter) return transporter;
   const user = process.env.LARK_SMTP_USER;
   const password = process.env.LARK_SMTP_PASSWORD;

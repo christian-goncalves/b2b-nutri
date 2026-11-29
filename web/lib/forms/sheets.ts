@@ -1,6 +1,6 @@
 import { createSign } from "node:crypto";
 
-export type SheetName = "Newsletter" | "Contato";
+export type SheetName = "Newsletter" | "Contato" | "Guia Antes da Consulta" | "Guia Estado";
 type Fetch = typeof fetch;
 
 export interface SheetsConfig {
@@ -52,6 +52,22 @@ export class Sheets {
     const data: unknown = await response.json();
     if (!data || typeof data !== "object" || !("values" in data) || !Array.isArray(data.values) || !Array.isArray(data.values[0])) throw new Error("Google Sheets headers do not match");
     return data.values[0].map((value: unknown) => typeof value === "string" ? value : "");
+  }
+
+  async readValues(range: string): Promise<string[][]> {
+    const response = await this.call(range);
+    const data = await response.json();
+    if (!data || (data.values !== undefined && !Array.isArray(data.values))) throw new Error("Invalid Google Sheets response");
+    return (data.values || []).map((row: unknown) => {
+      if (!Array.isArray(row)) throw new Error("Invalid Google Sheets row");
+      return row.map(value => String(value ?? ""));
+    });
+  }
+
+  async updateValues(range: string, values: string[]): Promise<void> {
+    const response = await this.call(range, { method: "PUT", body: JSON.stringify({ majorDimension: "ROWS", values: [values] }) }, "?valueInputOption=RAW");
+    const data = await response.json();
+    if (data?.updatedRows !== 1 || data?.updatedCells !== values.length) throw new Error("Google Sheets update not confirmed");
   }
 
   async writeContactResolutionHeader(): Promise<void> {

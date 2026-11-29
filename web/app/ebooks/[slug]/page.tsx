@@ -1,3 +1,5 @@
+import { ContentSubcategories } from "@/components/content-subcategories";
+import { getContentCategory } from "@/data/content-taxonomy";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -73,7 +75,8 @@ export default async function EbookDetailPage({ params }: EbookPageProps) {
               />
             </div>
             <div className="product-detail__content">
-              <p className="section-heading__eyebrow">{ebook.category}</p>
+              <p className="section-heading__eyebrow">{getContentCategory(ebook.category).name}</p>
+              <ContentSubcategories category={ebook.category} subcategories={ebook.subcategories} />
               {ebook.collection && <p className="product-detail__collection">{ebook.collection}</p>}
               <h1>{ebook.title}</h1>
               <p className="product-detail__short-description">{ebook.description}</p>

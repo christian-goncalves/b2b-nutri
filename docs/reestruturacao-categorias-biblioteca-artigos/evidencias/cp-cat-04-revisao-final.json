@@ -1,0 +1,40 @@
+{
+  "changedByThisTask": [
+    ".agents/skills/b2b-criar-artigo/SKILL.md",
+    ".agents/skills/b2b-publicar-artigo/SKILL.md",
+    "docs/reestruturacao-categorias-biblioteca-artigos/README.md",
+    "docs/reestruturacao-categorias-biblioteca-artigos/escopo-aprovado.md",
+    "docs/reestruturacao-categorias-biblioteca-artigos/plano-de-acao.md",
+    "editorial/README.md"
+  ],
+  "unchangedCount": 451,
+  "absencesPreserved": 44,
+  "concurrentOutsideScope": [
+    {
+      "path": "docs/analise-diagnostico/captacao-confirmacao-email-entrega-guia.md",
+      "before": {
+        "sha256": "a63f6da494f012c04f29cab4ce9c9762198adce324be6e7236ed2630bbd47f2a"
+      },
+      "after": {
+        "sha256": "09d41e4f10579a4620d9355b515ffa8685f24895f081d86b4d11d0b8634b1d52"
+      }
+    },
+    {
+      "path": "docs/especificacao-fluxo-guia-email.md",
+      "before": {
+        "sha256": "bc4c01066e1d0aa3f3c5f3475fa6125198c0c8e0a4969f0b7d1ebda3fda1065a"
+      },
+      "after": {
+        "sha256": "7657012b2a4ba0b1c396c2334b12d6dca38b290487154d0c09e80ed1aa323966"
+      }
+    }
+  ],
+  "newFilesOutsideEvidence": [
+    {
+      "path": "docs/analise-diagnostico/marca-dagua-rastreamento-pdf-guia.md",
+      "sha256": "50bdb5765772a8b3add7c3c77285ffe1a6283513774b8b4ced94e5fe27a74dc8"
+    }
+  ],
+  "stagedDiffEmpty": true,
+  "brokenLinks": []
+}

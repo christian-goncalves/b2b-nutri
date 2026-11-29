@@ -2,15 +2,16 @@
 
 import { useMemo, useState } from "react";
 import { BookCard } from "@/components/book-card";
+import { getContentCategory, type ContentCategoryId } from "@/data/content-taxonomy";
 import type { HomeBook } from "@/types/home-book";
 
 type EbookCatalogProps = {
   books: HomeBook[];
-  categories: string[];
+  categories: ContentCategoryId[];
 };
 
 export function EbookCatalog({ books, categories }: EbookCatalogProps) {
-  const [selectedCategory, setSelectedCategory] = useState("Todos");
+  const [selectedCategory, setSelectedCategory] = useState<ContentCategoryId | "Todos">("Todos");
   const visibleBooks = useMemo(
     () => selectedCategory === "Todos" ? books : books.filter((book) => book.category === selectedCategory),
     [books, selectedCategory],
@@ -19,21 +20,19 @@ export function EbookCatalog({ books, categories }: EbookCatalogProps) {
   return (
     <div className="catalog-browser">
       <div className="category-filter" role="group" aria-label="Filtrar e-books por categoria">
-        {["Todos", ...categories].map((category) => (
+        {["Todos" as const, ...categories].map((category) => (
           <button
             key={category}
             className="category-filter__button"
             type="button"
             aria-pressed={selectedCategory === category}
             onClick={() => setSelectedCategory(category)}
+            onFocus={(event) => event.currentTarget.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "instant" })}
           >
-            {category}
+            {category === "Todos" ? "Todos" : getContentCategory(category).name}
           </button>
         ))}
       </div>
-      <p className="catalog-browser__count" role="status" aria-live="polite">
-        {visibleBooks.length} {visibleBooks.length === 1 ? "material" : "materiais"}
-      </p>
       {visibleBooks.length > 0 ? (
         <div className="book-grid">
           {visibleBooks.map((book) => <BookCard key={book.id} book={book} headingLevel="h2" />)}

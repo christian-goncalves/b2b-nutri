@@ -1,44 +1,29 @@
 import Link from "next/link";
-import { getLibraryCategory } from "@/data/library/categories";
-import type { ScientificArticle } from "@/types/scientific-article";
-
-type LibraryArticleCardProps =
-  | { article: ScientificArticle; demonstration?: never }
-  | {
-      article?: never;
-      demonstration: {
-        title: string;
-        summary: string;
-        categorySlug: ScientificArticle["primaryCategory"];
-      };
-    };
+import { ContentSubcategories } from "@/components/content-subcategories";
+import { getContentCategory } from "@/data/content-taxonomy";
+import type { ScientificArticlePresentation } from "@/types/scientific-article";
 
 function formatDate(date: string) {
   return new Intl.DateTimeFormat("pt-BR", { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
 }
 
-export function LibraryArticleCard({ article, demonstration }: LibraryArticleCardProps) {
-  const title = article ? article.title : demonstration.title;
-  const summary = article ? article.summary : demonstration.summary;
-  const category = getLibraryCategory(article ? article.primaryCategory : demonstration.categorySlug);
-  const articlePath = article ? `/biblioteca/artigos/${article.slug}` : undefined;
+export function LibraryArticleCard({ article }: { article: ScientificArticlePresentation }) {
+  const category = getContentCategory(article.primaryCategory);
+  const articlePath = `/biblioteca/artigos/${article.slug}`;
 
   return (
     <article className="card library-article-card">
       <div className="card__body">
-        {category && <p className="card__eyebrow">{category.title}</p>}
+        <p className="card__eyebrow">{category.name}</p>
+        <ContentSubcategories category={article.primaryCategory} subcategories={article.subcategories} />
         <h2 className="card__title">
-          {articlePath ? <Link href={articlePath}>{title}</Link> : title}
+          <Link href={articlePath}>{article.title}</Link>
         </h2>
-        <p className="card__desc">{summary}</p>
-        {article && (
-          <p className="library-article-card__meta">
-            Atualizado em <time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time>
-          </p>
-        )}
-        <p className="card__action">
-          {articlePath ? <Link href={articlePath}>Ler artigo</Link> : <span aria-disabled="true">Ler artigo</span>}
+        <p className="card__desc">{article.summary}</p>
+        <p className="library-article-card__meta">
+          Atualizado em <time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time>
         </p>
+        <p className="card__action"><Link href={articlePath}>Ler artigo</Link></p>
       </div>
     </article>
   );

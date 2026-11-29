@@ -175,7 +175,7 @@ export default function HomePage() {
             <div className="home-problem__cover home-problem__cover--front">
               <Image src="/images/books/03-da-escuta-a-conduta.png" alt="Capa de Da Escuta à Conduta, um material da biblioteca B2B Nutris." width={800} height={1100} sizes="(max-width: 720px) 42vw, 21vw" />
             </div>
-            <figcaption id="problem-visual-caption">Materiais e anotações espalhados tornam a consulta mais difícil.</figcaption>
+            <figcaption id="problem-visual-caption"></figcaption>
           </figure>
         </div>
       </section>
@@ -258,7 +258,7 @@ export default function HomePage() {
             </details>
             <details className="home-faq__item">
               <summary>Como funciona o guia Antes da Consulta?</summary>
-              <p>O fluxo previsto é informar o e-mail, confirmar o endereço e receber o material. A captação e a entrega ainda não estão operacionais; não há confirmação ou envio nesta prévia.</p>
+              <p>Informe seu e-mail, marque a autorização e confirme o endereço pela mensagem recebida. Depois da confirmação, outra mensagem traz o link do guia, com até três downloads em sete dias e sem necessidade de criar conta.</p>
             </details>
           </div>
         </div>

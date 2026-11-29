@@ -1,0 +1,24 @@
+{
+  "filters": 21,
+  "articles": 24,
+  "products": 21,
+  "keyboard": 12,
+  "layout": [
+    {
+      "width": 390,
+      "multipleSubcategories": "temporary DOM only",
+      "noOverflow": true
+    },
+    {
+      "width": 768,
+      "multipleSubcategories": "temporary DOM only",
+      "noOverflow": true
+    },
+    {
+      "width": 1440,
+      "multipleSubcategories": "temporary DOM only",
+      "noOverflow": true
+    }
+  ],
+  "errors": []
+}

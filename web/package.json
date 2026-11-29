@@ -6,15 +6,18 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "test:library": "node tests/run-library.cjs",
     "test:forms": "node tests/run-forms.cjs",
     "test:forms:integration": "node tests/run-forms-integration.cjs",
     "test:forms:providers": "node tests/run-forms-providers-integration.cjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:guide": "node tests/run-guide.cjs"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
     "@next/mdx": "^16.4.6",
+    "@vercel/blob": "2.9.0",
     "next": "16.4.6",
     "nodemailer": "^10.6.0",
     "react": "19.2.3",
@@ -26,5 +29,8 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "typescript": "^5.9.0"
+  },
+  "overrides": {
+    "zod": "4.6.6"
   }
 }

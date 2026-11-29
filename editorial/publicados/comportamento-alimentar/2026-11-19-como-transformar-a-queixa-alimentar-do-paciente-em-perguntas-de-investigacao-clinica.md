@@ -1,3 +1,10 @@
+export const editorial = {
+  "category": "comportamento-alimentar",
+  "subcategories": [
+    "aplicacao-clinica"
+  ]
+};
+
 # Como transformar a queixa alimentar do paciente em perguntas de investigação clínica
 
 **Resumo:** A queixa alimentar é um ponto de partida, não uma conclusão. Perguntas abertas sobre rotina, padrões, fatores associados e dificuldades ajudam o nutricionista a compreender o contexto, levantar hipóteses e combinar próximos passos possíveis para aquele paciente.
@@ -12,7 +19,7 @@ Faça uma pergunta por vez e use as respostas e as palavras do paciente para dec
 
 Explore tentativas anteriores, expectativas, restrições, rotina e barreiras práticas. Pergunte: “O que costuma ficar mais difícil nos dias em que você tenta seguir o plano?”
 
-### “À noite perco o controle.”
+### “A noite perco o controle.”
 
 Investigue a alimentação ao longo do dia, possíveis períodos longos sem comer, fome, sono, contexto e características dos episódios. Pergunte: “O que costuma acontecer antes desses momentos? Como você se sente durante e depois?”
 

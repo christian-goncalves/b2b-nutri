@@ -1,0 +1,111 @@
+{
+  "temporaryRoot": "/tmp/cp-cat-04-oeYcV2",
+  "parser": "@mdx-js/mdx evaluateSync, format mdx",
+  "invalid": [
+    {
+      "name": "export ausente",
+      "rejected": true
+    },
+    {
+      "name": "categoria desconhecida",
+      "rejected": true
+    },
+    {
+      "name": "lista vazia",
+      "rejected": true
+    },
+    {
+      "name": "repetição",
+      "rejected": true
+    },
+    {
+      "name": "subcategoria de outro pai",
+      "rejected": true
+    },
+    {
+      "name": "divergência pasta/export",
+      "rejected": true
+    }
+  ],
+  "products": [
+    {
+      "slug": "",
+      "rejected": true
+    },
+    {
+      "slug": "produto-inexistente",
+      "rejected": true
+    },
+    {
+      "slug": "produto-nao-publicado",
+      "rejected": true
+    },
+    {
+      "slug": "guia-visual-das-vitaminas",
+      "accepted": true,
+      "editorialAffinity": "revisão de conteúdo exigida pela skill; não automatizada"
+    }
+  ],
+  "moves": [
+    {
+      "from": "/tmp/cp-cat-04-oeYcV2/editorial/pendentes/nutrientes-e-metabolismo/vitamina-b1-sinais-deficiencia-fatores-risco.md",
+      "to": "/tmp/cp-cat-04-oeYcV2/editorial/publicados/nutrientes-e-metabolismo/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md",
+      "sha256": "52d84512289a65eda0638ed74727e427f8b7b07ccb8f20ef07460a557976ca92",
+      "classificationPreserved": true
+    }
+  ],
+  "batch": [
+    {
+      "slug": "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "status": "pendente recuperado",
+      "reason": "Falha individual injetada após movimentação",
+      "registryRecovered": true,
+      "sha256": "7236e68dfc5f331df03912024f64531cb71bc57cec0563d69b08516baba16cc8"
+    },
+    {
+      "slug": "vitamina-b1-sinais-deficiencia-fatores-risco",
+      "status": "concluído no sandbox",
+      "sha256": "52d84512289a65eda0638ed74727e427f8b7b07ccb8f20ef07460a557976ca92"
+    }
+  ],
+  "original": {
+    "path": "editorial/publicados/nutrientes-e-metabolismo/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md",
+    "sha256": "52d84512289a65eda0638ed74727e427f8b7b07ccb8f20ef07460a557976ca92",
+    "id": "vitamina-b1-sinais-deficiencia-fatores-risco",
+    "slug": "vitamina-b1-sinais-deficiencia-fatores-risco",
+    "bodySha256": "52012f29c2edb30efa5b2c6fe6b940580b185a4dcf2da0a225adbf1d501813d5"
+  },
+  "lateExcluded": true,
+  "sharedFailure": "Could not parse import/exports with acorn",
+  "sharedBlock": {
+    "attempted": 0,
+    "stopped": true
+  },
+  "realRegistryCount": 8,
+  "realSourcesPreserved": true,
+  "seo": [
+    {
+      "mode": "local",
+      "canonical": "http://localhost:3000/biblioteca/artigos",
+      "index": false,
+      "sitemapUrls": 0,
+      "scope": "processo isolado, sem servidor indexável ou requisição externa"
+    },
+    {
+      "mode": "preview",
+      "canonical": "https://cp-cat-04.example.invalid/biblioteca/artigos",
+      "index": false,
+      "sitemapUrls": 0,
+      "scope": "processo isolado, sem servidor indexável ou requisição externa"
+    },
+    {
+      "mode": "production",
+      "canonical": "https://b2bnutris.com/biblioteca/artigos",
+      "index": true,
+      "sitemapUrls": 25,
+      "scope": "processo isolado, sem servidor indexável ou requisição externa"
+    }
+  ],
+  "scope": "Mecânica temporária de arquivos e registro JSON; não executa skill, cadastro real ou publicação de teste.",
+  "temporaryRootRemoved": true
+}

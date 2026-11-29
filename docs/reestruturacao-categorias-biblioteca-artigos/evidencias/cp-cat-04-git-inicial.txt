@@ -1,0 +1,389 @@
+$ git rev-parse --show-toplevel
+/home/cg/Documentos/01-DEV/PROJETOS/b2b-nutri
+$ git status --short --untracked-files=all
+ M .agents/skills/b2b-criar-artigo/SKILL.md
+ M .agents/skills/b2b-publicar-artigo/SKILL.md
+ M .agents/skills/landing-page-design/SKILL.md
+ M docs/bianca/README.md
+ D "docs/bianca/images/Captura de tela 2026-11-24 164315.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164420.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164523.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164535.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164636.png"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (1).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (2).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09.jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (1).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (2).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (3).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10.jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (1).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (2).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (3).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (4).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (5).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (6).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (7).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (8).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55.jpeg"
+ D "docs/images/Guia Gratuito para Nutricionistas-1.png"
+ D "docs/images/Menos Improviso, Mais Cuidado-2.png"
+ D docs/images/desktop.png
+ D docs/images/mobile.png
+ D docs/refatoracao/decisao-tecnica-integracao-guia.md
+ D docs/refatoracao/especificacao-cp-home-04-solucao.md
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-1440.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-320.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-390.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-420.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-499.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-720.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-721.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-899.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-900.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-986.webp
+ D docs/refatoracao/plano-refatoracao-home.md
+ M editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md
+ M editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md
+ D editorial/publicados/micronutrientes/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md
+ D editorial/publicados/micronutrientes/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md
+ D editorial/publicados/pratica-clinica/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md
+ D editorial/publicados/pratica-clinica/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md
+ D editorial/publicados/suplementacao/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md
+ D editorial/publicados/suplementacao/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md
+ M web/app/biblioteca/[slug]/page.tsx
+ M web/app/biblioteca/artigos/[slug]/page.tsx
+ M web/app/biblioteca/page.tsx
+ M web/app/ebooks/[slug]/page.tsx
+ M web/app/globals.css
+ M web/app/sitemap.ts
+ M web/components/book-card.tsx
+ M web/components/ebook-catalog.tsx
+ M web/components/home-hero-slider.tsx
+ M web/components/home-library-articles.tsx
+ M web/components/library-article-card.tsx
+ M web/data/home-books.ts
+ M web/data/library/articles.ts
+ M web/data/library/categories.ts
+ M web/next-env.d.ts
+ M web/next.config.ts
+ M web/package.json
+ M web/types/home-book.ts
+ M web/types/mdx.d.ts
+ M web/types/scientific-article.ts
+?? docs/analise-diagnostico/captacao-confirmacao-email-entrega-guia.md
+?? docs/analise-diagnostico/taxonomia-categorias-subcategorias-editorial.md
+?? docs/bianca/images/busca-nos-artigos.png
+?? docs/bianca/images/categorias-e-formatos.png
+?? docs/bianca/images/categorias-e-subcategorias.png
+?? docs/bianca/images/cnpj.jpeg
+?? docs/bianca/images/escada-de-valor.png
+?? docs/especificacao-fluxo-guia-email.md
+?? docs/reestruturacao-categorias-biblioteca-artigos/README.md
+?? docs/reestruturacao-categorias-biblioteca-artigos/escopo-aprovado.md
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-acervo.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-artigo-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-artigo-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-browser.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-build.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-categoria-vazia-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-categoria-vazia-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-ebooks-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-ebooks-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filter-scroll.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-1131.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-1920.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-git-inicial.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-rotas.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-test-library.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-typecheck.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01.md
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-artigo-cabecalho-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-artigo-cabecalho-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-artigo-cabecalho-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-gestao-e-desenvolvimento-profissional-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-gestao-e-desenvolvimento-profissional-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-gestao-e-desenvolvimento-profissional-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutricao-e-condicoes-de-saude-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutricao-e-condicoes-de-saude-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutricao-e-condicoes-de-saude-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutrientes-e-metabolismo-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutrientes-e-metabolismo-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutrientes-e-metabolismo-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-browser.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-build.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-detalhes.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-detalhes.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-diff-check.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebook-identificacao-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebook-identificacao-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebook-identificacao-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-minerais-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-minerais-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-minerais-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-o-olhar-comportamental-na-consulta-nutricional-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-o-olhar-comportamental-na-consulta-nutricional-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-o-olhar-comportamental-na-consulta-nutricional-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filter-scroll.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-1131.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-1920.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-git-inicial.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-minerais-card-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-minerais-card-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-minerais-card-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-multiplas-dom-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-multiplas-dom-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-multiplas-dom-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-preservacao.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-rotas.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-rotas.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ssr.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-subcategorias.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-subcategorias.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-subcategorias.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-test-library.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-typecheck.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02.md
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-gestao-e-desenvolvimento-profissional-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-gestao-e-desenvolvimento-profissional-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-gestao-e-desenvolvimento-profissional-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutricao-e-condicoes-de-saude-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutricao-e-condicoes-de-saude-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutricao-e-condicoes-de-saude-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutrientes-e-metabolismo-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutrientes-e-metabolismo-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutrientes-e-metabolismo-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-botao.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-botao.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-botao.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-browser.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-build.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-diff-check.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-filtros.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-filtros.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-minerais-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-minerais-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-minerais-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-o-olhar-comportamental-na-consulta-nutricional-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-o-olhar-comportamental-na-consulta-nutricional-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-o-olhar-comportamental-na-consulta-nutricional-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filter-scroll.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-1131.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-1920.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-git-inicial.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-preservacao.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-rotas.cjs
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-rotas.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-sem-resultados-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-sem-resultados-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-sem-resultados-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-teclado-1440.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-teclado-390.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-teclado-768.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-test-library.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-typecheck.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03.md
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-04-git-inicial.txt
+?? docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-04-inicial.json
+?? docs/reestruturacao-categorias-biblioteca-artigos/plano-de-acao.md
+?? editorial/README.md
+?? editorial/pendentes/comportamento-alimentar/.gitkeep
+?? editorial/pendentes/gestao-e-desenvolvimento-profissional/.gitkeep
+?? editorial/pendentes/nutricao-e-condicoes-de-saude/.gitkeep
+?? editorial/pendentes/nutrientes-e-metabolismo/.gitkeep
+?? editorial/pendentes/pratica-e-raciocinio-clinico/.gitkeep
+?? editorial/pendentes/suplementacao-nutricional/.gitkeep
+?? editorial/publicados/gestao-e-desenvolvimento-profissional/.gitkeep
+?? editorial/publicados/nutricao-e-condicoes-de-saude/.gitkeep
+?? editorial/publicados/nutrientes-e-metabolismo/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md
+?? editorial/publicados/nutrientes-e-metabolismo/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md
+?? editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md
+?? editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md
+?? editorial/publicados/suplementacao-nutricional/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md
+?? editorial/publicados/suplementacao-nutricional/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md
+?? sessoes-home.md
+?? web/app/biblioteca/artigos/page.tsx
+?? web/components/content-subcategories.tsx
+?? web/components/library-article-browser.tsx
+?? web/data/content-taxonomy.ts
+?? web/lib/content-classification.ts
+?? web/lib/library-browser.ts
+?? web/tests/library.test.cjs
+?? web/tests/run-library.cjs
+$ git diff --stat
+ .agents/skills/b2b-criar-artigo/SKILL.md           |  31 +++-
+ .agents/skills/b2b-publicar-artigo/SKILL.md        |  23 +--
+ .agents/skills/landing-page-design/SKILL.md        |   6 +
+ docs/bianca/README.md                              | 109 +++++++++++-
+ .../images/Captura de tela 2026-11-24 164315.png   | Bin 78484 -> 0 bytes
+ .../images/Captura de tela 2026-11-24 164420.png   | Bin 84443 -> 0 bytes
+ .../images/Captura de tela 2026-11-24 164523.png   | Bin 46482 -> 0 bytes
+ .../images/Captura de tela 2026-11-24 164535.png   | Bin 46869 -> 0 bytes
+ .../images/Captura de tela 2026-11-24 164636.png   | Bin 79616 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.28.09 (1).jpeg | Bin 120076 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.28.09 (2).jpeg | Bin 149266 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.28.09.jpeg     | Bin 117146 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.28.10 (1).jpeg | Bin 128745 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.28.10 (2).jpeg | Bin 166895 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.28.10 (3).jpeg | Bin 158018 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.28.10.jpeg     | Bin 119682 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (1).jpeg | Bin 66453 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (2).jpeg | Bin 75608 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (3).jpeg | Bin 81790 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (4).jpeg | Bin 93954 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (5).jpeg | Bin 47686 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (6).jpeg | Bin 97012 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (7).jpeg | Bin 104757 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55 (8).jpeg | Bin 112871 -> 0 bytes
+ .../WhatsApp Image 2026-11-22 at 16.38.55.jpeg     | Bin 70654 -> 0 bytes
+ .../images/Guia Gratuito para Nutricionistas-1.png | Bin 1989966 -> 0 bytes
+ docs/images/Menos Improviso, Mais Cuidado-2.png    | Bin 2035693 -> 0 bytes
+ docs/images/desktop.png                            | Bin 2012396 -> 0 bytes
+ docs/images/mobile.png                             | Bin 1944495 -> 0 bytes
+ .../refatoracao/decisao-tecnica-integracao-guia.md | 162 ------------------
+ .../especificacao-cp-home-04-solucao.md            | 151 -----------------
+ .../evidencias/cp-home-04/cp-home-04-1440.webp     | Bin 181092 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-320.webp      | Bin 128692 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-390.webp      | Bin 134094 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-420.webp      | Bin 136724 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-499.webp      | Bin 150346 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-720.webp      | Bin 163640 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-721.webp      | Bin 166512 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-899.webp      | Bin 169606 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-900.webp      | Bin 171582 -> 0 bytes
+ .../evidencias/cp-home-04/cp-home-04-986.webp      | Bin 172714 -> 0 bytes
+ docs/refatoracao/plano-refatoracao-home.md         | 184 ---------------------
+ ...aciente-em-perguntas-de-investigacao-clinica.md |   7 +
+ ...investigar-consequencias-sem-presumir-causas.md |   7 +
+ ...como-investigar-fatores-de-risco-nutricional.md |  36 ----
+ ...19-magnesio-serico-normal-exclui-deficiencia.md |  39 -----
+ ...ta-nutricional-quando-ha-varias-necessidades.md |  40 -----
+ ...dimento-para-preparar-a-consulta-nutricional.md |  41 -----
+ ...uais-cuidados-avaliar-na-pratica-nutricional.md |  40 -----
+ ...prebioticos-avaliacao-na-pratica-nutricional.md |  43 -----
+ web/app/biblioteca/[slug]/page.tsx                 |  31 +---
+ web/app/biblioteca/artigos/[slug]/page.tsx         |   2 +
+ web/app/biblioteca/page.tsx                        |   8 +
+ web/app/ebooks/[slug]/page.tsx                     |   5 +-
+ web/app/globals.css                                | 124 +++++++++++++-
+ web/app/sitemap.ts                                 |   1 +
+ web/components/book-card.tsx                       |   3 +-
+ web/components/ebook-catalog.tsx                   |  10 +-
+ web/components/home-hero-slider.tsx                |   5 +-
+ web/components/home-library-articles.tsx           |   5 +-
+ web/components/library-article-card.tsx            |  41 ++---
+ web/data/home-books.ts                             |  34 ++--
+ web/data/library/articles.ts                       |  58 ++++---
+ web/data/library/categories.ts                     |  49 +++---
+ web/next-env.d.ts                                  |   4 +-
+ web/next.config.ts                                 |   9 +-
+ web/package.json                                   |   1 +
+ web/types/home-book.ts                             |   4 +-
+ web/types/mdx.d.ts                                 |   1 +
+ web/types/scientific-article.ts                    |   7 +
+ 70 files changed, 435 insertions(+), 886 deletions(-)
+$ git diff --cached --stat
+$ git diff --numstat
+23	8	.agents/skills/b2b-criar-artigo/SKILL.md
+12	11	.agents/skills/b2b-publicar-artigo/SKILL.md
+6	0	.agents/skills/landing-page-design/SKILL.md
+108	1	docs/bianca/README.md
+-	-	docs/bianca/images/Captura de tela 2026-11-24 164315.png
+-	-	docs/bianca/images/Captura de tela 2026-11-24 164420.png
+-	-	docs/bianca/images/Captura de tela 2026-11-24 164523.png
+-	-	docs/bianca/images/Captura de tela 2026-11-24 164535.png
+-	-	docs/bianca/images/Captura de tela 2026-11-24 164636.png
+-	-	docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (1).jpeg
+-	-	docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (2).jpeg
+-	-	docs/hero/WhatsApp Image 2026-11-22 at 16.28.09.jpeg
+-	-	docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (1).jpeg
+-	-	docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (2).jpeg
+-	-	docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (3).jpeg
+-	-	docs/hero/WhatsApp Image 2026-11-22 at 16.28.10.jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (1).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (2).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (3).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (4).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (5).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (6).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (7).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (8).jpeg
+-	-	docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55.jpeg
+-	-	docs/images/Guia Gratuito para Nutricionistas-1.png
+-	-	docs/images/Menos Improviso, Mais Cuidado-2.png
+-	-	docs/images/desktop.png
+-	-	docs/images/mobile.png
+0	162	docs/refatoracao/decisao-tecnica-integracao-guia.md
+0	151	docs/refatoracao/especificacao-cp-home-04-solucao.md
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-1440.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-320.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-390.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-420.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-499.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-720.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-721.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-899.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-900.webp
+-	-	docs/refatoracao/evidencias/cp-home-04/cp-home-04-986.webp
+0	184	docs/refatoracao/plano-refatoracao-home.md
+7	0	editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md
+7	0	editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md
+0	36	editorial/publicados/micronutrientes/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md
+0	39	editorial/publicados/micronutrientes/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md
+0	40	editorial/publicados/pratica-clinica/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md
+0	41	editorial/publicados/pratica-clinica/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md
+0	40	editorial/publicados/suplementacao/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md
+0	43	editorial/publicados/suplementacao/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md
+4	27	web/app/biblioteca/[slug]/page.tsx
+2	0	web/app/biblioteca/artigos/[slug]/page.tsx
+8	0	web/app/biblioteca/page.tsx
+4	1	web/app/ebooks/[slug]/page.tsx
+122	2	web/app/globals.css
+1	0	web/app/sitemap.ts
+2	1	web/components/book-card.tsx
+6	4	web/components/ebook-catalog.tsx
+3	2	web/components/home-hero-slider.tsx
+3	2	web/components/home-library-articles.tsx
+13	28	web/components/library-article-card.tsx
+23	11	web/data/home-books.ts
+34	24	web/data/library/articles.ts
+25	24	web/data/library/categories.ts
+2	2	web/next-env.d.ts
+8	1	web/next.config.ts
+1	0	web/package.json
+3	1	web/types/home-book.ts
+1	0	web/types/mdx.d.ts
+7	0	web/types/scientific-article.ts

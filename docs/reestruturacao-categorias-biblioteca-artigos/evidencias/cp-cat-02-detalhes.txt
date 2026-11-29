@@ -1,0 +1,1 @@
+Capturados cabeçalhos de artigo e e-book em 390, 768 e 1440 px.

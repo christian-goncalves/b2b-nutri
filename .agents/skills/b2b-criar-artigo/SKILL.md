@@ -7,7 +7,7 @@ description: "Cria ou revisa um artigo científico da B2B Nutris a partir de um 
 
 ## Objetivo
 
-Produzir um artigo por execução, original, claro e útil para nutricionistas e estudantes de Nutrição. A entrega é um único arquivo Markdown com o texto editorial, sem ficha de cadastro ou documentação de processo.
+Produzir um artigo por execução, original, claro e útil para nutricionistas e estudantes de Nutrição. A entrega é um único arquivo Markdown com o export de classificação e o texto editorial, sem ficha de cadastro ou documentação de processo.
 
 ## Entrada e fonte
 
@@ -16,18 +16,33 @@ Produzir um artigo por execução, original, claro e útil para nutricionistas e
 3. Consulte fontes científicas adicionais quando solicitado ou quando forem necessárias para sustentar o tema. Diferencie o que vem do PDF do que vem de fontes externas; não invente estudos, dados, URLs ou DOI.
 4. Preserve limites das evidências, contexto clínico e cautelas do material. Evite texto genérico, repetição de palavras-chave e cópia extensa do e-book.
 
-Antes de escolher o recorte e redigir, leia os artigos Markdown existentes em `editorial/pendentes/` e `editorial/publicados/`, percorrendo as categorias. Compare títulos, resumos, foco clínico e conteúdo relevante para identificar temas já cobertos. Se o usuário não indicar tema, escolha no PDF um recorte específico que acrescente cobertura ao conjunto. Se o usuário indicar um tema já coberto, explique a sobreposição e pergunte se deseja um ângulo distinto ou se quer prosseguir mesmo assim. Um mesmo PDF pode sustentar artigos diferentes quando o recorte acrescenta conteúdo próprio.
+Antes de escolher o recorte e redigir, consulte o README editorial e a taxonomia indicados abaixo. Leia os artigos Markdown existentes nas seis categorias oficiais de `editorial/pendentes/` e `editorial/publicados/`. Compare títulos, resumos, foco clínico e conteúdo relevante para identificar temas já cobertos. Se o usuário não indicar tema, escolha no PDF um recorte específico que acrescente cobertura ao conjunto. Se o usuário indicar um tema já coberto, explique a sobreposição e pergunte se deseja um ângulo distinto ou se quer prosseguir mesmo assim. Um mesmo PDF pode sustentar artigos diferentes quando o recorte acrescenta conteúdo próprio.
 
 ## Categoria e destino
 
-Escolha automaticamente uma única categoria principal pelo foco do artigo, entre as pastas existentes:
+Leia `editorial/README.md` e `web/data/content-taxonomy.ts`. Escolha uma categoria principal pelo foco do artigo e uma ou mais subcategorias oficiais pertencentes a ela. A categoria pode diferir daquela do PDF ou e-book de origem. Use os IDs da taxonomia, mantendo os nomes de apresentação definidos no README.
 
-- `editorial/pendentes/comportamento-alimentar/`
-- `editorial/pendentes/micronutrientes/`
-- `editorial/pendentes/suplementacao/`
-- `editorial/pendentes/pratica-clinica/`
+As seis pastas oficiais em `editorial/pendentes/` são:
 
-Classifique pelo foco principal do artigo, não apenas pela categoria do PDF de origem. Se houver dúvida real entre duas ou mais categorias e a leitura do artigo não resolver, pergunte antes de salvar. Salve o arquivo Markdown final diretamente em `editorial/pendentes/<categoria>/<slug>.md`, mantendo a subpasta correspondente entre `comportamento-alimentar`, `micronutrientes`, `suplementacao` e `pratica-clinica`. Esta pasta reúne artigos concluídos pela skill e aguardando a integração da skill `b2b-publicar-artigo` à biblioteca.
+- `comportamento-alimentar/`
+- `nutrientes-e-metabolismo/`
+- `suplementacao-nutricional/`
+- `pratica-e-raciocinio-clinico/`
+- `nutricao-e-condicoes-de-saude/`
+- `gestao-e-desenvolvimento-profissional/`
+
+Salve em `editorial/pendentes/<categoria>/<slug>.md`. O ID da pasta deve corresponder a `editorial.category`. Use subcategorias centrais ao recorte; tags, coleção e formato são informações distintas. Novas subcategorias dependem de decisão explícita de Christian e Bianca. Se a leitura não resolver uma ambiguidade real, pergunte antes de salvar.
+
+No início do Markdown, grave somente os metadados de classificação, neste formato:
+
+```mdx
+export const editorial = {
+  category: "nutrientes-e-metabolismo",
+  subcategories: ["vitaminas"]
+};
+```
+
+Antes de concluir, extraia o export com o parser MDX instalado, conforme o padrão de `web/tests/library.test.cjs`, e execute `validateContentClassification` de `web/lib/content-classification.ts`. Confira categoria existente, lista não vazia, ausência de IDs repetidos, pertencimento das subcategorias e igualdade entre pasta e `editorial.category`. Preserve uma linha vazia entre o export e o H1. A aplicação interpreta `.md` como MDX; o export não faz parte do corpo visível.
 
 Não acrescente estado ou bloco de aprovação ao Markdown. Não salve em `editorial/publicados/`, em outros caminhos de `editorial/`, em `web/` ou em `web/public/`. Não altere `.gitignore` e não faça commit.
 
@@ -49,7 +64,7 @@ Defina a extensão do corpo pelo que for necessário para responder à questão 
 - Se o suporte ou a leitura não puderem ser confirmados, organize a informação em seções, listas ou parágrafos curtos, preservando o sentido, os limites e as afirmações científicas.
 - Esta skill produz o Markdown. Não altere o parser, a configuração, as dependências ou os estilos da aplicação para acomodar um artigo.
 
-Não acrescentar ficha técnica, status, revisora, CRN, datas, versão, ID, slug em metadados, tags, categoria, comentários de processo, checklist ou bloco `Aprofunde o tema`. A categoria é indicada pela pasta, não por um campo no corpo.
+Além do export `editorial` com `category` e `subcategories`, não acrescentar outros metadados: ficha técnica, status, revisora, CRN, datas, versão, ID, slug, tags, comentários de processo, checklist ou bloco `Aprofunde o tema`. Mantenha o texto científico depois do export, sem rótulos de classificação duplicados no corpo.
 
 O título, o resumo e as referências podem permanecer no Markdown para leitura editorial. A integração com a aplicação deve conferir o que a rota já renderiza e não duplicar elementos. Hoje a rota remove do corpo o H1 e o parágrafo iniciado por `Resumo:`; as referências continuam como conteúdo visível do artigo e também precisam ser mapeadas para os metadados estruturados.
 

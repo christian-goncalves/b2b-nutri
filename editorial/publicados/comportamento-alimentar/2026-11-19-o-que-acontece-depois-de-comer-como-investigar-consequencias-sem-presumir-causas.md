@@ -1,3 +1,10 @@
+export const editorial = {
+  "category": "comportamento-alimentar",
+  "subcategories": [
+    "mecanismos-do-comportamento"
+  ]
+};
+
 # O que acontece depois de comer? Como investigar consequências sem presumir causas
 
 **Resumo:** O que ocorre depois de comer pode ajudar a compreender por que um padrão se repete, mas a sequência, sozinha, não prova sua função. Investigue sensações, emoções, alívio, prazer, interrupções da rotina e reações de outras pessoas, relacionando esses relatos ao contexto e aos sinais de fome antes de formular hipóteses.

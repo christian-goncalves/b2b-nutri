@@ -1,0 +1,650 @@
+{
+  "base": "http://localhost:3100",
+  "results": [
+    {
+      "viewportWidth": 320,
+      "width": 288,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 309.015625,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 309.015625,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 309.015625,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 309.015625,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 309.015625,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 309.015625,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 309.015625,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 55.578125,
+        "right": 295.96875,
+        "parentLeft": 16,
+        "parentRight": 304,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 975
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    },
+    {
+      "viewportWidth": 390,
+      "width": 358,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 125.578125,
+        "right": 365.96875,
+        "parentLeft": 16,
+        "parentRight": 374,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 905
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    },
+    {
+      "viewportWidth": 425,
+      "width": 393,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 285.015625,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 160.578125,
+        "right": 400.96875,
+        "parentLeft": 16,
+        "parentRight": 409,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 870
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    },
+    {
+      "viewportWidth": 768,
+      "width": 720,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 282.375,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 282.375,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 282.375,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 282.375,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 282.375,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 282.375,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 282.375,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 495.578125,
+        "right": 735.96875,
+        "parentLeft": 24,
+        "parentRight": 744,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 543
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    },
+    {
+      "viewportWidth": 1131,
+      "width": 1083,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 325.5625,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 325.5625,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 325.5625,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 325.5625,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 325.5625,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 325.5625,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 325.5625,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 858.578125,
+        "right": 1098.96875,
+        "parentLeft": 24,
+        "parentRight": 1107,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 180
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    },
+    {
+      "viewportWidth": 1271,
+      "width": 1160,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 339.265625,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 339.265625,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 339.265625,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 339.265625,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 339.265625,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 339.265625,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 339.265625,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 967.078125,
+        "right": 1207.46875,
+        "parentLeft": 55.5,
+        "parentRight": 1215.5,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 103
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    },
+    {
+      "viewportWidth": 1440,
+      "width": 1160,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 1051.578125,
+        "right": 1291.96875,
+        "parentLeft": 140,
+        "parentRight": 1300,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 103
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    },
+    {
+      "viewportWidth": 1920,
+      "width": 1160,
+      "scrollWidth": 1263,
+      "scrollLeft": 0,
+      "wrap": "nowrap",
+      "overflow": "auto",
+      "scrollbarWidth": "none",
+      "scrollbarDisplay": "none",
+      "buttons": [
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 66.71875,
+          "fontSize": "11px",
+          "scrollWidth": 65,
+          "clientWidth": 65
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 173.3125,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 170.53125,
+          "fontSize": "11px",
+          "scrollWidth": 169,
+          "clientWidth": 169
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 176.40625,
+          "fontSize": "11px",
+          "scrollWidth": 174,
+          "clientWidth": 174
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 173.140625,
+          "fontSize": "11px",
+          "scrollWidth": 171,
+          "clientWidth": 171
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 198.46875,
+          "fontSize": "11px",
+          "scrollWidth": 196,
+          "clientWidth": 196
+        },
+        {
+          "y": 344.65625,
+          "height": 32,
+          "width": 240.390625,
+          "fontSize": "11px",
+          "scrollWidth": 238,
+          "clientWidth": 238
+        }
+      ],
+      "pageOverflow": false,
+      "focus": {
+        "left": 1291.578125,
+        "right": 1531.96875,
+        "parentLeft": 380,
+        "parentRight": 1540,
+        "outline": "solid",
+        "outlineWidth": "3px",
+        "scrollLeft": 103
+      },
+      "keyboard": "Tab e Space: último filtro e retorno a Todos",
+      "wheel": "rolagem interna confirmada"
+    }
+  ],
+  "touch": {
+    "scrollLeft": 280,
+    "pageOverflow": false,
+    "active": "Todos"
+  }
+}

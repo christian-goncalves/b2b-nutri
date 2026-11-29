@@ -1,0 +1,15 @@
+{
+  "scenarios": 36,
+  "sorting": 9,
+  "keyboard": 3,
+  "ssr": {
+    "route": "/biblioteca/artigos",
+    "width": 390,
+    "javascript": false,
+    "status": 200,
+    "count": 8,
+    "first": "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+    "last": "vitamina-b1-sinais-deficiencia-fatores-risco"
+  },
+  "errors": []
+}

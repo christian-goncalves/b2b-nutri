@@ -1,5 +1,6 @@
 import type { MDXContent } from "mdx/types";
 import type { LibraryCategorySlug } from "@/data/library/categories";
+import type { ContentClassification } from "@/data/content-taxonomy";
 
 export type ScientificReference = {
   title: string;
@@ -22,6 +23,7 @@ export type ScientificArticle = {
   seoDescription?: string;
   seoTitleIsAbsolute?: boolean;
   primaryCategory: LibraryCategorySlug;
+  subcategories: ContentClassification["subcategories"];
   tags: string[];
   primaryProductSlug: string;
   relatedProductSlugs: string[];
@@ -35,3 +37,8 @@ export type ScientificArticle = {
   editorialStatus: "approved";
   content: MDXContent;
 };
+
+export type ScientificArticlePresentation = Pick<ScientificArticle,
+  "id" | "slug" | "title" | "summary" | "primaryCategory" | "subcategories" |
+  "tags" | "publishedAt" | "updatedAt"
+>;

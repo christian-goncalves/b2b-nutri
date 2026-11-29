@@ -5,6 +5,8 @@ import menteClinicaVol02Cover from "../public/images/books/02-por-tras-do-compor
 import mineraisCover from "../public/images/books/05-minerais.png";
 import suplementacaoCover from "../public/images/books/06-guia-pratico-de-suplementacao-na-pratica-clinica.png";
 import vitaminasCover from "../public/images/books/04-guia-visual-das-vitaminas.png";
+import { contentTaxonomy } from "./content-taxonomy";
+import { validateContentClassification } from "../lib/content-classification";
 import type { HomeBook } from "@/types/home-book";
 
 export const homeBooks: HomeBook[] = [
@@ -13,7 +15,8 @@ export const homeBooks: HomeBook[] = [
     slug: "antes-da-consulta",
     title: "Antes da Consulta",
     heroTitle: "Antes da consulta",
-    category: "Prática Clínica",
+    category: "pratica-e-raciocinio-clinico",
+    subcategories: ["pre-atendimento"],
     coverCollection: "Prática Clínica",
     description: "Questionário de pré-atendimento e guia de preparação para nutricionistas.",
     heroDescription: "Como reunir informações importantes sem transformar o pré-atendimento em uma consulta antecipada.",
@@ -40,7 +43,8 @@ export const homeBooks: HomeBook[] = [
     slug: "o-olhar-comportamental-na-consulta-nutricional",
     title: "O Olhar Comportamental na Consulta Nutricional",
     heroTitle: "O olhar comportamental",
-    category: "Comportamento alimentar",
+    category: "comportamento-alimentar",
+    subcategories: ["aplicacao-clinica"],
     coverCollection: "Comportamento Alimentar",
     collection: "Coleção Mente Clínica · Volume 01",
     description: "Da escuta à construção de estratégias na prática clínica.",
@@ -63,7 +67,8 @@ export const homeBooks: HomeBook[] = [
     slug: "por-tras-do-comportamento-alimentar",
     title: "Por trás do comportamento alimentar",
     heroTitle: "Por trás do comportamento",
-    category: "Comportamento alimentar",
+    category: "comportamento-alimentar",
+    subcategories: ["mecanismos-do-comportamento"],
     coverCollection: "Comportamento Alimentar",
     collection: "Coleção Mente Clínica · Volume 02",
     description: "Compreendendo gatilhos, funções e padrões que sustentam o comportamento.",
@@ -86,7 +91,8 @@ export const homeBooks: HomeBook[] = [
     slug: "da-escuta-a-conduta",
     title: "Da Escuta à Conduta",
     heroTitle: "Da escuta à conduta",
-    category: "Raciocínio clínico",
+    category: "pratica-e-raciocinio-clinico",
+    subcategories: ["conduta-nutricional"],
     coverCollection: "Prática Clínica",
     description: "8 mapas para organizar o raciocínio clínico na consulta nutricional.",
     heroDescription: "Oito mapas para organizar o raciocínio clínico.",
@@ -106,9 +112,10 @@ export const homeBooks: HomeBook[] = [
   {
     id: "guia-visual-das-vitaminas",
     slug: "guia-visual-das-vitaminas",
-    title: "Guia Visual das Vitaminas",
-    heroTitle: "Guia visual das vitaminas",
-    category: "Vitaminas",
+    title: "Vitaminas",
+    heroTitle: "Vitaminas",
+    category: "nutrientes-e-metabolismo",
+    subcategories: ["vitaminas"],
     coverCollection: "Micronutrientes",
     description: "Fundamentos e aplicação clínica em fichas técnicas para consulta profissional.",
     heroDescription: "Fundamentos e aplicação clínica em fichas técnicas.",
@@ -121,7 +128,7 @@ export const homeBooks: HomeBook[] = [
     samplePdf: { path: "/samples/guia-visual-das-vitaminas.pdf", authorized: true },
     hotmartUrl: null,
     published: true,
-    seo: { title: "Guia Visual das Vitaminas", description: "Fichas técnicas sobre vitaminas, com funções, fontes alimentares, sinais de deficiência, ingestão de referência e cuidados para consulta profissional." },
+    seo: { title: "Vitaminas", description: "Fichas técnicas sobre vitaminas, com funções, fontes alimentares, sinais de deficiência, ingestão de referência e cuidados para consulta profissional." },
     featuredInSlider: true,
     featuredOnHome: true,
   },
@@ -130,7 +137,8 @@ export const homeBooks: HomeBook[] = [
     slug: "minerais",
     title: "Minerais",
     heroTitle: "Minerais",
-    category: "Minerais",
+    category: "nutrientes-e-metabolismo",
+    subcategories: ["minerais"],
     coverCollection: "Micronutrientes",
     description: "Guia clínico e nutricional com 45 fichas clínicas.",
     heroDescription: "Guia clínico e nutricional com 45 fichas.",
@@ -152,7 +160,8 @@ export const homeBooks: HomeBook[] = [
     slug: "guia-pratico-de-suplementacao-na-pratica-clinica",
     title: "Guia Prático de Suplementação na Prática Clínica",
     heroTitle: "Suplementação clínica",
-    category: "Suplementação nutricional",
+    category: "suplementacao-nutricional",
+    subcategories: ["aplicacoes-clinicas"],
     coverCollection: "Suplementação",
     description: "Evidências, aplicações clínicas e conduta nutricional em 17 temas e 34 fichas.",
     heroDescription: "Evidências e condutas em 17 temas e 34 fichas.",
@@ -171,7 +180,10 @@ export const homeBooks: HomeBook[] = [
   },
 ];
 
+for (const book of homeBooks) validateContentClassification(book);
+
 export const sliderBooks = homeBooks.filter((book) => book.featuredInSlider);
+
 export const featuredHomeBooks = homeBooks.filter((book) => book.featuredOnHome);
 const homeShowcaseSlugs = [
   "da-escuta-a-conduta",
@@ -182,4 +194,4 @@ export const homeShowcaseBooks = homeShowcaseSlugs
   .map((slug) => homeBooks.find((book) => book.slug === slug))
   .filter((book): book is HomeBook => book !== undefined);
 export const ebooks = homeBooks.filter((book) => book.published);
-export const ebookCategories = [...new Set(ebooks.map((book) => book.category))].sort((a, b) => a.localeCompare(b, "pt-BR"));
+export const ebookCategories = contentTaxonomy.map(({ id }) => id);

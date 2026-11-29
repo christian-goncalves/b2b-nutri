@@ -1,0 +1,683 @@
+{
+  "base": "http://localhost:3100",
+  "filters": [
+    {
+      "width": 390,
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "vitaminas",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 390,
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "minerais",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 390,
+      "category": "comportamento-alimentar",
+      "subcategory": "aplicacao-clinica",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 390,
+      "category": "comportamento-alimentar",
+      "subcategory": "mecanismos-do-comportamento",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 390,
+      "category": "suplementacao-nutricional",
+      "subcategory": "aplicacoes-clinicas",
+      "count": 2,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 390,
+      "category": "pratica-e-raciocinio-clinico",
+      "subcategory": "conduta-nutricional",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 390,
+      "category": "pratica-e-raciocinio-clinico",
+      "subcategory": "pre-atendimento",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "vitaminas",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "minerais",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "comportamento-alimentar",
+      "subcategory": "aplicacao-clinica",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "comportamento-alimentar",
+      "subcategory": "mecanismos-do-comportamento",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "suplementacao-nutricional",
+      "subcategory": "aplicacoes-clinicas",
+      "count": 2,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "pratica-e-raciocinio-clinico",
+      "subcategory": "conduta-nutricional",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "pratica-e-raciocinio-clinico",
+      "subcategory": "pre-atendimento",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "vitaminas",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "minerais",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "comportamento-alimentar",
+      "subcategory": "aplicacao-clinica",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "comportamento-alimentar",
+      "subcategory": "mecanismos-do-comportamento",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "suplementacao-nutricional",
+      "subcategory": "aplicacoes-clinicas",
+      "count": 2,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "pratica-e-raciocinio-clinico",
+      "subcategory": "conduta-nutricional",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "pratica-e-raciocinio-clinico",
+      "subcategory": "pre-atendimento",
+      "count": 1,
+      "fixedCategory": true,
+      "noLeak": true
+    }
+  ],
+  "articles": [
+    {
+      "width": 390,
+      "slug": "vitamina-b1-sinais-deficiencia-fatores-risco",
+      "subcategories": [
+        "Vitaminas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 390,
+      "slug": "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "subcategories": [
+        "Aplicação clínica"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 390,
+      "slug": "creatina-quando-considerar-suplementacao",
+      "subcategories": [
+        "Aplicações clínicas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 390,
+      "slug": "investigar-o-que-acontece-depois-de-comer",
+      "subcategories": [
+        "Mecanismos do comportamento"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 390,
+      "slug": "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "subcategories": [
+        "Minerais"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 390,
+      "slug": "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "subcategories": [
+        "Conduta nutricional"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 390,
+      "slug": "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "subcategories": [
+        "Pré-atendimento"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 390,
+      "slug": "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "subcategories": [
+        "Aplicações clínicas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "vitamina-b1-sinais-deficiencia-fatores-risco",
+      "subcategories": [
+        "Vitaminas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "subcategories": [
+        "Aplicação clínica"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "creatina-quando-considerar-suplementacao",
+      "subcategories": [
+        "Aplicações clínicas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "investigar-o-que-acontece-depois-de-comer",
+      "subcategories": [
+        "Mecanismos do comportamento"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "subcategories": [
+        "Minerais"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "subcategories": [
+        "Conduta nutricional"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "subcategories": [
+        "Pré-atendimento"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 768,
+      "slug": "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "subcategories": [
+        "Aplicações clínicas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "vitamina-b1-sinais-deficiencia-fatores-risco",
+      "subcategories": [
+        "Vitaminas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "subcategories": [
+        "Aplicação clínica"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "creatina-quando-considerar-suplementacao",
+      "subcategories": [
+        "Aplicações clínicas"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "investigar-o-que-acontece-depois-de-comer",
+      "subcategories": [
+        "Mecanismos do comportamento"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "subcategories": [
+        "Minerais"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "subcategories": [
+        "Conduta nutricional"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "subcategories": [
+        "Pré-atendimento"
+      ],
+      "belowCategory": true
+    },
+    {
+      "width": 1440,
+      "slug": "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "subcategories": [
+        "Aplicações clínicas"
+      ],
+      "belowCategory": true
+    }
+  ],
+  "products": [
+    {
+      "width": 390,
+      "slug": "antes-da-consulta",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 390,
+      "slug": "o-olhar-comportamental-na-consulta-nutricional",
+      "belowCategory": true,
+      "separateCollection": true
+    },
+    {
+      "width": 390,
+      "slug": "por-tras-do-comportamento-alimentar",
+      "belowCategory": true,
+      "separateCollection": true
+    },
+    {
+      "width": 390,
+      "slug": "da-escuta-a-conduta",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 390,
+      "slug": "guia-visual-das-vitaminas",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 390,
+      "slug": "minerais",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 390,
+      "slug": "guia-pratico-de-suplementacao-na-pratica-clinica",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 768,
+      "slug": "antes-da-consulta",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 768,
+      "slug": "o-olhar-comportamental-na-consulta-nutricional",
+      "belowCategory": true,
+      "separateCollection": true
+    },
+    {
+      "width": 768,
+      "slug": "por-tras-do-comportamento-alimentar",
+      "belowCategory": true,
+      "separateCollection": true
+    },
+    {
+      "width": 768,
+      "slug": "da-escuta-a-conduta",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 768,
+      "slug": "guia-visual-das-vitaminas",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 768,
+      "slug": "minerais",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 768,
+      "slug": "guia-pratico-de-suplementacao-na-pratica-clinica",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 1440,
+      "slug": "antes-da-consulta",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 1440,
+      "slug": "o-olhar-comportamental-na-consulta-nutricional",
+      "belowCategory": true,
+      "separateCollection": true
+    },
+    {
+      "width": 1440,
+      "slug": "por-tras-do-comportamento-alimentar",
+      "belowCategory": true,
+      "separateCollection": true
+    },
+    {
+      "width": 1440,
+      "slug": "da-escuta-a-conduta",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 1440,
+      "slug": "guia-visual-das-vitaminas",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 1440,
+      "slug": "minerais",
+      "belowCategory": true,
+      "separateCollection": false
+    },
+    {
+      "width": 1440,
+      "slug": "guia-pratico-de-suplementacao-na-pratica-clinica",
+      "belowCategory": true,
+      "separateCollection": false
+    }
+  ],
+  "keyboard": [
+    {
+      "width": 390,
+      "category": "nutrientes-e-metabolismo",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(100, 29, 36, 0.075) 0px 0px 0px 1.03203px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 390,
+      "category": "comportamento-alimentar",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 390,
+      "category": "suplementacao-nutricional",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 390,
+      "category": "pratica-e-raciocinio-clinico",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(100, 29, 36, 0.024) 0px 0px 0px 0.339004px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 768,
+      "category": "nutrientes-e-metabolismo",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(100, 29, 36, 0.024) 0px 0px 0px 0.335667px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 768,
+      "category": "comportamento-alimentar",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 768,
+      "category": "suplementacao-nutricional",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(100, 29, 36, 0.024) 0px 0px 0px 0.337868px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 768,
+      "category": "pratica-e-raciocinio-clinico",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 1440,
+      "category": "nutrientes-e-metabolismo",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 1440,
+      "category": "comportamento-alimentar",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 1440,
+      "category": "suplementacao-nutricional",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    },
+    {
+      "width": 1440,
+      "category": "pratica-e-raciocinio-clinico",
+      "select": {
+        "active": true,
+        "outline": "none",
+        "shadow": "rgba(100, 29, 36, 0.024) 0px 0px 0px 0.340141px"
+      },
+      "reset": {
+        "outline": "solid",
+        "width": "3px"
+      },
+      "restored": 2
+    }
+  ],
+  "layout": [
+    {
+      "width": 390,
+      "multipleSubcategories": "temporary DOM only",
+      "noOverflow": true
+    },
+    {
+      "width": 768,
+      "multipleSubcategories": "temporary DOM only",
+      "noOverflow": true
+    },
+    {
+      "width": 1440,
+      "multipleSubcategories": "temporary DOM only",
+      "noOverflow": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1381 @@
+{
+  ".agents/skills/b2b-criar-artigo/SKILL.md": {
+    "sha256": "4f477810061b1115c10093ab1d9a5b944c6c273b903e2d531f89bc50081d246e"
+  },
+  ".agents/skills/b2b-ebook-cover-art/SKILL.md": {
+    "sha256": "3958a69e34dda07623954797a50f8ae7d5069eba4d0f688d9aae9700150d4687"
+  },
+  ".agents/skills/b2b-ebook-cover-art/assets/fonts/Inter-Regular.ttf": {
+    "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+  },
+  ".agents/skills/b2b-ebook-cover-art/assets/fonts/OFL-Inter.txt": {
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+  },
+  ".agents/skills/b2b-ebook-cover-art/assets/fonts/OFL-Playfair-Display.txt": {
+    "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+  },
+  ".agents/skills/b2b-ebook-cover-art/assets/fonts/PlayfairDisplay-Regular.ttf": {
+    "sha256": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6"
+  },
+  ".agents/skills/b2b-ebook-cover-art/references/layout-aprovado.png": {
+    "sha256": "f44e35211fd604ebf89ba13312e26cc421ef15cffa9665efe12c622cfe52f03e"
+  },
+  ".agents/skills/b2b-ebook-cover-art/render_covers.py": {
+    "sha256": "875bf13ab05b2675037e8d4041f277e2bea0c2de425c9846d7536e6d169a6307"
+  },
+  ".agents/skills/b2b-publicar-artigo/SKILL.md": {
+    "sha256": "55f9b9e62ccffeb1e22aa2c94cf956d44ae2f4cee649270dcfa340723316730d"
+  },
+  ".agents/skills/frontend-design/LICENSE.txt": {
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+  },
+  ".agents/skills/frontend-design/SKILL.md": {
+    "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+  },
+  ".agents/skills/imagegen-frontend-web/SKILL.md": {
+    "sha256": "6b5c2256522fdba1e3313eafa3d743b960a7b13ec029d3e6586e04b23327c1f8"
+  },
+  ".agents/skills/landing-page-design/SKILL.md": {
+    "sha256": "728bf36a1ba53c00ac4d4ed8d83135bdb8fb383b2187318dac44820426a3d77f"
+  },
+  ".agents/skills/seo-audit/LICENSE": {
+    "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+  },
+  ".agents/skills/seo-audit/SKILL.md": {
+    "sha256": "daca3394f24c137e5dacf6e5943347d6ca95223d15bd07c0d7994b5e80b7e1aa"
+  },
+  ".agents/skills/seo-audit/evals/evals.json": {
+    "sha256": "1524e98916ab53abb894fb80827a8d0e1815041adca2ee2023b89916d68f22b2"
+  },
+  ".agents/skills/seo-audit/references/ai-writing-detection.md": {
+    "sha256": "f1e273f56ce7e2215ff218bf903680ddcec0fd026ab90c3ebfb3439ed0edfaa4"
+  },
+  ".agents/skills/seo-audit/references/international-seo.md": {
+    "sha256": "0603022cca968acf7889fc224221aa0e70955ba64355bc18b06f7e86b32f45e5"
+  },
+  ".agents/skills/seo-audit/references/local-seo-pages-and-measurement.md": {
+    "sha256": "20607ef91c4b8b37346f42130a6f51ed4ce64dc2731b6e1328b5b14f16917fe3"
+  },
+  ".agents/skills/seo-audit/references/local-seo-profile-and-citations.md": {
+    "sha256": "83b1b63eb6083e7aab1f56c4928335ea2a235e837861a9e9e8043b6af162a1f3"
+  },
+  ".agents/skills/seo-audit/references/local-seo.md": {
+    "sha256": "d2666d9c225bc36f9737ce612894abbe7e263b5974e2db7c1efc50f6010bb376"
+  },
+  ".agents/skills/seo-audit/references/rankings-push.md": {
+    "sha256": "c21d6d4f9faf7ce5b1dc0f8bd508e7513967492fcd8ed9510a175ce243daf8c8"
+  },
+  ".agents/skills/seo-audit/references/title-tags.md": {
+    "sha256": "c40b3c6af3600ca15670db8eb81000c7ca6fa25265a6550ccc630f53db3fcf51"
+  },
+  ".gitignore": {
+    "sha256": "91be1aad091fb2b52b3165ff0f946b6b395225cfb6816bcbd13eae852497a18e"
+  },
+  "AGENTS.md": {
+    "sha256": "930791246e83e18399dcf88e1a203cc4a7badcff46c9726ddbe25c772878e150"
+  },
+  "INBOX.md": {
+    "sha256": "18f65931f45b80a4ca6dfadd650feeb7235ea42d6588a0335c01662d97cbc89e"
+  },
+  "README.md": {
+    "sha256": "d4e148974d4f17573daf59be183c26b2e3fda613a9e973fafff25fdb4b9e29c2"
+  },
+  "amostras-revisao/da-escuta-a-conduta.pdf": {
+    "sha256": "4eabc71130bfda694d497ae935d7518cdb54d3075cf2f6016fd29c488bde5589"
+  },
+  "amostras-revisao/guia-visual-das-vitaminas.pdf": {
+    "sha256": "b192369a8f349626d3a3bd5d09f9b64c50298f66350985decce49f41ceaff031"
+  },
+  "amostras-revisao/mente-clinica-vol-01.pdf": {
+    "sha256": "306173db915819b175bfb2df361ea72e53e4b4eff6642a9b2fe7a9d43253aa25"
+  },
+  "amostras-revisao/mente-clinica-vol-02.pdf": {
+    "sha256": "d4cd43650e603c7a727d863ef00d3faf9f54351ac9ea65a90b58250909eac896"
+  },
+  "amostras-revisao/minerais.pdf": {
+    "sha256": "d1890437211370987ee438182b4df82c1b7b92815f8eb0c6bb913eec5bf87bd3"
+  },
+  "amostras-revisao/suplementacao-clinica.pdf": {
+    "sha256": "c9e1a09ba0a73d3a45381e97755d6469318f2b82342843c8a670a531260276b5"
+  },
+  "design-system/README.md": {
+    "sha256": "4f2fd02c7c6985764d2060488a1a0286505bbb5ae081510c6162fbf8e35246aa"
+  },
+  "design-system/components.css": {
+    "sha256": "fc7f2770f28bd405d75b28c0703f7d1c7762d85dd9eae4605eaeb63be5586b63"
+  },
+  "design-system/demonstracao.html": {
+    "sha256": "dc2a2f4d989ab1c825f31e95fed886fb62478d54547d1547f7593c246c596096"
+  },
+  "design-system/design-system.html": {
+    "sha256": "8787010e1db530fb0a0c11a0b3b54f8607b04e5682a9a8e32ecd3073b50bf8bc"
+  },
+  "design-system/estudo-contraste-titulo.html": {
+    "sha256": "4e579b54f72b85bcbd26e39ce9ef2ba221a454d6b9ecb6e27d3a0ff3559bead2"
+  },
+  "design-system/mycolor.space__hex=%23641D24&sub=1.png": {
+    "sha256": "6c94357e6645ee22052a0add9aa2ecf841582e40ab3d159b3fe5d24c817e1d84"
+  },
+  "design-system/tokens.css": {
+    "sha256": "5a6544586472678dc0798ccbcd374a94ee5572dd31c1e5ffee3935876d0d6837"
+  },
+  "docs/SEO-pesquisa.txt": {
+    "sha256": "842fbb00b3b456afee10f8e1ef727ff5539f5879d2fb3908c12f1b7e1f397f29"
+  },
+  "docs/_public/README.md": {
+    "sha256": "f7d2f9112aaf40229a8e69c73b483c0e26cc845076ef675213aa7de39bc22bd7"
+  },
+  "docs/_public/amostras-ebooks": {
+    "type": "symlink",
+    "target": "/home/cg/Documentos/01-DEV/PROJETOS/b2b-nutri/web/public/samples/pages"
+  },
+  "docs/analise-diagnostico/altura-carrossel-fichas-consulta.md": {
+    "sha256": "76214a885c98a03f854c2303b5f511df76583fd6ebfd82a544f06086f40753b2"
+  },
+  "docs/analise-diagnostico/captacao-confirmacao-email-entrega-guia.md": {
+    "sha256": "a63f6da494f012c04f29cab4ce9c9762198adce324be6e7236ed2630bbd47f2a"
+  },
+  "docs/analise-diagnostico/faq-home-serbene-b2b.md": {
+    "sha256": "64c8c98b7607cb1cff9f39cc59c9ccca4888eee7c24bc9219d871f9de3a332e7"
+  },
+  "docs/analise-diagnostico/fichas-consulta-rotacao-de-materiais.md": {
+    "sha256": "495144974464b5e9760ebd819197bee699a2c8adad7e3de429d634e8f9cb77f1"
+  },
+  "docs/analise-diagnostico/guia-antes-da-consulta-materiais.md": {
+    "sha256": "5accaa72bf55397c4b21aa76e3ea6bd0c48a5b69c52dbd2495b5b60676f94fca"
+  },
+  "docs/analise-diagnostico/historia-por-tras-home.md": {
+    "sha256": "e6328f6499b9db6a91728969e646c12be210b1b61cdf45b652cddfada90837bf"
+  },
+  "docs/analise-diagnostico/imagens-hero-antes-da-consulta.md": {
+    "sha256": "cfc5f7823c226c7303f50b75f3c4ccdf2717809d4e6eec681a149cd1d1ca9439"
+  },
+  "docs/analise-diagnostico/narrativa-problema-transicao-solucao-home.md": {
+    "sha256": "64053b9618518053f31bf3c0bf3210eea8d4daad6cb169b8f8933e97667e8ac2"
+  },
+  "docs/analise-diagnostico/plano-executivo-capas-amostras-catalogo.md": {
+    "sha256": "8622c5574a182623dc6c182fa905150fe62444dce8d3e4f6cd6df6601101fdb7"
+  },
+  "docs/analise-diagnostico/problema-home-hierarquia-tipografia-e-cores.md": {
+    "sha256": "1ec7df5e9e8d123be063f2751e77f9c510d2d1f99760e08a5642d761214e4d20"
+  },
+  "docs/analise-diagnostico/taxonomia-categorias-subcategorias-editorial.md": {
+    "sha256": "374d2990c9e7e1f6f2b55b1f6982202bf913e3e0b6d91808e9e9aadaa7adcb00"
+  },
+  "docs/analise-diagnostico/transicao-biblioteca-autora-faixas-visuais.md": {
+    "sha256": "5c498aa2dafd10e06f8204b87610bd5833b04ea749bb47b46fd6b1298975adcb"
+  },
+  "docs/analise-skills-b2bnutris.md": {
+    "sha256": "26adb15e5c842c3e06a237a3325c4a9803f2f83fdcda46a0c77c3c8312af478b"
+  },
+  "docs/bianca/README.md": {
+    "sha256": "522816284eea55e4a7eb863c1d28847dfbb0345583da3367eaa615ddaaca7df2"
+  },
+  "docs/bianca/images/Captura de tela 2026-11-24 164315.png": {
+    "absent": true
+  },
+  "docs/bianca/images/Captura de tela 2026-11-24 164420.png": {
+    "absent": true
+  },
+  "docs/bianca/images/Captura de tela 2026-11-24 164523.png": {
+    "absent": true
+  },
+  "docs/bianca/images/Captura de tela 2026-11-24 164535.png": {
+    "absent": true
+  },
+  "docs/bianca/images/Captura de tela 2026-11-24 164636.png": {
+    "absent": true
+  },
+  "docs/bianca/images/busca-nos-artigos.png": {
+    "sha256": "1d975ac1dc6db64112bb62e3d3e1b0c5f3f6a925efd47266bcaeb867e96c8cac"
+  },
+  "docs/bianca/images/categorias-e-formatos.png": {
+    "sha256": "60dc1e8c4ddb389452bc352098a8534e4f01c5f46b95692349c734b6894563a9"
+  },
+  "docs/bianca/images/categorias-e-subcategorias.png": {
+    "sha256": "4ec053601b487eb2fec66dcb537ddd00b299590dd73d4d271890b66461df0b46"
+  },
+  "docs/bianca/images/cnpj.jpeg": {
+    "sha256": "3451252744eb7a7158be3c161f70564f9952e373360a783c34ac3dfac48415bf"
+  },
+  "docs/bianca/images/escada-de-valor.png": {
+    "sha256": "5a61c00501e5a6056b350170dee24a8339919a07dcd0efa1afe062dca2a4ba1d"
+  },
+  "docs/decisoes-implementacao.md": {
+    "sha256": "140647f5f5ec6111c3fae0c2773dee3c7a7b3dcf97dadf85cefa9050edf2d159"
+  },
+  "docs/especificacao-fluxo-guia-email.md": {
+    "sha256": "bc4c01066e1d0aa3f3c5f3475fa6125198c0c8e0a4969f0b7d1ebda3fda1065a"
+  },
+  "docs/especificacao-seo-aeo.md": {
+    "sha256": "d6d96f8e3701af69c93fca52f4d275b525a6e8127e1f950e5b9ad3e69a9b1115"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-ebook-gratuito.png": {
+    "sha256": "56413a2b512eda637445f7de028490d60af37d8e973af8d2923501d3e79d9cf4"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v1.png": {
+    "sha256": "5f6e1fb86df05a98752dd97ac8bec260dd4ab5c47f87bd78502da944ac7054f1"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v10.png": {
+    "sha256": "6741c873761cc4d7fda32b9fff706d5e8945aa44b1a2970f1760d057069f8e64"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v11.png": {
+    "sha256": "ecc6a4ad2ad93ca55e541d105c1b4fdd103879d22e129110e562999860c283cb"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v12.png": {
+    "sha256": "445f81601b7df8e3c9f81d13ca864bb1c92b9250c5f844a08524f8d6131683a0"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v2.png": {
+    "sha256": "b3fcc126ace5d4584ba507e59410cbf146a359f7e488458141edf74ff27e71cf"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v3.png": {
+    "sha256": "9633520a6dd0a0aad783cc7f44f252e01f0a1c681df16853f459db894350d635"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v4.png": {
+    "sha256": "62237587594db045f1de31c9800851346b8dd9c8e5f5da7f16b1c816801add87"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v5.png": {
+    "sha256": "7514c21da9f4c6cd15f0e6e4155924ca07d6dc26be1a593474fdaaf443de06a9"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v6.png": {
+    "sha256": "000fb2758ae701b526d4d3b65df6246bba1284e3772f77174cbd8944a386be61"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v7.png": {
+    "sha256": "d3061ad95349b99e8a4dacb64d66760ab17a21108aa66e3b0993779bd428a471"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v8.png": {
+    "sha256": "823a6f4db2352fa3c1f2dcd6e8e8cec7fe26f00280a06be6457a0c40c1d52f4b"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-frente-v9.png": {
+    "sha256": "878242406ee3eddc14f10a17b70aa5d01f50af0f93eae5ffb8bba355eaffbf94"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-tras-consultorio.png": {
+    "sha256": "9e16d886452e31c0657c0d16d7eb9f29100bd21c750d561eae83609ee5839df5"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-tras-v1.png": {
+    "sha256": "ac48961a7862c6901d4b7d1be6d602e83dc93430afdcd977612ab584bb4300bb"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-tras-v2.png": {
+    "sha256": "52ba13d2fa959a16a32bab94038c3acf72cd38db4a5a222432a78871a0679c4a"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/cartaz-tras-v3.png": {
+    "sha256": "1aa72d371395dd62e4db5de402d6514fd6a297015dc5251c3f9dd00d7ec98145"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-desktop-v1.png": {
+    "sha256": "687fcd4c692b9bdb07c080d1ca842df6754380c08be6a9a2628df2dba2ee6b62"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-desktop-v11.png": {
+    "sha256": "66f8578724cc1f889f5dcf16a92489d316b0d6d18f29de21ae5ed973b7fc7ef0"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-desktop-v12.png": {
+    "sha256": "350950aae915f54b785fe55fa12402a4f36615361909c9b6189ec335dd03ecd4"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-desktop-v2.png": {
+    "sha256": "576140a1c938aabddbae114e81caf242821f2bb88763605210824052f0dea37d"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-desktop-v3.png": {
+    "sha256": "b3dcb246b2fb24caa3ef921de72729c6cc8d87b8640243ba22d251a1b869c35f"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-desktop-v5.png": {
+    "sha256": "78440f612e78f41758f472643d43b8db248bc5f105fe80922178dac5e98e8890"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-desktop-v7.png": {
+    "sha256": "ac9b3b42f96eb1dc5f507c73f71a55a4cd12e5101b89634fceea0f50a3e2e308"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-home-aplicada-desktop.png": {
+    "sha256": "a0f579196f70ea12bdf7d7d66b8b085d5eba86b6f06495c2975bacd4fcd83db2"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-home-aplicada-mobile.png": {
+    "sha256": "c61ba4b9207913a8d4940bfa4750a552413e619dc56e13eae84ec45b659086b5"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-home-aplicada-tablet.png": {
+    "sha256": "536fc9a8620e70831dafcefbd28082f698e94cad8d7c1e016cc393f10513efb3"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-mobile-v1.png": {
+    "sha256": "1f2d0fbce2bfebb2f9183c6e13da3dcac371efe3436744b3a5d90178b45fa5d9"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-mobile-v11.png": {
+    "sha256": "8db4560f7a48e97374e67db0a728ac42d138cb04732036ba715b5eb0d873e570"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-mobile-v12.png": {
+    "sha256": "67514f4c3e35dd1e69b060386d0ae6ad6289ea03fcbe78f59a67c710c07ca9ef"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-mobile-v2.png": {
+    "sha256": "8f34f05a0b83dd0b2364eb148da92ab4ffd9d887bbf5557478f4e09569cbfc2b"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-mobile-v3.png": {
+    "sha256": "8be73a7c678ab3adf0114d5a33884e943deebfbc5edf7d41260993ef880a782a"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-mobile-v5.png": {
+    "sha256": "d66379fe654478e41c72e8f4d14bc9e8b1eaf8327b8df93b0caa1f22c535fe94"
+  },
+  "docs/estudos-visuais/antes-da-consulta-hero/previa-mobile-v7.png": {
+    "sha256": "fcb9c6bffe0cbe1b1de957bd79a75515de33cd2e5bafd94f40ad9ead8f4e4a2c"
+  },
+  "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (1).jpeg": {
+    "absent": true
+  },
+  "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (2).jpeg": {
+    "absent": true
+  },
+  "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09.jpeg": {
+    "absent": true
+  },
+  "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (1).jpeg": {
+    "absent": true
+  },
+  "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (2).jpeg": {
+    "absent": true
+  },
+  "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (3).jpeg": {
+    "absent": true
+  },
+  "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10.jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (1).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (2).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (3).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (4).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (5).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (6).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (7).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (8).jpeg": {
+    "absent": true
+  },
+  "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55.jpeg": {
+    "absent": true
+  },
+  "docs/images/Guia Gratuito para Nutricionistas-1.png": {
+    "absent": true
+  },
+  "docs/images/Menos Improviso, Mais Cuidado-2.png": {
+    "absent": true
+  },
+  "docs/images/desktop.png": {
+    "absent": true
+  },
+  "docs/images/mobile.png": {
+    "absent": true
+  },
+  "docs/licenca-de-uso/B2B-NUTRIS_Especificacao_Protecao_e_Licenca_dos_Ebooks.md": {
+    "sha256": "01358c03fed112ec78dc9cfead8002f9c04249657ae2ba6f39beea53bd56f733"
+  },
+  "docs/plano-execucao-seo-aeo.md": {
+    "sha256": "112f4c2ad5340757a8566b3e4c02897af3e4cd0ce68aa43bec177e910a350bd5"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/README.md": {
+    "sha256": "d4399a9af99a5934dfec770c071ccfcfba35e2e102748d20da71fa09cc6df880"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/escopo-aprovado.md": {
+    "sha256": "4364daf9333df7b4ca91436a753ef7a84c13d8f80aa84f887fa2c4afc5f4a66a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-acervo.json": {
+    "sha256": "9975772800b259268999c98639e4985769800321d5c560683bf50c4624895950"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-artigo-1440.png": {
+    "sha256": "724308bdf23296a10aaf7a1a1effa4f93f4daafb29cdb28441245024431595fc"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-artigo-390.png": {
+    "sha256": "dbcc008262fee31563733fe81a0e48cd0034ce6ab82328645555a37bff03971f"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-browser.json": {
+    "sha256": "0e4afc5da4fd9dae7e9c2e1d2a29e9feea5d920500e606be29c93f114d7d2c51"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-build.txt": {
+    "sha256": "70f332c72070480a4766712eb8f107f83c32539278e896dfabd32be040aee1f7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-categoria-vazia-1440.png": {
+    "sha256": "591f02c0afbed5b7a1ca11086c8e181edaac9f817bee63cb17ae776d5bcc96a5"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-categoria-vazia-390.png": {
+    "sha256": "3630db6e97cb478c8da32200cb9a7dad4b2e4763804a26acce9c80bfd0930a42"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-ebooks-1440.png": {
+    "sha256": "7736a9effb053ef576b24d7bb24e6fcdaf3cc28b5f6e7deee4a20b238290ee60"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-ebooks-390.png": {
+    "sha256": "410f60862e2b34ec626abdefc22dc699952942632044c3a3a04d9e11100d81bc"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filter-scroll.json": {
+    "sha256": "7ee6d6983d7e5aa0f26c17b9e5332e793be7a292608bff0983061d064303909e"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-1131.png": {
+    "sha256": "145cafc8e52a769a92d9f22e7d1c815079ba8af1785108b19cb64d3e6ed27c2e"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-1440.png": {
+    "sha256": "ddea196702f2a1033b89814e42630ea6ab0d883db5e4e750d20fe426dd2c2e76"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-1920.png": {
+    "sha256": "5be32da9989901dc1ef12614cf17e980cd235842dcff02a905aebc0e67097c59"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-390.png": {
+    "sha256": "00f9742ecdec55086844784040bdc089e8eb2ff6cbf7511ba3949e86a4c4b7f2"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros-768.png": {
+    "sha256": "02b5940c2ad8d1871dbff2fad517e331372031b3cb6240956a49e0c849afff09"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-filtros.cjs": {
+    "sha256": "193ec2872d4474357ef5f9baa9d41902af886e9931089a03446e4dfe9c8451d3"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-git-inicial.txt": {
+    "sha256": "f6230bcf2c4ba6d83404102995eb2562bb90e62c4c0f6594034649fa42e3aeee"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-rotas.cjs": {
+    "sha256": "83635283bca21e98119ffddd65340c128716093406dc244c32b60c02ea9eaaa2"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-test-library.txt": {
+    "sha256": "4634f987a6606588053a71654c9c18689448c54da6aa00f1c265edac4bc0cdb9"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01-typecheck.txt": {
+    "sha256": "010ae8ea78075373a194601a1b61d53e531ae0d268460ca5d56ab77f2655dbc7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-01.md": {
+    "sha256": "ea0853095c0eae239136060949d94ba978f61bbec0d6f4896a261b7b300f7878"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-artigo-cabecalho-1440.png": {
+    "sha256": "14a045297ead8e69c1b38a24bd6383862a2d389559087d503f0755ee0a6d81f7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-artigo-cabecalho-390.png": {
+    "sha256": "87042d2f5e1a6cb0fc16bb3719ca6ba140155af216cc9f6344d2868f7a595729"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-artigo-cabecalho-768.png": {
+    "sha256": "9d91d6f08737c48fd8096e61789a27721e1490dc22dfa2c7bf62cdf2bc33343c"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-1440.png": {
+    "sha256": "26007e113934ae704aa61c26a413d8aa76eeadfafb0a538287b263597fbc7548"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-390.png": {
+    "sha256": "cfbf903e1489657fa3160abcca858d3a29fb4fa1d8f8670ffd7de1d2ca7f2149"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-768.png": {
+    "sha256": "05283df6766437708d4340e4dec0291538097ee86a1f2cea237d5860e13ee752"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-1440.png": {
+    "sha256": "5a8310b4fd00c35e9204a2955a78409191ad3105dd8c536e80863980c9189292"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-390.png": {
+    "sha256": "d9e625b71073263127fe49bc94859b5a6226cd1a7987a25c5f007b251b08fbe3"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-768.png": {
+    "sha256": "6bd706d61e18216ccd6d852231fa8025c4316c440aae9b34dca2a018f848b00d"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-gestao-e-desenvolvimento-profissional-1440.png": {
+    "sha256": "85422656e6e8f94a651c465e6fb72c34dfc7a110f386409597b68049d1061cd4"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-gestao-e-desenvolvimento-profissional-390.png": {
+    "sha256": "629ce353d6f0cf910bdd5e9fa48253b0f1670af5738f2661c0c9379d23f2941e"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-gestao-e-desenvolvimento-profissional-768.png": {
+    "sha256": "0da7395d91b74797d0983b8631cc03ae8d8319e953575131899be2176b208ce3"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutricao-e-condicoes-de-saude-1440.png": {
+    "sha256": "aff6bc70c767ec946b42d30e6ca7481a4621b978349ea3b377626e2ff0d50b87"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutricao-e-condicoes-de-saude-390.png": {
+    "sha256": "ef63f81b91d22b2ab43232bebdb480494ed110b42037f37fbd49df95a64e4c69"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutricao-e-condicoes-de-saude-768.png": {
+    "sha256": "3800c414453a5b7d61efe6cf5877098fec943420f187cfd146dae2e130e4470b"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutrientes-e-metabolismo-1440.png": {
+    "sha256": "943787c6416fbeae6c470659dab74f6009c8a83e0df00f44d55cbdf33119048e"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutrientes-e-metabolismo-390.png": {
+    "sha256": "643d3d53574134217659a32447a5ee35e78c42e18e8df6ce7ee3311bcd546b90"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-biblioteca-nutrientes-e-metabolismo-768.png": {
+    "sha256": "313d0db45dfeca710fb4df80a124273f74581fbbdffc321ca81c046c9d5ac58d"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-browser.json": {
+    "sha256": "0e4afc5da4fd9dae7e9c2e1d2a29e9feea5d920500e606be29c93f114d7d2c51"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-build.txt": {
+    "sha256": "2ba176aaa750407c34b009aaead4279b728f93d5e3b8fc1eda0c4f726874c642"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-detalhes.cjs": {
+    "sha256": "ba44c069d1d53b3bf7de59e872a7456762a5713b5bcbcf687efefe0a8988c534"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-detalhes.txt": {
+    "sha256": "1deb02a5dc7b681ff2294908367b134d257bd7e44b4108ef31f8f3d416372c49"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-diff-check.txt": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebook-identificacao-1440.png": {
+    "sha256": "e163413c8c2d5de072d92b6d21d9e2e867bd7bd1ced82ebe49105f2a7f8fc657"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebook-identificacao-390.png": {
+    "sha256": "af9f8b332243abdc05e00e6fea20443bb863782c07e0c06bc887e39290124ad7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebook-identificacao-768.png": {
+    "sha256": "402c43c96e67bd9068dcc2c9716e1f7472ac1ff1a1b70c17f647c4fc280b1508"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-minerais-1440.png": {
+    "sha256": "6a12904d723d77b8893d263ac84c2865220a2f32907ab4a9aca854fa89678b44"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-minerais-390.png": {
+    "sha256": "b348d868d99a0cfc9d065fc836d1d8bc8e452e7935584b96184b6bc844661b2f"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-minerais-768.png": {
+    "sha256": "88a0277b0a0015c55babda3270d3ceb39f4e8c502c62d72593228ff8c26020f4"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-o-olhar-comportamental-na-consulta-nutricional-1440.png": {
+    "sha256": "8ff581768c749dee1f098e272699813a2d5947cf7fbf314c05c0f63c9603e1e5"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-o-olhar-comportamental-na-consulta-nutricional-390.png": {
+    "sha256": "bb45bcb78e0fa77a7f59ac788be4ea04677a3051b30f71d86b683f906467a339"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ebooks-o-olhar-comportamental-na-consulta-nutricional-768.png": {
+    "sha256": "5f2cf144f3dfb2c667e6a2217c3b9cc96a3ebfe3f3255aedda8ee780e639d7cb"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filter-scroll.json": {
+    "sha256": "cd6dd34a83aa40fdbf41e9aa817fe328d0bf0ff6ab66aead6e4062a3eff5187a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-1131.png": {
+    "sha256": "145cafc8e52a769a92d9f22e7d1c815079ba8af1785108b19cb64d3e6ed27c2e"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-1440.png": {
+    "sha256": "ddea196702f2a1033b89814e42630ea6ab0d883db5e4e750d20fe426dd2c2e76"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-1920.png": {
+    "sha256": "5be32da9989901dc1ef12614cf17e980cd235842dcff02a905aebc0e67097c59"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-390.png": {
+    "sha256": "00f9742ecdec55086844784040bdc089e8eb2ff6cbf7511ba3949e86a4c4b7f2"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros-768.png": {
+    "sha256": "02b5940c2ad8d1871dbff2fad517e331372031b3cb6240956a49e0c849afff09"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros.cjs": {
+    "sha256": "e092fdab08e4c1ea19b580d9517ccc2b697dd2cdfc48c32710492e80caebd308"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-filtros.txt": {
+    "sha256": "c2ac685fba727b2623ccad9c9d6ef824df67bd1dc230f365719d3a2c8ea72c7b"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-git-inicial.txt": {
+    "sha256": "d5a0f2f2edcba09c29b7569901693de2784b8e6dd3b3b66110293e29686eda62"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-minerais-card-1440.png": {
+    "sha256": "4191fa0a31c2a2ffd5b027feb7585d35eac95e0e1e27c612a3292e9124b478e6"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-minerais-card-390.png": {
+    "sha256": "8e5037d9c29e701de6030b599fcd787edb5d51e73010d54cf17acc7632d1529a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-minerais-card-768.png": {
+    "sha256": "ae25a8bbb41f7ed50530661872a76d9380a7a4cb674dcbfd18220c385040110d"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-multiplas-dom-1440.png": {
+    "sha256": "b5bf4a5ad8ec7f6eee3e64cffdf4536aa6ef488d1122e57318057d0c3c2ff658"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-multiplas-dom-390.png": {
+    "sha256": "a50a9ea060e0531caa875252a7e952f2d45e152ba0d1e1ccf4199629476daa12"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-multiplas-dom-768.png": {
+    "sha256": "8fd724184c7530035184e5ef0adf97577091873a6f820bd1ed0e0b1974336b51"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-preservacao.json": {
+    "sha256": "768434aaff8bc83bc5e1558969d7a5ed6412871ae991c25140fc39705d67a2eb"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-rotas.cjs": {
+    "sha256": "f36032cd1f73de91f985f01c87db427f4ad67daff5131597d542019cb91fba26"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-rotas.txt": {
+    "sha256": "d656e5520a39c04684b4f60b6f763e784dbca46700b0c92c9db2244707afda53"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-ssr.json": {
+    "sha256": "b2acdbb6ae05cc23a59774856a9b1ec910d543a7786b93d6c2f1822371246524"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-subcategorias.cjs": {
+    "sha256": "b03fb500690103026d9cdd1341ce205d7e5226d979aa62770d6b995f6aa3974f"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-subcategorias.json": {
+    "sha256": "1d9112906ec1c82c0ff386d8f5265003f67d760d92333eb4c89958c8be175672"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-subcategorias.txt": {
+    "sha256": "736263f2b11ff02315e5b3fbf74932ee7d07cfb5a36401bf22b097fefb22b49c"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-test-library.txt": {
+    "sha256": "f77a711c69538b1da7b6b3c3a80592afd0d7026a3068966217d5f732189a2682"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02-typecheck.txt": {
+    "sha256": "010ae8ea78075373a194601a1b61d53e531ae0d268460ca5d56ab77f2655dbc7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-02.md": {
+    "sha256": "4c3bc46a94c48f4cc20a0c638caa6e3e13262501181885ca4944e6c3a984d52f"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-1440.png": {
+    "sha256": "7edb91991398749e9f512a53c667263eb7598657142d826e47c1fef21e5e772f"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-390.png": {
+    "sha256": "e900cd3e7e340f756139976e3668587a7e3fe7d9de60e827a0e6e73323617bb5"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-768.png": {
+    "sha256": "71adf814f0cfb0ba8337dea3667495c2b16d067b1d187a86c0a265f705b0dcfa"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-1440.png": {
+    "sha256": "f0c91c3de76c16254ec545c63d5811381fda6b4f21716b49c114785fe4785106"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-390.png": {
+    "sha256": "16e85932dc2f5833c3185e1f3b86af02d0cc615127a0a84e4e398e1efce1b856"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-768.png": {
+    "sha256": "5339f0ee311a0caad6f4cd7eca57b27c53583ee655bba20e5a7d9d3f59bc47a8"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-1440.png": {
+    "sha256": "5a8310b4fd00c35e9204a2955a78409191ad3105dd8c536e80863980c9189292"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-390.png": {
+    "sha256": "d9e625b71073263127fe49bc94859b5a6226cd1a7987a25c5f007b251b08fbe3"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-artigos-interpretacao-do-magnesio-serico-na-avaliacao-clinica-768.png": {
+    "sha256": "6bd706d61e18216ccd6d852231fa8025c4316c440aae9b34dca2a018f848b00d"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-gestao-e-desenvolvimento-profissional-1440.png": {
+    "sha256": "85422656e6e8f94a651c465e6fb72c34dfc7a110f386409597b68049d1061cd4"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-gestao-e-desenvolvimento-profissional-390.png": {
+    "sha256": "629ce353d6f0cf910bdd5e9fa48253b0f1670af5738f2661c0c9379d23f2941e"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-gestao-e-desenvolvimento-profissional-768.png": {
+    "sha256": "0da7395d91b74797d0983b8631cc03ae8d8319e953575131899be2176b208ce3"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutricao-e-condicoes-de-saude-1440.png": {
+    "sha256": "aff6bc70c767ec946b42d30e6ca7481a4621b978349ea3b377626e2ff0d50b87"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutricao-e-condicoes-de-saude-390.png": {
+    "sha256": "ef63f81b91d22b2ab43232bebdb480494ed110b42037f37fbd49df95a64e4c69"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutricao-e-condicoes-de-saude-768.png": {
+    "sha256": "3800c414453a5b7d61efe6cf5877098fec943420f187cfd146dae2e130e4470b"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutrientes-e-metabolismo-1440.png": {
+    "sha256": "323818a168395363bacc0408055acaedbd25767fdbe2e590361e3aa531c5d9e6"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutrientes-e-metabolismo-390.png": {
+    "sha256": "5db41ab2eb5b7c2b3f5dfdc13689af9e42162e50813975202b1643a7702a1680"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-biblioteca-nutrientes-e-metabolismo-768.png": {
+    "sha256": "e201bc83133024795f37f0dbc6965c84598a8d9ed5442b6ede644a0e9879de02"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-botao.cjs": {
+    "sha256": "b73ba82fb243613ff87e50721becce1c7f0a52946b143afb0d14ea238cf67493"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-botao.json": {
+    "sha256": "052b6864c3925218c45ef30f21f617f086cf37931c930ba2d98c25f0bc60c51a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-botao.txt": {
+    "sha256": "052b6864c3925218c45ef30f21f617f086cf37931c930ba2d98c25f0bc60c51a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-browser.json": {
+    "sha256": "7241a77ae35c598754d007db2956a71218867f4ac3e0000dcc5e2b29307a1813"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-build.txt": {
+    "sha256": "67e2a7999102b59b557560a28554aa312626d0dd2ae9be6429f1233928726e03"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-diff-check.txt": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-filtros.cjs": {
+    "sha256": "69b571ce3e6e346d7e2b3bef2ca516e656ba206f41795b375c9ed4b597cdadb7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-filtros.txt": {
+    "sha256": "42875d185b7b4ec0787613e82258693a5925ff7b75c2c181bab0f1495b5f7db3"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-minerais-1440.png": {
+    "sha256": "6a12904d723d77b8893d263ac84c2865220a2f32907ab4a9aca854fa89678b44"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-minerais-390.png": {
+    "sha256": "b348d868d99a0cfc9d065fc836d1d8bc8e452e7935584b96184b6bc844661b2f"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-minerais-768.png": {
+    "sha256": "88a0277b0a0015c55babda3270d3ceb39f4e8c502c62d72593228ff8c26020f4"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-o-olhar-comportamental-na-consulta-nutricional-1440.png": {
+    "sha256": "8ff581768c749dee1f098e272699813a2d5947cf7fbf314c05c0f63c9603e1e5"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-o-olhar-comportamental-na-consulta-nutricional-390.png": {
+    "sha256": "bb45bcb78e0fa77a7f59ac788be4ea04677a3051b30f71d86b683f906467a339"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-ebooks-o-olhar-comportamental-na-consulta-nutricional-768.png": {
+    "sha256": "2d19b91d48be6ebf451546eec987e018299830d755e13325368088e251eb3d5c"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filter-scroll.json": {
+    "sha256": "7cfa2f961cd5c3c9e5b40abf5951ec5512b4a2c74a5edecb1c7cfab12f11d822"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-1131.png": {
+    "sha256": "145cafc8e52a769a92d9f22e7d1c815079ba8af1785108b19cb64d3e6ed27c2e"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-1440.png": {
+    "sha256": "ddea196702f2a1033b89814e42630ea6ab0d883db5e4e750d20fe426dd2c2e76"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-1920.png": {
+    "sha256": "5be32da9989901dc1ef12614cf17e980cd235842dcff02a905aebc0e67097c59"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-390.png": {
+    "sha256": "00f9742ecdec55086844784040bdc089e8eb2ff6cbf7511ba3949e86a4c4b7f2"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-filtros-768.png": {
+    "sha256": "02b5940c2ad8d1871dbff2fad517e331372031b3cb6240956a49e0c849afff09"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-git-inicial.txt": {
+    "sha256": "bef7d713c098fa9029174dd0939bd81f7ae6a022ccfdad55f1bd67e68415c30a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem-1440.png": {
+    "sha256": "b61a72ebda364eb8113cc2696da872578b465054aa33395d178448c6b5264ec7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem-390.png": {
+    "sha256": "13a8265ff751738af2f941e247890daf07bc2fff4e1fcc179b144199d3ed4d11"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem-768.png": {
+    "sha256": "785849717f837084d03a2b038c503b56c6a445081652097c799e3fb8ebbf8f1f"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem.cjs": {
+    "sha256": "25800f07c2b74d153bc18c55dfc486ed6d6a60f61871512e65edc192445b57b8"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem.json": {
+    "sha256": "337abe4f2536a3800d7affa0f31a4b9f9afb6472d2b5dea8a32332153f56a179"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-listagem.txt": {
+    "sha256": "6b0dfc75b6f68092ee9ff0ba5c4ad9128e9478949238ba03307015625b02e6bc"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-preservacao.json": {
+    "sha256": "dc97f1f7228b815fa03012444f1021340a65abc6a417090ec31f600f010c423a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-rotas.cjs": {
+    "sha256": "bb75daf696b93bdf0aca9c55ed9dc0aa9f92470019e50e8090d90ae75cdd6e9a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-rotas.txt": {
+    "sha256": "37ac8acc1420c62c4c16ecd976b8c50ae85f15cd46f5d915832bc21c07860666"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-sem-resultados-1440.png": {
+    "sha256": "f967199e7439abdff343a22c854d86ed2c796f3d01bc4f38ec7f784783a82c79"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-sem-resultados-390.png": {
+    "sha256": "55cef58d57873dab1af912f0783474b5fffabf36d82aa6fa6c7ce446ebff27f9"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-sem-resultados-768.png": {
+    "sha256": "676eafb809d44eb94966c24737b321559a0f7f43a6c67c7ad77acb1af125cb0c"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-teclado-1440.png": {
+    "sha256": "10d35956634e413967e9661c63c75afce44eba128c9e028e823837f7f02a19a9"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-teclado-390.png": {
+    "sha256": "72995394d47077aa1e2be5ed3881c1b950b87fe4de99f6961f1a1a7c536db59b"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-teclado-768.png": {
+    "sha256": "ec9acc67c52883f100264b615f7a464e0b92a235238694f984b57b421096cb87"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-test-library.txt": {
+    "sha256": "24ac9fc3efe52800fbad479f0a5ae15122588beaf0359c98999cf975bd6577d3"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03-typecheck.txt": {
+    "sha256": "010ae8ea78075373a194601a1b61d53e531ae0d268460ca5d56ab77f2655dbc7"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-03.md": {
+    "sha256": "2c2394e427d4634bff58830e3963e50bf1106af4ced3523245fe0086be41208a"
+  },
+  "docs/reestruturacao-categorias-biblioteca-artigos/plano-de-acao.md": {
+    "sha256": "1b4cc33f82b367b609459980f9d06796c41e90a70e48901a0fe48c159a65d016"
+  },
+  "docs/refatoracao/decisao-tecnica-integracao-guia.md": {
+    "absent": true
+  },
+  "docs/refatoracao/especificacao-cp-home-04-solucao.md": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-1440.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-320.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-390.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-420.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-499.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-720.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-721.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-899.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-900.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/evidencias/cp-home-04/cp-home-04-986.webp": {
+    "absent": true
+  },
+  "docs/refatoracao/plano-refatoracao-home.md": {
+    "absent": true
+  },
+  "docs/roteiro.md": {
+    "sha256": "911d676a1b7e117072dbe05a719ffcc41f1dacacfe29f1f556eb64b691fdf0ea"
+  },
+  "docs/seo-audit/audit-pages (1).csv": {
+    "sha256": "d95166c2a8832c599681f8b41f9285f494c008ec9d9598f56b2d35068a29f222"
+  },
+  "docs/seo-audit/audit-pages (2).csv": {
+    "sha256": "d8652c54109911657cbebf798707d3d44fcb5603ce75b153ed2e7df5e76376b5"
+  },
+  "docs/seo-audit/audit-pages (3).csv": {
+    "sha256": "448cdff42798d4c733ab66a310a75c25fc20ea54a1d0c03edb77ef510a310f2c"
+  },
+  "docs/seo-audit/pendencias-atuais.md": {
+    "sha256": "bdff2b938d86db8d6d223397fffcd4168982a20cf16f4260c23aeb5d03c8839e"
+  },
+  "docs/seo-audit/seo-audit-2026-11-20.csv": {
+    "sha256": "41adc9d7dd03ae99ba170c5e2c1773e65faeb5d023c7c6245435747cbf6d0bcc"
+  },
+  "docs/seo-audit/seo-audit-2026-11-20.md": {
+    "sha256": "e0aab347c252baae9d1bbe4cd82dd344a0afa1965746e4cbce935190eff648bb"
+  },
+  "docs/serbene.com_.png": {
+    "sha256": "719f63d301f24ec6cdffa162906f3afeed536cff9fa7156042e651b584097614"
+  },
+  "editorial/README.md": {
+    "sha256": "355eae291a109a24288ff95b1f3780c43c6ee65d6f3d7c6e8104121e639022d7"
+  },
+  "editorial/pendentes/comportamento-alimentar/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/pendentes/gestao-e-desenvolvimento-profissional/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/pendentes/nutricao-e-condicoes-de-saude/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/pendentes/nutrientes-e-metabolismo/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/pendentes/pratica-e-raciocinio-clinico/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/pendentes/suplementacao-nutricional/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md": {
+    "sha256": "7236e68dfc5f331df03912024f64531cb71bc57cec0563d69b08516baba16cc8"
+  },
+  "editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md": {
+    "sha256": "93914695e8a7a5afe63835bfd43436ca7434fab4532d8a4d371cd182e75736fd"
+  },
+  "editorial/publicados/gestao-e-desenvolvimento-profissional/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/publicados/micronutrientes/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md": {
+    "absent": true
+  },
+  "editorial/publicados/micronutrientes/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md": {
+    "absent": true
+  },
+  "editorial/publicados/nutricao-e-condicoes-de-saude/.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "editorial/publicados/nutrientes-e-metabolismo/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md": {
+    "sha256": "52d84512289a65eda0638ed74727e427f8b7b07ccb8f20ef07460a557976ca92"
+  },
+  "editorial/publicados/nutrientes-e-metabolismo/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md": {
+    "sha256": "08551a46a23db294e301944bbd80e9296f727a65367d73cb171e54e75c690683"
+  },
+  "editorial/publicados/pratica-clinica/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md": {
+    "absent": true
+  },
+  "editorial/publicados/pratica-clinica/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md": {
+    "absent": true
+  },
+  "editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md": {
+    "sha256": "72222211ffa4b683fd414e638f1e8cc4c7d03523af817ce357b7ed63de8b519d"
+  },
+  "editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md": {
+    "sha256": "0fb8b093eb4b82a7111c9a21ff93be20efb617e2b4e5c18662ed7f507b48877b"
+  },
+  "editorial/publicados/suplementacao-nutricional/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md": {
+    "sha256": "3c5c9da38c2ccba816bf0e6071676576f9802494074f54215636f7fc232b37ce"
+  },
+  "editorial/publicados/suplementacao-nutricional/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md": {
+    "sha256": "eab3eafc8c9679f9545acad9b94398e7a415f8031499c5bd2ca628082e79b379"
+  },
+  "editorial/publicados/suplementacao/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md": {
+    "absent": true
+  },
+  "editorial/publicados/suplementacao/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md": {
+    "absent": true
+  },
+  "roteiro-enxuto-home.md": {
+    "sha256": "4a8f7597c89c0494e97c16713f86aef34b53877be6f18fa3965ce391b0d8c87d"
+  },
+  "sessoes-home.md": {
+    "type": "symlink",
+    "target": "/home/cg/Área de trabalho/b2b/.agents/skills/landing-page-design/SKILL.md"
+  },
+  "skills-lock.json": {
+    "sha256": "433b47a51057dfb2635a342664189baf6ce71327853c6aa50220af0a11b1b262"
+  },
+  "web/.env.example": {
+    "sha256": "1707b58d2d7552e29572bf3b63df88c87ef9a5555964a0bb999e9358897cbfd7"
+  },
+  "web/.vercelignore": {
+    "sha256": "e14075e27aaf80ef12e41023b16d46216237dbd7410319f29f98de5add5850f0"
+  },
+  "web/AGENTS.md": {
+    "sha256": "eaa155f2c05ccba391b2cbfef197f9ef1b455eb62a89b0d2895f935f1a940c3c"
+  },
+  "web/app/api/contato/route.ts": {
+    "sha256": "7350c3b9e0da6691c2d686226e9236054a6cf2f23b919936fbad76adb1c432c5"
+  },
+  "web/app/api/jobs/anonymize-resolved-contacts/route.ts": {
+    "sha256": "72ae6a81ef75f05cfbbd97301fbf78700759e74304dbbebf27da010d80a0c1f5"
+  },
+  "web/app/api/newsletter/route.ts": {
+    "sha256": "d53f6fdfc8656771aa01fa4142009b17e36477936ce73773d39cde6037101e5a"
+  },
+  "web/app/api/newsletter/unsubscribe/route.ts": {
+    "sha256": "7ca098075645b448a24bfc77374800bbdf5953832f9a076340c2efa9a64fa3f0"
+  },
+  "web/app/biblioteca/[slug]/page.tsx": {
+    "sha256": "66036908b4ac239a07090643c31d2359dbf3867ff489fa4950c67b79256eafa2"
+  },
+  "web/app/biblioteca/artigos/[slug]/page.tsx": {
+    "sha256": "7f16f343a345e41fe5bc99b89f927ca583993aa60835f2ce101b51850f296dbd"
+  },
+  "web/app/biblioteca/artigos/page.tsx": {
+    "sha256": "ca5cf512c468e01a0bc39c4a4087a5f986f3a84561338beeaf6835d7c637ad19"
+  },
+  "web/app/biblioteca/page.tsx": {
+    "sha256": "284befe279574f3be1371614ea0dab5f6f5cf493a2d3db3c0b6631204ed4f825"
+  },
+  "web/app/ebooks/[slug]/amostra/page.tsx": {
+    "sha256": "bf6d25eb07869e4f5851359ead31ed80c5d34d37649e8122c04273e200f120c0"
+  },
+  "web/app/ebooks/[slug]/page.tsx": {
+    "sha256": "1b6ec8b20b12032ab7f81965417ad8ab11e847942f37badd0659275a4b5ea045"
+  },
+  "web/app/ebooks/page.tsx": {
+    "sha256": "ac64bab25e8173605177f9d63e589aa7dcb03c9baa53e763e1f66225582de589"
+  },
+  "web/app/globals.css": {
+    "sha256": "134b2f1bdd7e166ab977a0c647ddc3276326fafbd6364209b61e58927a99cde0"
+  },
+  "web/app/icon.png": {
+    "sha256": "e3ab22f62a30b35888b43895f88ae9e6c7fe5c8b849f107c5c140c65ca41a06e"
+  },
+  "web/app/layout.tsx": {
+    "sha256": "03968ebf3724d48a7e38d838d138e17794e45331f1275307450c4a54b6ed9102"
+  },
+  "web/app/not-found.tsx": {
+    "sha256": "989ae08638efe4ee20cb410bfe322ccbbbe684a24f1be8716865b139f5ceb0d1"
+  },
+  "web/app/opengraph-image.tsx": {
+    "sha256": "0560d3b933e580087c5577a4a70008bfa2046a82bee9a99c384e6bd6ccadcbbc"
+  },
+  "web/app/page.tsx": {
+    "sha256": "c98c43377c7ac40f31aa4a0ce7213056e63c914a96e035e6f407c987312c6920"
+  },
+  "web/app/privacidade/page.tsx": {
+    "sha256": "20e4f0af00d13fa661fb3cc287f4d95336cacc0723285ebd4a0208c277dd5598"
+  },
+  "web/app/robots.ts": {
+    "sha256": "659f1f69a80aafb146d3580b6d6292ea4a8e33ccfea50069d7db54d7ef65dae7"
+  },
+  "web/app/sitemap.ts": {
+    "sha256": "d30d6477f61096f8d12bdd214f321e0e02e5cd3f33ed76aae7f42c5cc49fd9d4"
+  },
+  "web/app/termos/page.tsx": {
+    "sha256": "64f1ec272626d8f9cdeebec198ac31c083c347cf806b895df69bf76dba95030c"
+  },
+  "web/components/book-card.tsx": {
+    "sha256": "400aeaa911f2017c97d26435adb026d6d624eaef7990fe6bde251794f19506b3"
+  },
+  "web/components/breadcrumbs.tsx": {
+    "sha256": "ac4d82b892e380a78d4277420dcecc9de044a9b741342f5bc2ae0e9a50d7d848"
+  },
+  "web/components/content-subcategories.tsx": {
+    "sha256": "c0f562833e8615c2ee989fb1545cf70157761fbb936b583fc9a27fdb42b6c848"
+  },
+  "web/components/ebook-catalog.tsx": {
+    "sha256": "7958333913c74787b66eeeb6c591f56b601f2511d48f63fb643337338d6a80f6"
+  },
+  "web/components/guide-capture-form.tsx": {
+    "sha256": "623448a4df0335b719c592cbe8208cfb1631d37758842151c36462f31648cabb"
+  },
+  "web/components/home-hero-interaction.tsx": {
+    "sha256": "ef3b389de486d7bf770efe9862c4b003b4b06766b251611e511fef83350f466d"
+  },
+  "web/components/home-hero-slider.tsx": {
+    "sha256": "628ab490135992efecbfaaaf006c062fe29db643efdb52ab9c3b562d019fd167"
+  },
+  "web/components/home-history-section.tsx": {
+    "sha256": "b6f87d5e9239f8b7ee7fdcbf2e1f65882059a4aa44ed388a6dc10019c9d4f15d"
+  },
+  "web/components/home-library-articles.tsx": {
+    "sha256": "746389c6c001ffc8f04b302bf629289b6e4154a23121c01cd16dac0a1d256209"
+  },
+  "web/components/home-solution-demo.tsx": {
+    "sha256": "07d47284bbfd323c4f3cc0f3b3cac616635b91380afc911188038ef86bdcbb1c"
+  },
+  "web/components/home-solution-material.tsx": {
+    "sha256": "081d962c29b98608f60dfa507eb0f5cff92731b8ebcd702f93336fed447389e0"
+  },
+  "web/components/home-solution-sections.tsx": {
+    "sha256": "273c403c78329f2d97fc88e2e3e9c3043b06e41babd93807b43b48b0c5abeb48"
+  },
+  "web/components/institutional-placeholder.tsx": {
+    "sha256": "ccd891b31c23ba3287d34686c38abc62039a52d3fd43b26ffdfb95c23dbd78ae"
+  },
+  "web/components/library-article-browser.tsx": {
+    "sha256": "bf90ba142e6830bff3a3ce42064623fde3cff0c7c9ca58ee9c008af2ee0bc133"
+  },
+  "web/components/library-article-card.tsx": {
+    "sha256": "8298fa12115c3e8d87520c7d1c12f50c54975b149acca90da8d6cbe827558561"
+  },
+  "web/components/library-category-card.tsx": {
+    "sha256": "94767193f99f98fa840ec50b11c658a26be980a0cfc74f4cfbbe2155ba686600"
+  },
+  "web/components/local-test-forms.tsx": {
+    "sha256": "801c97eb9581d6d335a7b72ed117ea848f163dbf336036a27a95e642a888cbaf"
+  },
+  "web/components/mobile-menu.tsx": {
+    "sha256": "3384655f5923c3353442b02726ace295657149b49534505464d03b5bf25b6434"
+  },
+  "web/components/sample-reader.tsx": {
+    "sha256": "7ce76abc5809b7a2064760aa6b1924fa7aedeac7c7261698d05033e2b1dea2c3"
+  },
+  "web/components/section-heading.tsx": {
+    "sha256": "02f76c37448ec2e39534b3ce091cc185c4e2138e837755ab28aa043fbfe36d3c"
+  },
+  "web/components/site-footer.tsx": {
+    "sha256": "b9fb408a451f7e25ef45951d58dd9a52c6da4b259f05011ecbdb117ff45c916f"
+  },
+  "web/components/site-header.tsx": {
+    "sha256": "9fc58e2c892d2b748064e202fbf7303a0ae7bdceeb475a7349a32cd3182e4179"
+  },
+  "web/components/structured-data.tsx": {
+    "sha256": "44443450323088c7f46edb8e579ea040a0a199ef40dc655412a0718d0bba3c12"
+  },
+  "web/content/library/articles/.gitkeep": {
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "web/data/content-taxonomy.ts": {
+    "sha256": "27efcab178f771b555bc67ecfe5a949cde71dfeec68ba0950a30c2abd2b584bd"
+  },
+  "web/data/home-books.ts": {
+    "sha256": "063c2125828d62060399ee69b9a4d846297ada1eea0937670faa255b5c65ba25"
+  },
+  "web/data/home-testimonials.ts": {
+    "sha256": "eb0d9d30af1077792466737df4a293e72a95012e0afb80d4c4a3e8aec77c0a01"
+  },
+  "web/data/library/articles.ts": {
+    "sha256": "2a746e8f9e186434bdd3613fc5fc4dfc62ae35591015773a1916b613f9f1931a"
+  },
+  "web/data/library/categories.ts": {
+    "sha256": "3d3371970f1e22746d871117d54d6677d3c9d4da467d8b0897f90b8bda210181"
+  },
+  "web/lib/content-classification.ts": {
+    "sha256": "a230f0ac67e325298f6838df8b11590a865a74a05793d66ffdb4986cbfef86e6"
+  },
+  "web/lib/forms/email.ts": {
+    "sha256": "fd369a3fa46b946ce37ddd8d8ecbacd1d3b30084cd0d0560de64860ffeb61702"
+  },
+  "web/lib/forms/handler.ts": {
+    "sha256": "7540ff448949e47a82192688d1909a9e17220a6bdc54efc7370ee446d22b682f"
+  },
+  "web/lib/forms/retention.ts": {
+    "sha256": "ab1da9eb25bb229c46746647612f98f08ae13c0afb86dc1ae6cb1c516887c275"
+  },
+  "web/lib/forms/shared-kv.ts": {
+    "sha256": "b041c51c665238a2b5a3a3bfeb474ccd336270efb2970d1f999a628c9c951508"
+  },
+  "web/lib/forms/sheets.ts": {
+    "sha256": "42f1d0b01c1455b61b76d3f7ed2a12a6faddc97d4d15cd16b3d827dbb7e6c998"
+  },
+  "web/lib/forms/submissions.ts": {
+    "sha256": "e309adf2c55533c8865e9e995ada5b8f6781058c379bd250722e002ef2bee63a"
+  },
+  "web/lib/forms/unsubscribe.ts": {
+    "sha256": "f1c1bb9413138e99c266c4c83cb7a0b0de1d961450abe398ffdb5238cb136f99"
+  },
+  "web/lib/library-browser.ts": {
+    "sha256": "c871fc28a0123b0ea4b71980dc916e521c3045a597edfdffcd9687c5e21ec21e"
+  },
+  "web/lib/sample-pdf.ts": {
+    "sha256": "aa159ac29efed392c48fd42fb2d109c754265b783af7d0bed1b7062cd181fd4a"
+  },
+  "web/lib/seo.ts": {
+    "sha256": "d74b3544963bf4dd7a134ae883b004b5d1c2eacdff7d71b58a7e7f665bf8481b"
+  },
+  "web/mdx-components.tsx": {
+    "sha256": "cec3db7ec4ca18e918b2dfad0353a7fae0d125f394e5e23d0c1c40340e78775b"
+  },
+  "web/next-env.d.ts": {
+    "sha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b"
+  },
+  "web/next.config.ts": {
+    "sha256": "33cad940bfaa217aac4500c8a9e536bb0de4ed6f7935411c7e7c3b04f53f0eb9"
+  },
+  "web/package-lock.json": {
+    "sha256": "586738134edbee50a039791b284ed5d6be5a3be53585a22ff674ea540226bf25"
+  },
+  "web/package.json": {
+    "sha256": "7f3ce1f0bfc5f9c00b482e2059d8162af8c53d01359100c467dd01483c82f489"
+  },
+  "web/public/googlef84cd06f38ece4e5.html": {
+    "sha256": "10d77f8bc8ef221605a1512f743c2d44d967511456c240c8f36c51a3172c2158"
+  },
+  "web/public/images/bianca-home.png": {
+    "sha256": "abd76b4779e1d0801806d7a491b70d834901f09c90d20ac85e7f9271486cfaa7"
+  },
+  "web/public/images/books/00-antes-da-consulta.png": {
+    "sha256": "e5f29ea9f284d208bdffdf24e352bd2f94da95eae14087df07999f9156306fc3"
+  },
+  "web/public/images/books/01-o-olhar-comportamental-na-consulta-nutricional.png": {
+    "sha256": "35d65027f8c6962b319bef2f38d12c36536627402e0624c74dbbf41fd9f456e3"
+  },
+  "web/public/images/books/02-por-tras-do-comportamento-alimentar.png": {
+    "sha256": "21b9b00e2a0cf76c9b82626bedd38e5444db41d3e61de0a2f3ab9d14f5dea835"
+  },
+  "web/public/images/books/03-da-escuta-a-conduta.png": {
+    "sha256": "d03310e8d7d8bbb88e8b48c9ad57aee47a2d7508853d45827d6a8a4dc234314c"
+  },
+  "web/public/images/books/04-guia-visual-das-vitaminas.png": {
+    "sha256": "a7217794417c28fb8b323091970c8746b69ab4af2070adfaae4b668bc55e22cc"
+  },
+  "web/public/images/books/05-minerais.png": {
+    "sha256": "b6ad18aa4112c3e60a663a30b908e10ad11ef98acc3fd3fd192cef63542a6b64"
+  },
+  "web/public/images/books/06-guia-pratico-de-suplementacao-na-pratica-clinica.png": {
+    "sha256": "df0dc17a6408b8b52300daebd8cf133d89c363ad752c6327f764cdfb150e108b"
+  },
+  "web/public/images/home-guide-poster-back-consultorio.png": {
+    "sha256": "9e16d886452e31c0657c0d16d7eb9f29100bd21c750d561eae83609ee5839df5"
+  },
+  "web/public/images/home-guide-poster-back.png": {
+    "sha256": "12338b6e8d7e021c3725d5dc6dfd9fcd5aad081efb9cd3fb43cf1c385f77ac7d"
+  },
+  "web/public/images/home-guide-poster-front-antes-da-consulta.png": {
+    "sha256": "56413a2b512eda637445f7de028490d60af37d8e973af8d2923501d3e79d9cf4"
+  },
+  "web/public/images/home-guide-poster-front.png": {
+    "sha256": "c64815b113d74d2e42225d6bd1a5dd0167304b328d6c4afa13c6beacbe29d48b"
+  },
+  "web/public/images/home-hero-illustrative.webp": {
+    "sha256": "266fce4b25229cf7f75771bc1644f3af451ec0d74c636067bb85fd88defccb67"
+  },
+  "web/public/images/home/biblioteca/magnesio-serico.png": {
+    "sha256": "2031e0b9f65d2b75ad4baa704c85b36877272c0408153e8ca950b870a396175d"
+  },
+  "web/public/images/home/biblioteca/queixa-alimentar.png": {
+    "sha256": "e9f3b3d7ba072915bc6e324bbc2ebffbdd1fbbea62b751af8354fc33edf67021"
+  },
+  "web/public/images/home/solucao/amostra-da-escuta.png": {
+    "sha256": "03ec3baae117eeec239cb621737e931326bfb50478213230f182243a5a67a9c3"
+  },
+  "web/public/images/home/solucao/catalogo.png": {
+    "sha256": "3c802cb4325bec5754aade7316c7b83729b63016e02f9bfad0b05e3657df0146"
+  },
+  "web/public/images/home/solucao/material-da-escuta.png": {
+    "sha256": "0f3be28b71d1a51f18bc05e106f438367128734b30ed188a6b970067a5a3bcb1"
+  },
+  "web/public/images/logo.png": {
+    "sha256": "8ecd9b49d89900a54b1726af42a69518402b07b126aa89d4484fc6bed08158ab"
+  },
+  "web/public/images/testimonials/card-background.png": {
+    "sha256": "f0ddbb214ae19dcf5f0cee13c6c3d723aea2a5ecebbd370b50512db8dbc68016"
+  },
+  "web/public/images/testimonials/section-background.png": {
+    "sha256": "c8a5703b35b5ce9e192b941f065b2c0faa06733c5469f6fd7370c2bbb081deaa"
+  },
+  "web/public/samples/da-escuta-a-conduta.pdf": {
+    "sha256": "888e1f4b77256e56001295b5c5da0808d41997985349266f1e828bbbc3863b7d"
+  },
+  "web/public/samples/guia-visual-das-vitaminas.pdf": {
+    "sha256": "4143efbd69b80c9b88107ea90f5f6af485fdb828649a3fe4884e5d6b7704a003"
+  },
+  "web/public/samples/mente-clinica-vol-01.pdf": {
+    "sha256": "e79bc47eee654dc23984d15d0aed13147c90dd2ef8e3a0b1c9ba7e3094af0675"
+  },
+  "web/public/samples/mente-clinica-vol-02.pdf": {
+    "sha256": "f334bb6a7b798dbbd9649519ef60e4befb331e5307048525a877157794994295"
+  },
+  "web/public/samples/minerais.pdf": {
+    "sha256": "121fa3eb40ab3a74dcef7e6103eb393ae69eb8e3f9e6cf84b83e91ce1f000e4e"
+  },
+  "web/public/samples/pages/antes-da-consulta/1.webp": {
+    "sha256": "82f99548036c39adf22e6a3cd6bb0c250b00edf38f834d26b75d2eac80800221"
+  },
+  "web/public/samples/pages/antes-da-consulta/2.webp": {
+    "sha256": "753a5297b9b745b06318c7eda49ea96d8b7be2b432ef136c99734874d82b8994"
+  },
+  "web/public/samples/pages/antes-da-consulta/3.webp": {
+    "sha256": "e36d5eeee0b259938c9572c71e1134c9ce9c9aade0520765df1003e2f4afd1c7"
+  },
+  "web/public/samples/pages/antes-da-consulta/4.webp": {
+    "sha256": "4fb8cabace4dadfe85867b96789d35bc65a380160a9c06e25f26e8ec89daccc6"
+  },
+  "web/public/samples/pages/antes-da-consulta/5.webp": {
+    "sha256": "38dc419be4ee73a3428135bb8cc02fd9de7085b25808b0193b978047f0e2e697"
+  },
+  "web/public/samples/pages/da-escuta-a-conduta/1.webp": {
+    "sha256": "09b70ec2f78779e42fb5d357ce57bb9a08959e4db34a911fef2294e46eb356a0"
+  },
+  "web/public/samples/pages/da-escuta-a-conduta/2.webp": {
+    "sha256": "a7cb3411fa7c999118baf4f389ac8067724fc5789bd1f883e6e8d63a46f771a8"
+  },
+  "web/public/samples/pages/da-escuta-a-conduta/3.webp": {
+    "sha256": "3f4588821ad84b5bb77872882ae402bbc4e3bc8dd92051550f5c7f0922cb3bec"
+  },
+  "web/public/samples/pages/da-escuta-a-conduta/4.webp": {
+    "sha256": "901eb8a1c0890ba8183437108fd9791c185926037739395b1a04aee530775de9"
+  },
+  "web/public/samples/pages/da-escuta-a-conduta/5.webp": {
+    "sha256": "517c6d9ae480b68e97706c1c043afe8517716804fb69ee15d58bf9519abcb950"
+  },
+  "web/public/samples/pages/guia-visual-das-vitaminas/1.webp": {
+    "sha256": "a6d1cf3285bce8a11e43d681250095db8709b9a2add119d56c130d3273e95bcc"
+  },
+  "web/public/samples/pages/guia-visual-das-vitaminas/2.webp": {
+    "sha256": "173bbdcadace8a3d59498ece9178edd92ab174fb9e7a92544dd9a493db76ed89"
+  },
+  "web/public/samples/pages/guia-visual-das-vitaminas/3.webp": {
+    "sha256": "b0a6899a329ed1edac4660b820caf7821646f647887fc8911724deac30b81bf1"
+  },
+  "web/public/samples/pages/guia-visual-das-vitaminas/4.webp": {
+    "sha256": "b71640bcc5267dfd562bc9c480a27867e1a2faa8ad8a3683090061ce0c7c6f80"
+  },
+  "web/public/samples/pages/guia-visual-das-vitaminas/5.webp": {
+    "sha256": "dcefc5218d731e8ab7f1a4e95e869f2b426c8aec3063b1d447cd967c760825e8"
+  },
+  "web/public/samples/pages/mente-clinica-vol-01/1.webp": {
+    "sha256": "69f15fe40300fa3795c86668d9df0cb6c47394855e4e2c28787bcd04e3bd5ee6"
+  },
+  "web/public/samples/pages/mente-clinica-vol-01/2.webp": {
+    "sha256": "c436041ec61e99eb4f200b78a0cf0ce89d86e552949abfe7e36e1e26394eab21"
+  },
+  "web/public/samples/pages/mente-clinica-vol-01/3.webp": {
+    "sha256": "74b2e603d7c3e0a6930f5133a8fa3099bc30fa788e866158b593eb7022febccf"
+  },
+  "web/public/samples/pages/mente-clinica-vol-01/4.webp": {
+    "sha256": "72650c2db3108ab36e1b31fcd1c3703515c9724fa1b432cc256cb842307b7db9"
+  },
+  "web/public/samples/pages/mente-clinica-vol-01/5.webp": {
+    "sha256": "80613a6cb5b8ac2c86dba47a34f2e181d6fcd23e1f41f151e62dca9afd6ce2e5"
+  },
+  "web/public/samples/pages/mente-clinica-vol-02/1.webp": {
+    "sha256": "9188eafac23bef4865e88894edd42119065ed692db9767f456735669799a19c8"
+  },
+  "web/public/samples/pages/mente-clinica-vol-02/2.webp": {
+    "sha256": "025e3f206ab766f27e4126f9044a01daacd22222f171a27b6f412699f25a7290"
+  },
+  "web/public/samples/pages/mente-clinica-vol-02/3.webp": {
+    "sha256": "e5edb4264296c548b2518260f6c8a40fbd58bd8a1a6ba78008be7ece1cfe5502"
+  },
+  "web/public/samples/pages/mente-clinica-vol-02/4.webp": {
+    "sha256": "af08903a6f8a40f2a70bcb0876e547eecc5646e19d6d78786fd43fa245e57d40"
+  },
+  "web/public/samples/pages/mente-clinica-vol-02/5.webp": {
+    "sha256": "4ef7258dde5a14975ce889119350d5318ab9bb2823eeb1419caaac11ebefadbd"
+  },
+  "web/public/samples/pages/minerais/1.webp": {
+    "sha256": "8a598bf56b9d46342c8cea6925a747f96cd0e5e7eb82426dcd647101fb39840b"
+  },
+  "web/public/samples/pages/minerais/2.webp": {
+    "sha256": "78cfcfa9d81288280756335def88eaa929445c79615c1c2571864d59e5242877"
+  },
+  "web/public/samples/pages/minerais/3.webp": {
+    "sha256": "f7a3c5c169e55822a652cdd67cee05a717cdee5c17b2cc23e7c9a782636d2730"
+  },
+  "web/public/samples/pages/minerais/4.webp": {
+    "sha256": "91600ff8ba36b76eb9a29119b4d5ebae597bdc6b6320a897a3fcddfec7eca274"
+  },
+  "web/public/samples/pages/minerais/5.webp": {
+    "sha256": "b52e731ea481642f85dc1bbce8521d87bdd27c3c585fde5a580129900a423228"
+  },
+  "web/public/samples/pages/suplementacao-clinica/1.webp": {
+    "sha256": "91fbef5d68dd54091d5a9bdba1ac216b5da19429961c4f3a10506b4678dca9b1"
+  },
+  "web/public/samples/pages/suplementacao-clinica/2.webp": {
+    "sha256": "421c0977cde8742683896798a54d6507c5fd6860ee0c7de1d6b28f2f8024be80"
+  },
+  "web/public/samples/pages/suplementacao-clinica/3.webp": {
+    "sha256": "8fe329f02d24ec43304c4c5a9f3ed9a4f67aee17c0900abadb1a1e97a0751401"
+  },
+  "web/public/samples/pages/suplementacao-clinica/4.webp": {
+    "sha256": "32ed3536591981e31e2f4bb586e3b3dc6ae1f8e7a7550ce876e3aef1fa3318a3"
+  },
+  "web/public/samples/pages/suplementacao-clinica/5.webp": {
+    "sha256": "1fb7af4971b7f0b620c6cef08930e77cfc18666bf1c14302f0bd18d582ec492d"
+  },
+  "web/public/samples/suplementacao-clinica.pdf": {
+    "sha256": "0cd8b4c9d644f41c068317846b5da72653c63207e4355e8b371a7afd23891ff8"
+  },
+  "web/styles/components.css": {
+    "sha256": "e7f8b0d51f66ce6821f84f28d70014fa7dcb90a4f5ed355092381838954369da"
+  },
+  "web/styles/tokens.css": {
+    "sha256": "3595bdd6a28761b512dd859a5b019ac7163bc54d0f7810fdbfa486e9d3ee1fe5"
+  },
+  "web/tests/fixtures/library-article-fake.mdx": {
+    "sha256": "545473c8d668eeb879526ba171d56bc6012428fc9dbe5c2aacb0c07bce9c5284"
+  },
+  "web/tests/forms.integration.cjs": {
+    "sha256": "346095e3617724902302ef4ffe9cda27fa5d9a69e27e930ca74a90dbda91b98b"
+  },
+  "web/tests/forms.providers.integration.cjs": {
+    "sha256": "48b1ade4ca240a753de951d353fea5c8c4d70fc89edfb262e0dae9ec84e1d999"
+  },
+  "web/tests/forms.test.cjs": {
+    "sha256": "0be1f458bf708d4c8e74656cb33805509096bef60c5c8e1e18cfa30468fad702"
+  },
+  "web/tests/library.test.cjs": {
+    "sha256": "1b7f5f8e0e60ecda168efe319e6f50a7cf12552bea59d506aebf2c3ff5cf7976"
+  },
+  "web/tests/run-forms-integration.cjs": {
+    "sha256": "786e0dabb9f9297b46a543904d8780333a6e125d27bd95fe2a349e457cca3716"
+  },
+  "web/tests/run-forms-providers-integration.cjs": {
+    "sha256": "44ced89a6b7ca0a67392ed730102624b311d01571b052bb28b314d397cd26700"
+  },
+  "web/tests/run-forms.cjs": {
+    "sha256": "7a10c80dbb1d582b979b1daa2e7fca32bcef3769a041581ebeecd0e96dc8a2c5"
+  },
+  "web/tests/run-library.cjs": {
+    "sha256": "c130ea256e2ec0c4284bc5a78ffed70d6f84ca4919a7aa2cf95707067dc29c48"
+  },
+  "web/tsconfig.json": {
+    "sha256": "fc03f713da39db06cbed0b234babdb94547eea9eda6b65ea6ad87cb73e8ef2f8"
+  },
+  "web/types/home-book.ts": {
+    "sha256": "db94c974f84649673691023d0909856684ae86e3ff676c211499ba436c36c95e"
+  },
+  "web/types/mdx.d.ts": {
+    "sha256": "5e1be231f7f2206405cdc0ea6a0fcaee143ead0dd364795b924fc38ba20f7721"
+  },
+  "web/types/scientific-article.ts": {
+    "sha256": "9a33256e9811d26ebf8103653c3244c15587c019d88a66072d44b1c0a926a5d6"
+  },
+  "web/vercel.json": {
+    "sha256": "1890d7d771ce5ec9058bccb59b23ec9a89ba30a47add06f229439891739114e7"
+  }
+}

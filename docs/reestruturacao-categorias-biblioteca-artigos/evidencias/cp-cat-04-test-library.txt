@@ -1,0 +1,158 @@
+
+> b2b-nutris-web@0.1.0 test:library
+> node tests/run-library.cjs
+
+TAP version 13
+# Subtest: valida todas as classificações oficiais, incluindo mais de uma subcategoria
+ok 1 - valida todas as classificações oficiais, incluindo mais de uma subcategoria
+  ---
+  duration_ms: 376.105481
+  type: 'test'
+  ...
+# Subtest: rejeita categoria desconhecida
+ok 2 - rejeita categoria desconhecida
+  ---
+  duration_ms: 0.346603
+  type: 'test'
+  ...
+# Subtest: rejeita subcategoria de outro pai
+ok 3 - rejeita subcategoria de outro pai
+  ---
+  duration_ms: 0.166984
+  type: 'test'
+  ...
+# Subtest: rejeita lista vazia
+ok 4 - rejeita lista vazia
+  ---
+  duration_ms: 0.249392
+  type: 'test'
+  ...
+# Subtest: rejeita item repetido
+ok 5 - rejeita item repetido
+  ---
+  duration_ms: 0.230574
+  type: 'test'
+  ...
+# Subtest: rejeita subcategoria inexistente
+ok 6 - rejeita subcategoria inexistente
+  ---
+  duration_ms: 0.361446
+  type: 'test'
+  ...
+# Subtest: rejeita metadados ausentes
+ok 7 - rejeita metadados ausentes
+  ---
+  duration_ms: 0.518947
+  type: 'test'
+  ...
+# Subtest: rejeita lista inválida
+ok 8 - rejeita lista inválida
+  ---
+  duration_ms: 0.394909
+  type: 'test'
+  ...
+# Subtest: catálogo e biblioteca preservam a ordem oficial e incluem as categorias vazias
+ok 9 - catálogo e biblioteca preservam a ordem oficial e incluem as categorias vazias
+  ---
+  duration_ms: 5.748
+  type: 'test'
+  ...
+# Subtest: os sete e-books têm classificação válida e Vitaminas mantém slug e amostra
+ok 10 - os sete e-books têm classificação válida e Vitaminas mantém slug e amostra
+  ---
+  duration_ms: 0.56766
+  type: 'test'
+  ...
+# Subtest: o cadastro preserva os oito slugs originais e vínculos com e-books existentes
+ok 11 - o cadastro preserva os oito slugs originais e vínculos com e-books existentes
+  ---
+  duration_ms: 0.624282
+  type: 'test'
+  ...
+# Subtest: o cadastro recusa classificação inválida antes de listar artigos
+ok 12 - o cadastro recusa classificação inválida antes de listar artigos
+  ---
+  duration_ms: 0.365633
+  type: 'test'
+  ...
+# Subtest: cada Markdown exporta a classificação da sua pasta sem exibir o export no corpo
+ok 13 - cada Markdown exporta a classificação da sua pasta sem exibir o export no corpo
+  ---
+  duration_ms: 17.135952
+  type: 'test'
+  ...
+# Subtest: a classificação pode diferir da categoria do e-book principal sem perder o vínculo
+ok 14 - a classificação pode diferir da categoria do e-book principal sem perder o vínculo
+  ---
+  duration_ms: 0.327952
+  type: 'test'
+  ...
+# Subtest: sitemap local vazio e sitemap de produção simulado contêm somente rotas aprovadas
+ok 15 - sitemap local vazio e sitemap de produção simulado contêm somente rotas aprovadas
+  ---
+  duration_ms: 0.734338
+  type: 'test'
+  ...
+# Subtest: a projeção serializável exclui MDX e referências de execução sem alterar o cadastro
+ok 16 - a projeção serializável exclui MDX e referências de execução sem alterar o cadastro
+  ---
+  duration_ms: 0.559549
+  type: 'test'
+  ...
+# Subtest: busca ignora caixa, acentos e espaços externos no acervo aprovado
+ok 17 - busca ignora caixa, acentos e espaços externos no acervo aprovado
+  ---
+  duration_ms: 2.103065
+  type: 'test'
+  ...
+# Subtest: busca em título, resumo e tags exige todos os termos no mesmo artigo
+ok 18 - busca em título, resumo e tags exige todos os termos no mesmo artigo
+  ---
+  duration_ms: 0.357447
+  type: 'test'
+  ...
+# Subtest: busca, categoria e subcategoria combinam por interseção sem escapar do recorte fixo
+ok 19 - busca, categoria e subcategoria combinam por interseção sem escapar do recorte fixo
+  ---
+  duration_ms: 0.285182
+  type: 'test'
+  ...
+# Subtest: troca de categoria limpa somente a subcategoria incompatível e preserva busca e ordem
+ok 20 - troca de categoria limpa somente a subcategoria incompatível e preserva busca e ordem
+  ---
+  duration_ms: 0.185365
+  type: 'test'
+  ...
+# Subtest: opções de subcategoria dependem do pai e do acervo, sem opções sem categoria ou nos temas vazios
+ok 21 - opções de subcategoria dependem do pai e do acervo, sem opções sem categoria ou nos temas vazios
+  ---
+  duration_ms: 0.435227
+  type: 'test'
+  ...
+# Subtest: mais recentes usa publicação com desempate por título e slug sem mutar os dados
+ok 22 - mais recentes usa publicação com desempate por título e slug sem mutar os dados
+  ---
+  duration_ms: 0.507388
+  type: 'test'
+  ...
+# Subtest: empates de publicação ordenam títulos com acentos e coleções vazias são válidas
+ok 23 - empates de publicação ordenam títulos com acentos e coleções vazias são válidas
+  ---
+  duration_ms: 0.228771
+  type: 'test'
+  ...
+# Subtest: artigo com múltiplas subcategorias aparece em cada filtro do seu tema sem duplicação
+ok 24 - artigo com múltiplas subcategorias aparece em cada filtro do seu tema sem duplicação
+  ---
+  duration_ms: 0.171389
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 622.193086

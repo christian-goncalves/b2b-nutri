@@ -1,3 +1,4 @@
+import { ContentSubcategories } from "@/components/content-subcategories";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Children, isValidElement, type ComponentProps, type ReactNode } from "react";
@@ -120,6 +121,7 @@ export default async function ScientificArticlePage({ params }: ArticlePageProps
 
           <header className="scientific-article__header">
             <p className="section-heading__eyebrow">{category.title}</p>
+            <ContentSubcategories category={article.primaryCategory} subcategories={article.subcategories} />
             <h1>{article.title}</h1>
             <p className="scientific-article__summary">{article.summary}</p>
             <dl className="scientific-article__byline">

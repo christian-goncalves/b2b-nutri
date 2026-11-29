@@ -1,0 +1,29 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    preexisting: {
+      id: 'vitamina-b1-sinais-deficiencia-fatores-risco',
+      slug: 'vitamina-b1-sinais-deficiencia-fatores-risco'
+    },
++   provisional: {
++     editorial: {
++       category: 'comportamento-alimentar',
++       subcategories: [
++         'aplicacao-clinica'
++       ]
++     },
++     id: 'como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica',
++     path: '/tmp/cp-cat-04-zV3BCx/editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md',
++     slug: 'como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica'
++   }
+  }
+
+    at /home/cg/Documentos/01-DEV/PROJETOS/b2b-nutri/docs/reestruturacao-categorias-biblioteca-artigos/evidencias/cp-cat-04-ensaio.cjs:127:16 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

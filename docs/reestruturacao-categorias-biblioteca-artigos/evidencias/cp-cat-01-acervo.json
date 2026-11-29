@@ -1,0 +1,170 @@
+[
+  {
+    "symbol": "VitaminB1Article",
+    "before": "editorial/publicados/micronutrientes/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md",
+    "bodySha256": "52012f29c2edb30efa5b2c6fe6b940580b185a4dcf2da0a225adbf1d501813d5",
+    "bodyBytes": 5172,
+    "id": "vitamina-b1-sinais-deficiencia-fatores-risco",
+    "slug": "vitamina-b1-sinais-deficiencia-fatores-risco",
+    "version": "1",
+    "reviewedAt": "2026-11-19",
+    "publishedAt": "2026-11-18",
+    "updatedAt": "2026-11-18",
+    "primaryCategory": "micronutrientes",
+    "primaryProductSlug": "guia-visual-das-vitaminas",
+    "after": "editorial/publicados/nutrientes-e-metabolismo/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md",
+    "category": "nutrientes-e-metabolismo",
+    "subcategories": [
+      "vitaminas"
+    ],
+    "bodySha256After": "52012f29c2edb30efa5b2c6fe6b940580b185a4dcf2da0a225adbf1d501813d5",
+    "updatedAtAfter": "2026-11-28"
+  },
+  {
+    "symbol": "FoodComplaintInvestigationArticle",
+    "before": "editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md",
+    "bodySha256": "bbfec014ab546630ee7f7f0eb2e81aad581edf4de36a2e9b68abddef812bc9db",
+    "bodyBytes": 4620,
+    "id": "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+    "slug": "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+    "version": "1",
+    "reviewedAt": "2026-11-19",
+    "publishedAt": "2026-11-19",
+    "updatedAt": "2026-11-19",
+    "primaryCategory": "comportamento-alimentar",
+    "primaryProductSlug": "o-olhar-comportamental-na-consulta-nutricional",
+    "after": "editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md",
+    "category": "comportamento-alimentar",
+    "subcategories": [
+      "aplicacao-clinica"
+    ],
+    "bodySha256After": "bbfec014ab546630ee7f7f0eb2e81aad581edf4de36a2e9b68abddef812bc9db",
+    "updatedAtAfter": "2026-11-28"
+  },
+  {
+    "symbol": "CreatineArticle",
+    "before": "editorial/publicados/suplementacao/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md",
+    "bodySha256": "33f362b7877f44664db709865c8b038f5c0a5c21cb9606610afe98f7c13af410",
+    "bodyBytes": 5793,
+    "id": "creatina-quando-considerar-suplementacao",
+    "slug": "creatina-quando-considerar-suplementacao",
+    "version": "1",
+    "reviewedAt": "2026-11-19",
+    "publishedAt": "2026-11-19",
+    "updatedAt": "2026-11-19",
+    "primaryCategory": "suplementacao",
+    "primaryProductSlug": "guia-pratico-de-suplementacao-na-pratica-clinica",
+    "after": "editorial/publicados/suplementacao-nutricional/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md",
+    "category": "suplementacao-nutricional",
+    "subcategories": [
+      "aplicacoes-clinicas"
+    ],
+    "bodySha256After": "33f362b7877f44664db709865c8b038f5c0a5c21cb9606610afe98f7c13af410",
+    "updatedAtAfter": "2026-11-28"
+  },
+  {
+    "symbol": "PostEatingConsequencesArticle",
+    "before": "editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md",
+    "bodySha256": "8064ce89a8f23059ae8c2e4da6ba0031399440873619bfbe973af4ac5c6dc859",
+    "bodyBytes": 3935,
+    "id": "investigar-o-que-acontece-depois-de-comer",
+    "slug": "investigar-o-que-acontece-depois-de-comer",
+    "version": "1",
+    "reviewedAt": "2026-11-19",
+    "publishedAt": "2026-11-19",
+    "updatedAt": "2026-11-19",
+    "primaryCategory": "comportamento-alimentar",
+    "primaryProductSlug": "por-tras-do-comportamento-alimentar",
+    "after": "editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md",
+    "category": "comportamento-alimentar",
+    "subcategories": [
+      "mecanismos-do-comportamento"
+    ],
+    "bodySha256After": "8064ce89a8f23059ae8c2e4da6ba0031399440873619bfbe973af4ac5c6dc859",
+    "updatedAtAfter": "2026-11-28"
+  },
+  {
+    "symbol": "SerumMagnesiumArticle",
+    "before": "editorial/publicados/micronutrientes/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md",
+    "bodySha256": "8ff9e13b208bb19df47b5f8a19b049b4db61858b8a206e8dd055c834a12f985a",
+    "bodyBytes": 4824,
+    "id": "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+    "slug": "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+    "version": "1",
+    "reviewedAt": "2026-11-19",
+    "publishedAt": "2026-11-19",
+    "updatedAt": "2026-11-19",
+    "primaryCategory": "micronutrientes",
+    "primaryProductSlug": "minerais",
+    "after": "editorial/publicados/nutrientes-e-metabolismo/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md",
+    "category": "nutrientes-e-metabolismo",
+    "subcategories": [
+      "minerais"
+    ],
+    "bodySha256After": "8ff9e13b208bb19df47b5f8a19b049b4db61858b8a206e8dd055c834a12f985a",
+    "updatedAtAfter": "2026-11-28"
+  },
+  {
+    "symbol": "PrioritizingNutritionCareArticle",
+    "before": "editorial/publicados/pratica-clinica/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md",
+    "bodySha256": "262c028097be632b6d89cc48c19937f917a5c1ed85156b4f9cfc4006af934a30",
+    "bodyBytes": 4569,
+    "id": "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+    "slug": "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+    "version": "1",
+    "reviewedAt": "2026-11-19",
+    "publishedAt": "2026-11-19",
+    "updatedAt": "2026-11-19",
+    "primaryCategory": "pratica-clinica",
+    "primaryProductSlug": "da-escuta-a-conduta",
+    "after": "editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md",
+    "category": "pratica-e-raciocinio-clinico",
+    "subcategories": [
+      "conduta-nutricional"
+    ],
+    "bodySha256After": "262c028097be632b6d89cc48c19937f917a5c1ed85156b4f9cfc4006af934a30",
+    "updatedAtAfter": "2026-11-28"
+  },
+  {
+    "symbol": "PreAppointmentResponsesArticle",
+    "before": "editorial/publicados/pratica-clinica/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md",
+    "bodySha256": "b0cf874a4084c1fe028f289c6b450cce3c19b45fc77e26e54bcaab5c20f9efc5",
+    "bodyBytes": 3942,
+    "id": "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+    "slug": "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+    "version": "1",
+    "reviewedAt": "2026-11-19",
+    "publishedAt": "2026-11-19",
+    "updatedAt": "2026-11-19",
+    "primaryCategory": "pratica-clinica",
+    "primaryProductSlug": "da-escuta-a-conduta",
+    "after": "editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md",
+    "category": "pratica-e-raciocinio-clinico",
+    "subcategories": [
+      "pre-atendimento"
+    ],
+    "bodySha256After": "b0cf874a4084c1fe028f289c6b450cce3c19b45fc77e26e54bcaab5c20f9efc5",
+    "updatedAtAfter": "2026-11-28"
+  },
+  {
+    "symbol": "ProbioticsPrebioticsArticle",
+    "before": "editorial/publicados/suplementacao/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md",
+    "bodySha256": "5fd02e5fbe720e213184fd8893f44e3e2e595f8e53550bb05997bc40b0f3bd08",
+    "bodyBytes": 6360,
+    "id": "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+    "slug": "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+    "version": "1",
+    "reviewedAt": "2026-11-20",
+    "publishedAt": "2026-11-20",
+    "updatedAt": "2026-11-20",
+    "primaryCategory": "suplementacao",
+    "primaryProductSlug": "guia-pratico-de-suplementacao-na-pratica-clinica",
+    "after": "editorial/publicados/suplementacao-nutricional/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md",
+    "category": "suplementacao-nutricional",
+    "subcategories": [
+      "aplicacoes-clinicas"
+    ],
+    "bodySha256After": "5fd02e5fbe720e213184fd8893f44e3e2e595f8e53550bb05997bc40b0f3bd08",
+    "updatedAtAfter": "2026-11-28"
+  }
+]

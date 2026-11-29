@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { LibraryCategoryCard } from "@/components/library-category-card";
 import { libraryCategories } from "@/data/library/categories";
 import { createPageMetadata } from "@/lib/seo";
@@ -21,6 +22,13 @@ export default function LibraryPage() {
               Conteúdos sobre nutrição organizados por tema. Os artigos publicados terão autoria institucional,
               referências identificáveis e informações de revisão e versão confirmadas.
             </p>
+          </div>
+
+          <div className="library-general-action">
+            <Link href="/biblioteca/artigos" className="btn btn--primary btn--lg">
+              Visualizar todos os artigos
+            </Link>
+            <p></p>
           </div>
 
           <div className="library-category-grid" aria-label="Temas da biblioteca">

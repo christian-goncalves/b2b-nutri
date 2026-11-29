@@ -1,5 +1,6 @@
 "use client";
 
+import { getContentCategory } from "@/data/content-taxonomy";
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -142,7 +143,7 @@ export function HomeHeroSlider({ books }: HomeHeroSliderProps) {
           <div className="hero-copy home-hero__copy">
             {outgoingBook && (
               <div className="hero-copy__panel hero-copy__panel--outgoing" aria-hidden="true" inert>
-                <span className="hero-eyebrow">{outgoingBook.collection ?? outgoingBook.category}</span>
+                <span className="hero-eyebrow">{outgoingBook.collection ?? getContentCategory(outgoingBook.category).name}</span>
                 <h1>{outgoingBook.heroTitle ?? outgoingBook.title}</h1>
                 <p>{outgoingBook.heroDescription ?? outgoingBook.description}</p>
                 <Link className="btn btn--primary btn--lg" href="/ebooks" tabIndex={-1}>
@@ -155,7 +156,7 @@ export function HomeHeroSlider({ books }: HomeHeroSliderProps) {
               className={`hero-copy__panel${outgoingBook ? " hero-copy__panel--incoming" : ""}`}
               aria-live="polite"
             >
-              <span className="hero-eyebrow">{activeBook.collection ?? activeBook.category}</span>
+              <span className="hero-eyebrow">{activeBook.collection ?? getContentCategory(activeBook.category).name}</span>
               <h1>{activeBook.heroTitle ?? activeBook.title}</h1>
               <p>{activeBook.heroDescription ?? activeBook.description}</p>
               <Link className="btn btn--primary btn--lg" href="/ebooks">

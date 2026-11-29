@@ -1,0 +1,90 @@
+ M .agents/skills/b2b-criar-artigo/SKILL.md
+ M .agents/skills/b2b-publicar-artigo/SKILL.md
+ M .agents/skills/landing-page-design/SKILL.md
+ M docs/bianca/README.md
+ D "docs/bianca/images/Captura de tela 2026-11-24 164315.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164420.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164523.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164535.png"
+ D "docs/bianca/images/Captura de tela 2026-11-24 164636.png"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (1).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09 (2).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.09.jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (1).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (2).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10 (3).jpeg"
+ D "docs/hero/WhatsApp Image 2026-11-22 at 16.28.10.jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (1).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (2).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (3).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (4).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (5).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (6).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (7).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55 (8).jpeg"
+ D "docs/hero2/WhatsApp Image 2026-11-22 at 16.38.55.jpeg"
+ D "docs/images/Guia Gratuito para Nutricionistas-1.png"
+ D "docs/images/Menos Improviso, Mais Cuidado-2.png"
+ D docs/images/desktop.png
+ D docs/images/mobile.png
+ D docs/refatoracao/decisao-tecnica-integracao-guia.md
+ D docs/refatoracao/especificacao-cp-home-04-solucao.md
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-1440.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-320.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-390.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-420.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-499.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-720.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-721.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-899.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-900.webp
+ D docs/refatoracao/evidencias/cp-home-04/cp-home-04-986.webp
+ D docs/refatoracao/plano-refatoracao-home.md
+ M editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md
+ M editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md
+ D editorial/publicados/micronutrientes/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md
+ D editorial/publicados/micronutrientes/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md
+ D editorial/publicados/pratica-clinica/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md
+ D editorial/publicados/pratica-clinica/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md
+ D editorial/publicados/suplementacao/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md
+ D editorial/publicados/suplementacao/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md
+ M web/app/biblioteca/[slug]/page.tsx
+ M web/app/biblioteca/artigos/[slug]/page.tsx
+ M web/app/biblioteca/page.tsx
+ M web/app/ebooks/[slug]/page.tsx
+ M web/app/globals.css
+ M web/components/book-card.tsx
+ M web/components/ebook-catalog.tsx
+ M web/components/home-hero-slider.tsx
+ M web/components/home-library-articles.tsx
+ M web/components/library-article-card.tsx
+ M web/data/home-books.ts
+ M web/data/library/articles.ts
+ M web/data/library/categories.ts
+ M web/next.config.ts
+ M web/package.json
+ M web/types/home-book.ts
+ M web/types/mdx.d.ts
+ M web/types/scientific-article.ts
+?? docs/analise-diagnostico/captacao-confirmacao-email-entrega-guia.md
+?? docs/analise-diagnostico/taxonomia-categorias-subcategorias-editorial.md
+?? docs/bianca/images/busca-nos-artigos.png
+?? docs/bianca/images/categorias-e-formatos.png
+?? docs/bianca/images/categorias-e-subcategorias.png
+?? docs/bianca/images/cnpj.jpeg
+?? docs/bianca/images/escada-de-valor.png
+?? docs/reestruturacao-categorias-biblioteca-artigos/
+?? editorial/README.md
+?? editorial/pendentes/
+?? editorial/publicados/gestao-e-desenvolvimento-profissional/
+?? editorial/publicados/nutricao-e-condicoes-de-saude/
+?? editorial/publicados/nutrientes-e-metabolismo/
+?? editorial/publicados/pratica-e-raciocinio-clinico/
+?? editorial/publicados/suplementacao-nutricional/
+?? sessoes-home.md
+?? web/components/content-subcategories.tsx
+?? web/components/library-article-browser.tsx
+?? web/data/content-taxonomy.ts
+?? web/lib/content-classification.ts
+?? web/tests/library.test.cjs
+?? web/tests/run-library.cjs

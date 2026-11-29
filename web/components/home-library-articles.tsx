@@ -1,3 +1,4 @@
+import { getContentCategory } from "@/data/content-taxonomy";
 import Image from "next/image";
 import Link from "next/link";
 import { getApprovedArticle } from "@/data/library/articles";
@@ -50,7 +51,7 @@ export function HomeLibraryArticles() {
               Artigos revisados, organizados por tema e acompanhados de referências identificáveis para aprofundar perguntas da prática nutricional.
             </p>
             <div className="home-library__feature home-library__feature--first">
-              <p className="home-library__eyebrow">Comportamento alimentar</p>
+              <p className="home-library__eyebrow">{getContentCategory(foodArticle.primaryCategory).name}</p>
               <h3>Da queixa às perguntas</h3>
               <p>Uma queixa alimentar abre a investigação. Perguntas sobre rotina, padrões e contexto ajudam a organizar hipóteses antes da conduta.</p>
               <Link href={`/biblioteca/artigos/${foodArticle.slug}`} aria-label={`Ler artigo: ${foodArticle.title}`}>Ler artigo</Link>
@@ -62,7 +63,7 @@ export function HomeLibraryArticles() {
         <div className="home-library__row home-library__row--inverse">
           <ArticlePhone image="/images/home/biblioteca/magnesio-serico.png" modifier="community" />
           <div className="home-library__copy home-library__copy--second">
-            <p className="home-library__eyebrow">Micronutrientes</p>
+            <p className="home-library__eyebrow">{getContentCategory(magnesiumArticle.primaryCategory).name}</p>
             <h3>O exame não conta tudo</h3>
             <p>Um resultado dentro da referência não encerra a avaliação. Alimentação, sintomas, perdas e medicamentos ajudam a interpretar o magnésio sérico.</p>
             <Link href={`/biblioteca/artigos/${magnesiumArticle.slug}`} aria-label={`Ler artigo: ${magnesiumArticle.title}`}>Ler artigo</Link>

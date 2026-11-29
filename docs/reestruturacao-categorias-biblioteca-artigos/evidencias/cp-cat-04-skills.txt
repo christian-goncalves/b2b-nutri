@@ -1,0 +1,4 @@
+$ python3 /home/cg/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/b2b-criar-artigo
+Skill is valid!
+$ python3 /home/cg/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/b2b-publicar-artigo
+Skill is valid!

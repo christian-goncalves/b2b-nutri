@@ -7,6 +7,7 @@ import { ebooks } from "@/data/home-books";
 import { getArticlesForCategory } from "@/data/library/articles";
 import { getLibraryCategory, libraryCategories } from "@/data/library/categories";
 import { createPageMetadata } from "@/lib/seo";
+import { getArticlePresentation } from "@/lib/library-browser";
 
 type CategoryPageProps = { params: Promise<{ slug: string }> };
 
@@ -41,10 +42,7 @@ export default async function LibraryCategoryPage({ params }: CategoryPageProps)
   if (!category) notFound();
 
   const articles = getArticlesForCategory(category.slug);
-  const showMicronutrientDemonstration =
-    process.env.NODE_ENV === "development" &&
-    category.slug === "micronutrientes" &&
-    articles.length === 0;
+  const presentation = articles.map(getArticlePresentation);
   const relatedBooks = category.relatedProductSlugs
     .map((bookSlug) => ebooks.find((book) => book.slug === bookSlug))
     .filter((book) => Boolean(book));
@@ -69,22 +67,9 @@ export default async function LibraryCategoryPage({ params }: CategoryPageProps)
             <div className="section-heading">
               <h2 id="category-articles-title" className="section-heading__title">Artigos</h2>
             </div>
-            {articles.length > 0 ? (
+            {presentation.length > 0 ? (
               <div className="library-article-grid">
-                {articles.map((article) => <LibraryArticleCard key={article.id} article={article} />)}
-              </div>
-            ) : showMicronutrientDemonstration ? (
-              <div className="library-article-grid">
-                {[0, 1, 2].map((copy) => (
-                  <LibraryArticleCard
-                    key={`micronutrientes-demonstration-${copy}`}
-                    demonstration={{
-                      title: "Ferritina e ferro: interpretação na prática clínica",
-                      summary: "Entenda como avaliar os resultados de ferritina considerando os estoques de ferro, a inflamação e o contexto clínico.",
-                      categorySlug: "micronutrientes",
-                    }}
-                  />
-                ))}
+                {presentation.map((article) => <LibraryArticleCard key={article.id} article={article} />)}
               </div>
             ) : (
               <p className="empty-state">

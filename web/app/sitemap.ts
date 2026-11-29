@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ebooks",
     ...ebooks.map((ebook) => `/ebooks/${ebook.slug}`),
     "/biblioteca",
+    "/biblioteca/artigos",
     ...libraryCategories.map((category) => `/biblioteca/${category.slug}`),
   ];
 

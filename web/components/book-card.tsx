@@ -1,3 +1,4 @@
+import { getContentCategory } from "@/data/content-taxonomy";
 import Image from "next/image";
 import Link from "next/link";
 import type { HomeBook } from "@/types/home-book";
@@ -11,7 +12,7 @@ export function BookCard({ book, headingLevel = "h3" }: { book: HomeBook; headin
         <Image src={book.cover} alt={book.coverAlt} sizes="(max-width: 499px) 100vw, (max-width: 980px) 50vw, 33vw" />
       </Link>
       <div className="card__body">
-        <span className="card__eyebrow">{book.category}</span>
+        <span className="card__eyebrow">{getContentCategory(book.category).name}</span>
         <Heading className="card__title"><Link href={href}>{book.title}</Link></Heading>
         <p className="card__desc">{book.description}</p>
         <div className="card__action">

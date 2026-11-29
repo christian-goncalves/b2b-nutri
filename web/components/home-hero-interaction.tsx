@@ -79,8 +79,10 @@ export function HomeHeroInteraction() {
             <span aria-hidden="true">×</span>
           </button>
           <p className="hero-eyebrow">Material gratuito para nutricionistas</p>
-          <h2 id="guide-dialog-title">Receba o guia Antes da Consulta</h2>
-          <p className="guide-dialog__intro">Informe seu e-mail para continuar. Esta prévia valida o formato do endereço, mas ainda não envia nem registra a solicitação.</p>
+          <h2 id="guide-dialog-title">
+            Receba o Guia <em>Antes da Consulta</em>
+          </h2>
+          <p className="guide-dialog__intro">Informe seu e-mail e marque a autorização. Você receberá uma mensagem para confirmar o endereço e, depois, o acesso ao guia.</p>
           <GuideCaptureForm idPrefix="home-guide-dialog" compact />
         </div>
       </dialog>

@@ -1,0 +1,50 @@
+[
+  {
+    "width": 320,
+    "height": 48,
+    "href": "/biblioteca/artigos",
+    "overflow": false,
+    "scrollWidth": 286,
+    "clientWidth": 286,
+    "focus": {
+      "active": true,
+      "outline": "solid"
+    }
+  },
+  {
+    "width": 390,
+    "height": 48,
+    "href": "/biblioteca/artigos",
+    "overflow": false,
+    "scrollWidth": 291,
+    "clientWidth": 291,
+    "focus": {
+      "active": true,
+      "outline": "solid"
+    }
+  },
+  {
+    "width": 768,
+    "height": 48,
+    "href": "/biblioteca/artigos",
+    "overflow": false,
+    "scrollWidth": 291,
+    "clientWidth": 291,
+    "focus": {
+      "active": true,
+      "outline": "solid"
+    }
+  },
+  {
+    "width": 1440,
+    "height": 48,
+    "href": "/biblioteca/artigos",
+    "overflow": false,
+    "scrollWidth": 291,
+    "clientWidth": 291,
+    "focus": {
+      "active": true,
+      "outline": "solid"
+    }
+  }
+]

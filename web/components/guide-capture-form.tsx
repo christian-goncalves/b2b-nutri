@@ -1,102 +1,60 @@
 "use client";
 
-import { useState, type KeyboardEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
+import { GUIDE_CONSENT_TEXT } from "@/lib/guide/consent";
 
-type PreviewState = "idle" | "loading" | "error" | "success";
-
-type GuideCaptureFormProps = {
-  idPrefix?: string;
-  compact?: boolean;
-};
-
-const previewMessages: Record<Exclude<PreviewState, "idle">, string> = {
-  loading: "Simulação de carregamento: nenhuma solicitação foi enviada.",
-  error: "Simulação de erro: nenhuma solicitação foi enviada. A captação ainda não está conectada.",
-  success: "Prévia: o formato do e-mail parece válido. O envio do e-book será configurado na próxima etapa.",
-};
+type State = "idle" | "loading" | "error" | "success";
+type GuideCaptureFormProps = { idPrefix?: string; compact?: boolean };
 
 export function GuideCaptureForm({ idPrefix = "guide", compact = false }: GuideCaptureFormProps) {
   const [email, setEmail] = useState("");
-  const [fieldError, setFieldError] = useState("");
-  const [previewState, setPreviewState] = useState<PreviewState>("idle");
-  const isDevelopment = process.env.NODE_ENV === "development";
+  const [consent, setConsent] = useState(false);
+  const [state, setState] = useState<State>("idle");
+  const [message, setMessage] = useState("");
+  const requestKey = useRef<string | null>(null);
+  const pending = useRef(false);
   const emailId = `${idPrefix}-email`;
-  const errorId = `${idPrefix}-email-error`;
-  const hintId = `${idPrefix}-email-hint`;
 
-  function handleContinue() {
-    const normalizedEmail = email.trim();
-    const isValidEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail);
-
-    if (!isValidEmail) {
-      setFieldError(normalizedEmail ? "Informe um endereço de e-mail válido." : "Informe seu e-mail.");
-      setPreviewState("idle");
-      return;
-    }
-
-    setFieldError("");
-    setPreviewState("success");
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (pending.current) return;
+    pending.current = true;
+    setState("loading"); setMessage("Registrando seu pedido…");
+    requestKey.current ||= crypto.randomUUID();
+    try {
+      const response = await fetch("/api/guia", {
+        method: "POST", headers: { "Content-Type": "application/json", "Idempotency-Key": requestKey.current },
+        body: JSON.stringify({ email, consentimento: consent, website: new FormData(event.currentTarget).get("website") || "" }),
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(typeof result.error === "string" ? result.error : "Não foi possível enviar o pedido. Tente mais tarde.");
+      setState("success"); setMessage(result.message);
+    } catch (error) {
+      setState("error"); setMessage(error instanceof Error ? error.message : "Não foi possível confirmar o pedido. Tente novamente.");
+    } finally { pending.current = false; }
   }
-
-  function handleEmailKeyDown(event: KeyboardEvent<HTMLInputElement>) {
-    if (event.key === "Enter") {
-      event.preventDefault();
-      handleContinue();
-    }
-  }
-
-  function changeEmail(value: string) {
-    setEmail(value);
-    if (fieldError) setFieldError("");
-  }
+  function change() { requestKey.current = null; setState("idle"); setMessage(""); }
 
   return (
-    <div className={`guide-form${compact ? " guide-form--compact" : ""}`} aria-busy={previewState === "loading"}>
-      <p className="guide-form__preview-note">Prévia: informar um e-mail não envia dados.</p>
-      <div className="contact-form" role="group" aria-label="Prévia da captação do guia">
+    <div className={`guide-form${compact ? " guide-form--compact" : ""}`} aria-busy={state === "loading"}>
+      <form className="contact-form" onSubmit={submit} aria-label="Solicitar o guia Antes da Consulta">
         <label className="field" htmlFor={emailId}>
           <span className="field__label">E-mail</span>
-          <input
-            className="control"
-            id={emailId}
-            name="email"
-            type="email"
-            placeholder={compact ? "Seu melhor e-mail" : undefined}
-            autoComplete="email"
-            inputMode="email"
-            required
-            value={email}
-            onChange={(event) => changeEmail(event.target.value)}
-            onKeyDown={handleEmailKeyDown}
-            aria-invalid={fieldError ? "true" : undefined}
-            aria-describedby={fieldError ? errorId : hintId}
-          />
-          {fieldError ? (
-            <span className="field__error" id={errorId} role="alert">{fieldError}</span>
-          ) : (
-            <span className="field__hint" id={hintId}>Use um endereço de e-mail válido.</span>
-          )}
+          <input className="control" id={emailId} name="email" type="email" placeholder={compact ? "Seu melhor e-mail" : undefined}
+            autoComplete="email" inputMode="email" required maxLength={254} value={email} disabled={state === "loading"}
+            onChange={event => { setEmail(event.target.value); change(); }} />
         </label>
-        <button className={`btn ${compact ? "btn--wine" : "btn--primary"}`} type="button" onClick={handleContinue} disabled={previewState === "loading"}>
-          {previewState === "loading" ? "Aguarde" : "Continuar"}
+        <button className={`btn ${compact ? "btn--wine" : "btn--primary"}`} type="submit" disabled={state === "loading" || state === "success"}>
+          {state === "loading" ? "Aguarde" : state === "success" ? "Solicitado" : "Receber guia"}
         </button>
-      </div>
-
-      {previewState !== "idle" && (
-        <p className={`guide-form__message guide-form__message--${previewState}`} role="status" aria-live="polite">
-          {previewMessages[previewState]}
-        </p>
-      )}
-
-      {isDevelopment && !compact && (
-        <fieldset className="guide-form__controls">
-          <legend>Controles de prévia — simulação de estados</legend>
-          <button type="button" className="btn btn--outline btn--sm" onClick={() => setPreviewState("loading")}>Simular carregamento</button>
-          <button type="button" className="btn btn--outline btn--sm" onClick={() => setPreviewState("error")}>Simular erro</button>
-          <button type="button" className="btn btn--outline btn--sm" onClick={() => setPreviewState("success")}>Simular sucesso</button>
-          <button type="button" className="btn btn--outline btn--sm" onClick={() => setPreviewState("idle")}>Limpar estado</button>
-        </fieldset>
-      )}
+        <label className="guide-form__consent" htmlFor={`${idPrefix}-consent`}>
+          <input id={`${idPrefix}-consent`} name="consentimento" type="checkbox" required checked={consent} disabled={state === "loading"}
+            onChange={event => { setConsent(event.target.checked); change(); }} />
+          <span>{GUIDE_CONSENT_TEXT} <a href="/privacidade">Política de privacidade</a>.</span>
+        </label>
+        <label className="guide-form__trap" aria-hidden="true">Site<input name="website" tabIndex={-1} autoComplete="off" /></label>
+      </form>
+      {message && <p className={`guide-form__message guide-form__message--${state}`} role={state === "error" ? "alert" : "status"} aria-live="polite">{message}</p>}
     </div>
   );
 }

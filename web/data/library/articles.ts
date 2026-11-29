@@ -1,13 +1,14 @@
 import type { ScientificArticle } from "@/types/scientific-article";
 import { ebooks } from "@/data/home-books";
-import VitaminB1Article from "../../../editorial/publicados/micronutrientes/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md";
-import FoodComplaintInvestigationArticle from "../../../editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md";
-import CreatineArticle from "../../../editorial/publicados/suplementacao/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md";
-import PostEatingConsequencesArticle from "../../../editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md";
-import SerumMagnesiumArticle from "../../../editorial/publicados/micronutrientes/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md";
-import PrioritizingNutritionCareArticle from "../../../editorial/publicados/pratica-clinica/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md";
-import PreAppointmentResponsesArticle from "../../../editorial/publicados/pratica-clinica/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md";
-import ProbioticsPrebioticsArticle from "../../../editorial/publicados/suplementacao/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md";
+import { validateContentClassification } from "@/lib/content-classification";
+import VitaminB1Article, { editorial as VitaminB1ArticleEditorial } from "../../../editorial/publicados/nutrientes-e-metabolismo/2026-11-18-vitamina-b1-sinais-de-deficiencia-e-como-investigar-fatores-de-risco-nutricional.md";
+import FoodComplaintInvestigationArticle, { editorial as FoodComplaintInvestigationArticleEditorial } from "../../../editorial/publicados/comportamento-alimentar/2026-11-19-como-transformar-a-queixa-alimentar-do-paciente-em-perguntas-de-investigacao-clinica.md";
+import CreatineArticle, { editorial as CreatineArticleEditorial } from "../../../editorial/publicados/suplementacao-nutricional/2026-11-19-creatina-quando-considerar-a-suplementacao-e-quais-cuidados-avaliar-na-pratica-nutricional.md";
+import PostEatingConsequencesArticle, { editorial as PostEatingConsequencesArticleEditorial } from "../../../editorial/publicados/comportamento-alimentar/2026-11-19-o-que-acontece-depois-de-comer-como-investigar-consequencias-sem-presumir-causas.md";
+import SerumMagnesiumArticle, { editorial as SerumMagnesiumArticleEditorial } from "../../../editorial/publicados/nutrientes-e-metabolismo/2026-11-19-magnesio-serico-normal-exclui-deficiencia.md";
+import PrioritizingNutritionCareArticle, { editorial as PrioritizingNutritionCareArticleEditorial } from "../../../editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades.md";
+import PreAppointmentResponsesArticle, { editorial as PreAppointmentResponsesArticleEditorial } from "../../../editorial/publicados/pratica-e-raciocinio-clinico/2026-11-19-como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta-nutricional.md";
+import ProbioticsPrebioticsArticle, { editorial as ProbioticsPrebioticsArticleEditorial } from "../../../editorial/publicados/suplementacao-nutricional/2026-11-20-probioticos-e-prebioticos-avaliacao-na-pratica-nutricional.md";
 
 // Only manually reviewed articles belong here. MDX files for draft or test use stay outside this registry.
 const approvedArticles: ScientificArticle[] = [
@@ -19,7 +20,8 @@ const approvedArticles: ScientificArticle[] = [
     seoTitle: "Vitamina B1: sinais, riscos e investigação clínica",
     seoDescription: "Veja quais sinais podem acompanhar a deficiência de vitamina B1 e como fatores de risco orientam a investigação clínica e nutricional.",
     seoTitleIsAbsolute: true,
-    primaryCategory: "micronutrientes",
+    primaryCategory: VitaminB1ArticleEditorial.category,
+    subcategories: VitaminB1ArticleEditorial.subcategories,
     tags: ["Vitamina B1", "Tiamina", "Deficiência nutricional", "Investigação clínica"],
     primaryProductSlug: "guia-visual-das-vitaminas",
     relatedProductSlugs: [],
@@ -43,7 +45,7 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-19",
     publishedAt: "2026-11-18",
-    updatedAt: "2026-11-18",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: VitaminB1Article,
   },
@@ -55,7 +57,8 @@ const approvedArticles: ScientificArticle[] = [
     seoTitle: "Queixa alimentar: perguntas para investigar na consulta",
     seoDescription: "Veja como investigar uma queixa alimentar com perguntas abertas sobre rotina, contexto, padrões e próximos passos possíveis.",
     seoTitleIsAbsolute: true,
-    primaryCategory: "comportamento-alimentar",
+    primaryCategory: FoodComplaintInvestigationArticleEditorial.category,
+    subcategories: FoodComplaintInvestigationArticleEditorial.subcategories,
     tags: ["Comportamento alimentar", "Queixa alimentar", "Investigação clínica", "Raciocínio clínico"],
     primaryProductSlug: "o-olhar-comportamental-na-consulta-nutricional",
     relatedProductSlugs: [],
@@ -69,7 +72,7 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-19",
     publishedAt: "2026-11-19",
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: FoodComplaintInvestigationArticle,
   },
@@ -81,7 +84,8 @@ const approvedArticles: ScientificArticle[] = [
     seoTitle: "Creatina: quando considerar a suplementação clínica",
     seoDescription: "A creatina pode ser considerada para objetivos de força, potência e treinamento resistido. Veja quais fatores clínicos, renais e de acompanhamento avaliar.",
     seoTitleIsAbsolute: true,
-    primaryCategory: "suplementacao",
+    primaryCategory: CreatineArticleEditorial.category,
+    subcategories: CreatineArticleEditorial.subcategories,
     tags: ["Creatina", "Suplementação", "Treinamento resistido", "Função renal"],
     primaryProductSlug: "guia-pratico-de-suplementacao-na-pratica-clinica",
     relatedProductSlugs: [],
@@ -110,7 +114,7 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-19",
     publishedAt: "2026-11-19",
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: CreatineArticle,
   },
@@ -122,7 +126,8 @@ const approvedArticles: ScientificArticle[] = [
     seoTitle: "Depois de comer: como investigar padrões alimentares",
     seoDescription: "Investigue o que acontece após comer considerando sensações, emoções, contexto e sinais de fome, sem presumir a função do comportamento.",
     seoTitleIsAbsolute: true,
-    primaryCategory: "comportamento-alimentar",
+    primaryCategory: PostEatingConsequencesArticleEditorial.category,
+    subcategories: PostEatingConsequencesArticleEditorial.subcategories,
     tags: ["Comportamento alimentar", "Consequências", "Investigação clínica", "Padrões alimentares"],
     primaryProductSlug: "por-tras-do-comportamento-alimentar",
     relatedProductSlugs: [],
@@ -136,7 +141,7 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-19",
     publishedAt: "2026-11-19",
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: PostEatingConsequencesArticle,
   },
@@ -146,7 +151,8 @@ const approvedArticles: ScientificArticle[] = [
     title: "Magnésio sérico normal exclui deficiência?",
     summary: "Um resultado de magnésio sérico dentro da referência não descarta, por si só, a redução dos estoques corporais. A interpretação deve considerar alimentação, sintomas, perdas gastrointestinais ou renais, medicamentos, função renal e alterações de potássio e cálcio.",
     seoDescription: "Saiba por que o magnésio sérico normal não exclui redução dos estoques e quais fatores clínicos considerar na avaliação nutricional.",
-    primaryCategory: "micronutrientes",
+    primaryCategory: SerumMagnesiumArticleEditorial.category,
+    subcategories: SerumMagnesiumArticleEditorial.subcategories,
     tags: ["Magnésio", "Micronutrientes", "Avaliação clínica", "Função renal"],
     primaryProductSlug: "minerais",
     relatedProductSlugs: [],
@@ -170,7 +176,7 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-19",
     publishedAt: "2026-11-19",
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: SerumMagnesiumArticle,
   },
@@ -182,7 +188,8 @@ const approvedArticles: ScientificArticle[] = [
     seoTitle: "Como priorizar várias necessidades na conduta nutricional",
     seoDescription: "Veja como priorizar necessidades nutricionais considerando risco clínico, prioridades do paciente e viabilidade da conduta.",
     seoTitleIsAbsolute: true,
-    primaryCategory: "pratica-clinica",
+    primaryCategory: PrioritizingNutritionCareArticleEditorial.category,
+    subcategories: PrioritizingNutritionCareArticleEditorial.subcategories,
     tags: ["Conduta nutricional", "Priorização clínica", "Avaliação nutricional", "Planejamento"],
     primaryProductSlug: "da-escuta-a-conduta",
     relatedProductSlugs: [],
@@ -196,7 +203,7 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-19",
     publishedAt: "2026-11-19",
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: PrioritizingNutritionCareArticle,
   },
@@ -208,7 +215,8 @@ const approvedArticles: ScientificArticle[] = [
     seoTitle: "Pré-atendimento nutricional: como preparar a consulta",
     seoDescription: "Veja como respostas de pré-atendimento ajudam a preparar perguntas e organizar a consulta nutricional sem antecipar diagnóstico ou conduta.",
     seoTitleIsAbsolute: true,
-    primaryCategory: "pratica-clinica",
+    primaryCategory: PreAppointmentResponsesArticleEditorial.category,
+    subcategories: PreAppointmentResponsesArticleEditorial.subcategories,
     tags: ["Pré-atendimento", "Consulta nutricional", "Anamnese", "Avaliação clínica"],
     primaryProductSlug: "da-escuta-a-conduta",
     relatedProductSlugs: [],
@@ -222,7 +230,7 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-19",
     publishedAt: "2026-11-19",
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: PreAppointmentResponsesArticle,
   },
@@ -234,7 +242,8 @@ const approvedArticles: ScientificArticle[] = [
     seoTitle: "Probióticos e prebióticos: uso na prática nutricional",
     seoDescription: "Veja como avaliar probióticos e prebióticos conforme objetivo clínico, evidências, segurança, tolerância e resposta individual na prática nutricional.",
     seoTitleIsAbsolute: true,
-    primaryCategory: "suplementacao",
+    primaryCategory: ProbioticsPrebioticsArticleEditorial.category,
+    subcategories: ProbioticsPrebioticsArticleEditorial.subcategories,
     tags: ["Probióticos", "Prebióticos", "Suplementação", "Microbiota intestinal"],
     primaryProductSlug: "guia-pratico-de-suplementacao-na-pratica-clinica",
     relatedProductSlugs: [],
@@ -258,13 +267,14 @@ const approvedArticles: ScientificArticle[] = [
     version: "1",
     reviewedAt: "2026-11-20",
     publishedAt: "2026-11-20",
-    updatedAt: "2026-11-20",
+    updatedAt: "2026-11-28",
     editorialStatus: "approved",
     content: ProbioticsPrebioticsArticle,
   },
 ];
 
 function validateArticle(article: ScientificArticle, slugs: Set<string>) {
+  validateContentClassification({ category: article.primaryCategory, subcategories: article.subcategories });
   if (!article.id.trim() || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(article.slug) || slugs.has(article.slug)) {
     throw new Error(`Artigo da biblioteca com identificador ou slug inválido: ${article.slug}`);
   }

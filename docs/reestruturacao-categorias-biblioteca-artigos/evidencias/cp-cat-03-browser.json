@@ -1,0 +1,901 @@
+{
+  "base": "http://localhost:3100",
+  "widths": [
+    390,
+    768,
+    1440
+  ],
+  "routes": [
+    {
+      "width": 390,
+      "route": "/",
+      "status": 200,
+      "h1": "Você cuida de cada paciente. Aqui, cuidamos do seu conhecimento.",
+      "overflow": false,
+      "canonical": "http://localhost:3000/",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks",
+      "status": 200,
+      "h1": "E-books",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca",
+      "status": 200,
+      "h1": "Biblioteca científica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos",
+      "status": 200,
+      "h1": "Todos os artigos",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks/antes-da-consulta",
+      "status": 200,
+      "h1": "Antes da Consulta",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/antes-da-consulta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks/o-olhar-comportamental-na-consulta-nutricional",
+      "status": 200,
+      "h1": "O Olhar Comportamental na Consulta Nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/o-olhar-comportamental-na-consulta-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks/por-tras-do-comportamento-alimentar",
+      "status": 200,
+      "h1": "Por trás do comportamento alimentar",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/por-tras-do-comportamento-alimentar",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks/da-escuta-a-conduta",
+      "status": 200,
+      "h1": "Da Escuta à Conduta",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/da-escuta-a-conduta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks/guia-visual-das-vitaminas",
+      "status": 200,
+      "h1": "Vitaminas",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/guia-visual-das-vitaminas",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks/minerais",
+      "status": 200,
+      "h1": "Minerais",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/minerais",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/ebooks/guia-pratico-de-suplementacao-na-pratica-clinica",
+      "status": 200,
+      "h1": "Guia Prático de Suplementação na Prática Clínica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/guia-pratico-de-suplementacao-na-pratica-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/vitamina-b1-sinais-deficiencia-fatores-risco",
+      "status": 200,
+      "h1": "Vitamina B1: sinais de deficiência e como investigar fatores de risco nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/vitamina-b1-sinais-deficiencia-fatores-risco",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "status": 200,
+      "h1": "Como transformar a queixa alimentar do paciente em perguntas de investigação clínica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/creatina-quando-considerar-suplementacao",
+      "status": 200,
+      "h1": "Creatina: quando considerar a suplementação e quais cuidados avaliar na prática nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/creatina-quando-considerar-suplementacao",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/investigar-o-que-acontece-depois-de-comer",
+      "status": 200,
+      "h1": "O que acontece depois de comer? Como investigar consequências sem presumir causas",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/investigar-o-que-acontece-depois-de-comer",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "status": 200,
+      "h1": "Magnésio sérico normal exclui deficiência?",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "status": 200,
+      "h1": "Como priorizar a conduta nutricional quando há várias necessidades",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "status": 200,
+      "h1": "Como usar respostas de pré-atendimento para preparar a consulta nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/artigos/probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "status": 200,
+      "h1": "Probióticos e prebióticos: avaliação na prática nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/comportamento-alimentar",
+      "status": 200,
+      "h1": "Comportamento alimentar",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/comportamento-alimentar",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/nutrientes-e-metabolismo",
+      "status": 200,
+      "h1": "Nutrientes e metabolismo",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/nutrientes-e-metabolismo",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/suplementacao-nutricional",
+      "status": 200,
+      "h1": "Suplementação nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/suplementacao-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/pratica-e-raciocinio-clinico",
+      "status": 200,
+      "h1": "Prática e raciocínio clínico",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/pratica-e-raciocinio-clinico",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/nutricao-e-condicoes-de-saude",
+      "status": 200,
+      "h1": "Nutrição e condições de saúde",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/nutricao-e-condicoes-de-saude",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 390,
+      "route": "/biblioteca/gestao-e-desenvolvimento-profissional",
+      "status": 200,
+      "h1": "Gestão e desenvolvimento profissional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/gestao-e-desenvolvimento-profissional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "status": 200,
+      "h1": "Você cuida de cada paciente. Aqui, cuidamos do seu conhecimento.",
+      "overflow": false,
+      "canonical": "http://localhost:3000/",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks",
+      "status": 200,
+      "h1": "E-books",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca",
+      "status": 200,
+      "h1": "Biblioteca científica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos",
+      "status": 200,
+      "h1": "Todos os artigos",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks/antes-da-consulta",
+      "status": 200,
+      "h1": "Antes da Consulta",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/antes-da-consulta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks/o-olhar-comportamental-na-consulta-nutricional",
+      "status": 200,
+      "h1": "O Olhar Comportamental na Consulta Nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/o-olhar-comportamental-na-consulta-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks/por-tras-do-comportamento-alimentar",
+      "status": 200,
+      "h1": "Por trás do comportamento alimentar",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/por-tras-do-comportamento-alimentar",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks/da-escuta-a-conduta",
+      "status": 200,
+      "h1": "Da Escuta à Conduta",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/da-escuta-a-conduta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks/guia-visual-das-vitaminas",
+      "status": 200,
+      "h1": "Vitaminas",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/guia-visual-das-vitaminas",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks/minerais",
+      "status": 200,
+      "h1": "Minerais",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/minerais",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/ebooks/guia-pratico-de-suplementacao-na-pratica-clinica",
+      "status": 200,
+      "h1": "Guia Prático de Suplementação na Prática Clínica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/guia-pratico-de-suplementacao-na-pratica-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/vitamina-b1-sinais-deficiencia-fatores-risco",
+      "status": 200,
+      "h1": "Vitamina B1: sinais de deficiência e como investigar fatores de risco nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/vitamina-b1-sinais-deficiencia-fatores-risco",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "status": 200,
+      "h1": "Como transformar a queixa alimentar do paciente em perguntas de investigação clínica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/creatina-quando-considerar-suplementacao",
+      "status": 200,
+      "h1": "Creatina: quando considerar a suplementação e quais cuidados avaliar na prática nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/creatina-quando-considerar-suplementacao",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/investigar-o-que-acontece-depois-de-comer",
+      "status": 200,
+      "h1": "O que acontece depois de comer? Como investigar consequências sem presumir causas",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/investigar-o-que-acontece-depois-de-comer",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "status": 200,
+      "h1": "Magnésio sérico normal exclui deficiência?",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "status": 200,
+      "h1": "Como priorizar a conduta nutricional quando há várias necessidades",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "status": 200,
+      "h1": "Como usar respostas de pré-atendimento para preparar a consulta nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/artigos/probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "status": 200,
+      "h1": "Probióticos e prebióticos: avaliação na prática nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/comportamento-alimentar",
+      "status": 200,
+      "h1": "Comportamento alimentar",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/comportamento-alimentar",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/nutrientes-e-metabolismo",
+      "status": 200,
+      "h1": "Nutrientes e metabolismo",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/nutrientes-e-metabolismo",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/suplementacao-nutricional",
+      "status": 200,
+      "h1": "Suplementação nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/suplementacao-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/pratica-e-raciocinio-clinico",
+      "status": 200,
+      "h1": "Prática e raciocínio clínico",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/pratica-e-raciocinio-clinico",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/nutricao-e-condicoes-de-saude",
+      "status": 200,
+      "h1": "Nutrição e condições de saúde",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/nutricao-e-condicoes-de-saude",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 768,
+      "route": "/biblioteca/gestao-e-desenvolvimento-profissional",
+      "status": 200,
+      "h1": "Gestão e desenvolvimento profissional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/gestao-e-desenvolvimento-profissional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "status": 200,
+      "h1": "Você cuida de cada paciente. Aqui, cuidamos do seu conhecimento.",
+      "overflow": false,
+      "canonical": "http://localhost:3000/",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks",
+      "status": 200,
+      "h1": "E-books",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca",
+      "status": 200,
+      "h1": "Biblioteca científica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos",
+      "status": 200,
+      "h1": "Todos os artigos",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks/antes-da-consulta",
+      "status": 200,
+      "h1": "Antes da Consulta",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/antes-da-consulta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks/o-olhar-comportamental-na-consulta-nutricional",
+      "status": 200,
+      "h1": "O Olhar Comportamental na Consulta Nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/o-olhar-comportamental-na-consulta-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks/por-tras-do-comportamento-alimentar",
+      "status": 200,
+      "h1": "Por trás do comportamento alimentar",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/por-tras-do-comportamento-alimentar",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks/da-escuta-a-conduta",
+      "status": 200,
+      "h1": "Da Escuta à Conduta",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/da-escuta-a-conduta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks/guia-visual-das-vitaminas",
+      "status": 200,
+      "h1": "Vitaminas",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/guia-visual-das-vitaminas",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks/minerais",
+      "status": 200,
+      "h1": "Minerais",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/minerais",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/ebooks/guia-pratico-de-suplementacao-na-pratica-clinica",
+      "status": 200,
+      "h1": "Guia Prático de Suplementação na Prática Clínica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/ebooks/guia-pratico-de-suplementacao-na-pratica-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/vitamina-b1-sinais-deficiencia-fatores-risco",
+      "status": 200,
+      "h1": "Vitamina B1: sinais de deficiência e como investigar fatores de risco nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/vitamina-b1-sinais-deficiencia-fatores-risco",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "status": 200,
+      "h1": "Como transformar a queixa alimentar do paciente em perguntas de investigação clínica",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/creatina-quando-considerar-suplementacao",
+      "status": 200,
+      "h1": "Creatina: quando considerar a suplementação e quais cuidados avaliar na prática nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/creatina-quando-considerar-suplementacao",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/investigar-o-que-acontece-depois-de-comer",
+      "status": 200,
+      "h1": "O que acontece depois de comer? Como investigar consequências sem presumir causas",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/investigar-o-que-acontece-depois-de-comer",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "status": 200,
+      "h1": "Magnésio sérico normal exclui deficiência?",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "status": 200,
+      "h1": "Como priorizar a conduta nutricional quando há várias necessidades",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "status": 200,
+      "h1": "Como usar respostas de pré-atendimento para preparar a consulta nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/artigos/probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "status": 200,
+      "h1": "Probióticos e prebióticos: avaliação na prática nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/artigos/probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/comportamento-alimentar",
+      "status": 200,
+      "h1": "Comportamento alimentar",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/comportamento-alimentar",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/nutrientes-e-metabolismo",
+      "status": 200,
+      "h1": "Nutrientes e metabolismo",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/nutrientes-e-metabolismo",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/suplementacao-nutricional",
+      "status": 200,
+      "h1": "Suplementação nutricional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/suplementacao-nutricional",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/pratica-e-raciocinio-clinico",
+      "status": 200,
+      "h1": "Prática e raciocínio clínico",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/pratica-e-raciocinio-clinico",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/nutricao-e-condicoes-de-saude",
+      "status": 200,
+      "h1": "Nutrição e condições de saúde",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/nutricao-e-condicoes-de-saude",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "width": 1440,
+      "route": "/biblioteca/gestao-e-desenvolvimento-profissional",
+      "status": 200,
+      "h1": "Gestão e desenvolvimento profissional",
+      "overflow": false,
+      "canonical": "http://localhost:3000/biblioteca/gestao-e-desenvolvimento-profissional",
+      "robots": "noindex, nofollow"
+    }
+  ],
+  "filters": [
+    {
+      "width": 390,
+      "id": "comportamento-alimentar",
+      "name": "Comportamento alimentar",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 390,
+      "id": "nutrientes-e-metabolismo",
+      "name": "Nutrientes e metabolismo",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 390,
+      "id": "suplementacao-nutricional",
+      "name": "Suplementação nutricional",
+      "count": 1,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 390,
+      "id": "pratica-e-raciocinio-clinico",
+      "name": "Prática e raciocínio clínico",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 390,
+      "id": "nutricao-e-condicoes-de-saude",
+      "name": "Nutrição e condições de saúde",
+      "count": 0,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 390,
+      "id": "gestao-e-desenvolvimento-profissional",
+      "name": "Gestão e desenvolvimento profissional",
+      "count": 0,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 768,
+      "id": "comportamento-alimentar",
+      "name": "Comportamento alimentar",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 768,
+      "id": "nutrientes-e-metabolismo",
+      "name": "Nutrientes e metabolismo",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 768,
+      "id": "suplementacao-nutricional",
+      "name": "Suplementação nutricional",
+      "count": 1,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 768,
+      "id": "pratica-e-raciocinio-clinico",
+      "name": "Prática e raciocínio clínico",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 768,
+      "id": "nutricao-e-condicoes-de-saude",
+      "name": "Nutrição e condições de saúde",
+      "count": 0,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 768,
+      "id": "gestao-e-desenvolvimento-profissional",
+      "name": "Gestão e desenvolvimento profissional",
+      "count": 0,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 1440,
+      "id": "comportamento-alimentar",
+      "name": "Comportamento alimentar",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 1440,
+      "id": "nutrientes-e-metabolismo",
+      "name": "Nutrientes e metabolismo",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 1440,
+      "id": "suplementacao-nutricional",
+      "name": "Suplementação nutricional",
+      "count": 1,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 1440,
+      "id": "pratica-e-raciocinio-clinico",
+      "name": "Prática e raciocínio clínico",
+      "count": 2,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 1440,
+      "id": "nutricao-e-condicoes-de-saude",
+      "name": "Nutrição e condições de saúde",
+      "count": 0,
+      "keyboard": "Space",
+      "pressed": true
+    },
+    {
+      "width": 1440,
+      "id": "gestao-e-desenvolvimento-profissional",
+      "name": "Gestão e desenvolvimento profissional",
+      "count": 0,
+      "keyboard": "Space",
+      "pressed": true
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/biblioteca/micronutrientes",
+      "destination": "/biblioteca/nutrientes-e-metabolismo",
+      "status": 308,
+      "destinationStatus": 200
+    },
+    {
+      "source": "/biblioteca/suplementacao",
+      "destination": "/biblioteca/suplementacao-nutricional",
+      "status": 308,
+      "destinationStatus": 200
+    },
+    {
+      "source": "/biblioteca/pratica-clinica",
+      "destination": "/biblioteca/pratica-e-raciocinio-clinico",
+      "status": 308,
+      "destinationStatus": 200
+    }
+  ],
+  "errors": [],
+  "samples": [
+    {
+      "route": "/ebooks/antes-da-consulta/amostra",
+      "status": 200
+    },
+    {
+      "route": "/ebooks/o-olhar-comportamental-na-consulta-nutricional/amostra",
+      "status": 200
+    },
+    {
+      "route": "/ebooks/por-tras-do-comportamento-alimentar/amostra",
+      "status": 200
+    },
+    {
+      "route": "/ebooks/da-escuta-a-conduta/amostra",
+      "status": 200
+    },
+    {
+      "route": "/ebooks/guia-visual-das-vitaminas/amostra",
+      "status": 200
+    },
+    {
+      "route": "/ebooks/minerais/amostra",
+      "status": 200
+    },
+    {
+      "route": "/ebooks/guia-pratico-de-suplementacao-na-pratica-clinica/amostra",
+      "status": 200
+    }
+  ],
+  "notFound": [
+    {
+      "route": "/biblioteca/artigos/nao-existe",
+      "status": 404
+    },
+    {
+      "route": "/ebooks/nao-existe",
+      "status": 404
+    },
+    {
+      "route": "/biblioteca/nao-existe",
+      "status": 404
+    },
+    {
+      "route": "/biblioteca/artigos/library-article-fake",
+      "status": 404
+    }
+  ],
+  "localSitemap": "200, sem URLs"
+}

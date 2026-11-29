@@ -1,0 +1,453 @@
+{
+  "base": "http://localhost:3100",
+  "widths": [
+    390,
+    768,
+    1440
+  ],
+  "scenarios": [
+    {
+      "width": 390,
+      "query": "magnesio",
+      "count": 1
+    },
+    {
+      "width": 390,
+      "query": "MAGNÉSIO",
+      "count": 1
+    },
+    {
+      "width": 390,
+      "query": "  magnésio  ",
+      "count": 1
+    },
+    {
+      "width": 390,
+      "query": "estoques corporais",
+      "count": 1
+    },
+    {
+      "width": 390,
+      "query": "microbiota",
+      "tagOnly": true,
+      "count": 1
+    },
+    {
+      "width": 390,
+      "query": "creatina",
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "minerais",
+      "count": 0,
+      "noLeak": true
+    },
+    {
+      "width": 390,
+      "category": "comportamento-alimentar",
+      "label": "Comportamento alimentar",
+      "count": 2
+    },
+    {
+      "width": 390,
+      "category": "nutrientes-e-metabolismo",
+      "label": "Nutrientes e metabolismo",
+      "count": 2
+    },
+    {
+      "width": 390,
+      "category": "suplementacao-nutricional",
+      "label": "Suplementação nutricional",
+      "count": 2
+    },
+    {
+      "width": 390,
+      "category": "pratica-e-raciocinio-clinico",
+      "label": "Prática e raciocínio clínico",
+      "count": 2
+    },
+    {
+      "width": 390,
+      "category": "nutricao-e-condicoes-de-saude",
+      "label": "Nutrição e condições de saúde",
+      "count": 0
+    },
+    {
+      "width": 390,
+      "category": "gestao-e-desenvolvimento-profissional",
+      "label": "Gestão e desenvolvimento profissional",
+      "count": 0
+    },
+    {
+      "width": 768,
+      "query": "magnesio",
+      "count": 1
+    },
+    {
+      "width": 768,
+      "query": "MAGNÉSIO",
+      "count": 1
+    },
+    {
+      "width": 768,
+      "query": "  magnésio  ",
+      "count": 1
+    },
+    {
+      "width": 768,
+      "query": "estoques corporais",
+      "count": 1
+    },
+    {
+      "width": 768,
+      "query": "microbiota",
+      "tagOnly": true,
+      "count": 1
+    },
+    {
+      "width": 768,
+      "query": "creatina",
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "minerais",
+      "count": 0,
+      "noLeak": true
+    },
+    {
+      "width": 768,
+      "category": "comportamento-alimentar",
+      "label": "Comportamento alimentar",
+      "count": 2
+    },
+    {
+      "width": 768,
+      "category": "nutrientes-e-metabolismo",
+      "label": "Nutrientes e metabolismo",
+      "count": 2
+    },
+    {
+      "width": 768,
+      "category": "suplementacao-nutricional",
+      "label": "Suplementação nutricional",
+      "count": 2
+    },
+    {
+      "width": 768,
+      "category": "pratica-e-raciocinio-clinico",
+      "label": "Prática e raciocínio clínico",
+      "count": 2
+    },
+    {
+      "width": 768,
+      "category": "nutricao-e-condicoes-de-saude",
+      "label": "Nutrição e condições de saúde",
+      "count": 0
+    },
+    {
+      "width": 768,
+      "category": "gestao-e-desenvolvimento-profissional",
+      "label": "Gestão e desenvolvimento profissional",
+      "count": 0
+    },
+    {
+      "width": 1440,
+      "query": "magnesio",
+      "count": 1
+    },
+    {
+      "width": 1440,
+      "query": "MAGNÉSIO",
+      "count": 1
+    },
+    {
+      "width": 1440,
+      "query": "  magnésio  ",
+      "count": 1
+    },
+    {
+      "width": 1440,
+      "query": "estoques corporais",
+      "count": 1
+    },
+    {
+      "width": 1440,
+      "query": "microbiota",
+      "tagOnly": true,
+      "count": 1
+    },
+    {
+      "width": 1440,
+      "query": "creatina",
+      "category": "nutrientes-e-metabolismo",
+      "subcategory": "minerais",
+      "count": 0,
+      "noLeak": true
+    },
+    {
+      "width": 1440,
+      "category": "comportamento-alimentar",
+      "label": "Comportamento alimentar",
+      "count": 2
+    },
+    {
+      "width": 1440,
+      "category": "nutrientes-e-metabolismo",
+      "label": "Nutrientes e metabolismo",
+      "count": 2
+    },
+    {
+      "width": 1440,
+      "category": "suplementacao-nutricional",
+      "label": "Suplementação nutricional",
+      "count": 2
+    },
+    {
+      "width": 1440,
+      "category": "pratica-e-raciocinio-clinico",
+      "label": "Prática e raciocínio clínico",
+      "count": 2
+    },
+    {
+      "width": 1440,
+      "category": "nutricao-e-condicoes-de-saude",
+      "label": "Nutrição e condições de saúde",
+      "count": 0
+    },
+    {
+      "width": 1440,
+      "category": "gestao-e-desenvolvimento-profissional",
+      "label": "Gestão e desenvolvimento profissional",
+      "count": 0
+    }
+  ],
+  "keyboard": [
+    {
+      "width": 390,
+      "focuses": [
+        {
+          "label": "Buscar artigos",
+          "outline": "none",
+          "shadow": "rgba(100, 29, 36, 0.22) 0px 0px 0px 2.99994px"
+        },
+        {
+          "label": "Categoria",
+          "outline": "none",
+          "shadow": "rgba(100, 29, 36, 0.024) 0px 0px 0px 0.337868px"
+        },
+        {
+          "label": "Subcategoria",
+          "outline": "none",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        },
+        {
+          "label": "Ordenar por",
+          "outline": "none",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        },
+        {
+          "label": "Limpar filtros",
+          "outline": "solid",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        }
+      ],
+      "clearRestoredAll": true
+    },
+    {
+      "width": 768,
+      "focuses": [
+        {
+          "label": "Buscar artigos",
+          "outline": "none",
+          "shadow": "rgba(100, 29, 36, 0.22) 0px 0px 0px 2.99996px"
+        },
+        {
+          "label": "Categoria",
+          "outline": "none",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        },
+        {
+          "label": "Subcategoria",
+          "outline": "none",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        },
+        {
+          "label": "Ordenar por",
+          "outline": "none",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        },
+        {
+          "label": "Limpar filtros",
+          "outline": "solid",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        }
+      ],
+      "clearRestoredAll": true
+    },
+    {
+      "width": 1440,
+      "focuses": [
+        {
+          "label": "Buscar artigos",
+          "outline": "none",
+          "shadow": "rgba(100, 29, 36, 0.216) 0px 0px 0px 2.94334px"
+        },
+        {
+          "label": "Categoria",
+          "outline": "none",
+          "shadow": "rgba(100, 29, 36, 0.075) 0px 0px 0px 1.03805px"
+        },
+        {
+          "label": "Subcategoria",
+          "outline": "none",
+          "shadow": "rgba(100, 29, 36, 0.024) 0px 0px 0px 0.337868px"
+        },
+        {
+          "label": "Ordenar por",
+          "outline": "none",
+          "shadow": "rgba(100, 29, 36, 0.024) 0px 0px 0px 0.337868px"
+        },
+        {
+          "label": "Limpar filtros",
+          "outline": "solid",
+          "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+        }
+      ],
+      "clearRestoredAll": true
+    }
+  ],
+  "sorting": [
+    {
+      "width": 390,
+      "sort": "title",
+      "slugs": [
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+        "vitamina-b1-sinais-deficiencia-fatores-risco"
+      ]
+    },
+    {
+      "width": 390,
+      "sort": "category",
+      "slugs": [
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "vitamina-b1-sinais-deficiencia-fatores-risco",
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional"
+      ]
+    },
+    {
+      "width": 390,
+      "sort": "recent",
+      "slugs": [
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "vitamina-b1-sinais-deficiencia-fatores-risco"
+      ]
+    },
+    {
+      "width": 768,
+      "sort": "title",
+      "slugs": [
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+        "vitamina-b1-sinais-deficiencia-fatores-risco"
+      ]
+    },
+    {
+      "width": 768,
+      "sort": "category",
+      "slugs": [
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "vitamina-b1-sinais-deficiencia-fatores-risco",
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional"
+      ]
+    },
+    {
+      "width": 768,
+      "sort": "recent",
+      "slugs": [
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "vitamina-b1-sinais-deficiencia-fatores-risco"
+      ]
+    },
+    {
+      "width": 1440,
+      "sort": "title",
+      "slugs": [
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+        "vitamina-b1-sinais-deficiencia-fatores-risco"
+      ]
+    },
+    {
+      "width": 1440,
+      "sort": "category",
+      "slugs": [
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "vitamina-b1-sinais-deficiencia-fatores-risco",
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional"
+      ]
+    },
+    {
+      "width": 1440,
+      "sort": "recent",
+      "slugs": [
+        "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+        "como-priorizar-a-conduta-nutricional-quando-ha-varias-necessidades",
+        "como-transformar-queixa-alimentar-em-perguntas-investigacao-clinica",
+        "como-usar-respostas-de-pre-atendimento-para-preparar-a-consulta",
+        "creatina-quando-considerar-suplementacao",
+        "interpretacao-do-magnesio-serico-na-avaliacao-clinica",
+        "investigar-o-que-acontece-depois-de-comer",
+        "vitamina-b1-sinais-deficiencia-fatores-risco"
+      ]
+    }
+  ],
+  "errors": [],
+  "ssr": {
+    "route": "/biblioteca/artigos",
+    "width": 390,
+    "javascript": false,
+    "status": 200,
+    "count": 8,
+    "first": "probioticos-e-prebioticos-como-avaliar-o-uso-na-pratica-nutricional",
+    "last": "vitamina-b1-sinais-deficiencia-fatores-risco"
+  }
+}
