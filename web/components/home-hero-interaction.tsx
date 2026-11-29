@@ -12,7 +12,7 @@ export function HomeHeroInteraction() {
     if (!trigger) return;
 
     const hideNear = Array.from(
-      document.querySelectorAll<HTMLElement>(".foundation-footer"),
+      document.querySelectorAll<HTMLElement>(".home-final-cta, .foundation-footer"),
     );
 
     const updateStickyVisibility = () => {
