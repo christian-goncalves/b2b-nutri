@@ -6,6 +6,12 @@
 !public/samples/mente-clinica-vol-02.pdf
 !public/samples/minerais.pdf
 !public/samples/suplementacao-clinica.pdf
+!web/public/samples/da-escuta-a-conduta.pdf
+!web/public/samples/guia-visual-das-vitaminas.pdf
+!web/public/samples/mente-clinica-vol-01.pdf
+!web/public/samples/mente-clinica-vol-02.pdf
+!web/public/samples/minerais.pdf
+!web/public/samples/suplementacao-clinica.pdf
 
 # Editorial drafts are not part of a deployment.
 **/[Dd]raft/
