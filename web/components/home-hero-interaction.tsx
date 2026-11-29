@@ -1,20 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
-import { GuideCaptureForm } from "@/components/guide-capture-form";
+import { useEffect, useState } from "react";
+import { GuideCaptureAction } from "@/components/guide-capture-action";
 
 export function HomeHeroInteraction() {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const triggerRef = useRef<HTMLButtonElement>(null);
   const [showStickyLink, setShowStickyLink] = useState(false);
 
   useEffect(() => {
-    const trigger = triggerRef.current;
+    const trigger = document.getElementById("home-guide-trigger");
     if (!trigger) return;
 
     const hideNear = Array.from(
-      document.querySelectorAll<HTMLElement>("#contato, .foundation-footer"),
+      document.querySelectorAll<HTMLElement>(".foundation-footer"),
     );
 
     const updateStickyVisibility = () => {
@@ -36,56 +34,15 @@ export function HomeHeroInteraction() {
     };
   }, []);
 
-  function openDialog() {
-    dialogRef.current?.showModal();
-    dialogRef.current?.querySelector<HTMLInputElement>("input")?.focus();
-  }
-
-  function closeDialog() {
-    dialogRef.current?.close();
-    triggerRef.current?.focus();
-  }
-
   return (
     <>
-      <button
-        ref={triggerRef}
-        className="btn btn--primary home-hero__cta"
-        type="button"
-        aria-haspopup="dialog"
-        aria-controls="guide-capture-dialog"
-        onClick={openDialog}
-      >
-        Quero meu e-book
-      </button>
-      <p className="home-hero__cta-description">Receba gratuitamente o e-book <strong>Antes da Consulta</strong>.</p>
-
-      <dialog
-        ref={dialogRef}
-        id="guide-capture-dialog"
-        className="guide-dialog"
-        aria-labelledby="guide-dialog-title"
-        onClose={() => triggerRef.current?.focus()}
-        onCancel={(event) => {
-          event.preventDefault();
-          closeDialog();
-        }}
-        onClick={(event) => {
-          if (event.target === dialogRef.current) closeDialog();
-        }}
-      >
-        <div className="guide-dialog__panel">
-          <button className="guide-dialog__close" type="button" onClick={closeDialog} aria-label="Fechar janela">
-            <span aria-hidden="true">×</span>
-          </button>
-          <p className="hero-eyebrow">Material gratuito para nutricionistas</p>
-          <h2 id="guide-dialog-title">
-            Receba o Guia <em>Antes da Consulta</em>
-          </h2>
-          <p className="guide-dialog__intro">Informe seu e-mail e marque a autorização. Você receberá uma mensagem para confirmar o endereço e, depois, o acesso ao guia.</p>
-          <GuideCaptureForm idPrefix="home-guide-dialog" compact />
-        </div>
-      </dialog>
+      <GuideCaptureAction
+        buttonId="home-guide-trigger"
+        dialogId="guide-capture-dialog"
+        buttonClassName="home-hero__cta"
+        label="Quero meu e-book"
+        note={<p className="home-hero__cta-description">Receba gratuitamente o e-book <strong>Antes da Consulta</strong>.</p>}
+      />
 
       <div
         className={`home-sticky-cta${showStickyLink ? " home-sticky-cta--visible" : ""}`}

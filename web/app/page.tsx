@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BookCard } from "@/components/book-card";
+import { GuideCaptureAction } from "@/components/guide-capture-action";
 import { HomeHeroInteraction } from "@/components/home-hero-interaction";
 import { HomeHistorySection } from "@/components/home-history-section";
 import { HomeLibraryArticles } from "@/components/home-library-articles";
@@ -264,19 +265,57 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="home-section section--contact" id="contato" aria-labelledby="contact-title">
-        <div className="site-container">
-          <HomeEditorialHeading
-            id="contact-title"
-            eyebrow="Canais de contato"
-            titleLead="Fale com a"
-            titleEmphasis="B2B Nutris"
-            description="Nossos canais de WhatsApp e Instagram estarão disponíveis em breve."
-          />
-          <div className="book-grid home-contact__grid" aria-label="Canais de contato em breve">
-            <article className="card home-contact__card"><div className="card__body"><h3 className="card__title">WhatsApp</h3><p className="card__desc">Em breve</p></div></article>
-            <article className="card home-contact__card"><div className="card__body"><h3 className="card__title">Instagram</h3><p className="card__desc">Em breve</p></div></article>
+      <section className="home-section home-final-cta" aria-labelledby="final-cta-title">
+        <div className="home-final-cta__container">
+          <p className="home-solution__eyebrow home-final-cta__eyebrow">Conhecimento para cuidar</p>
+          <h2 className="home-solution__title home-final-cta__title" id="final-cta-title">
+            Conhecimento que apoia <em>um bom atendimento.</em>
+          </h2>
+          <p className="home-solution__intro home-final-cta__description">
+            Guias e e-books para organizar o estudo, aprofundar a investigação clínica e levar conhecimento para cada consulta.
+          </p>
+          <div className="home-final-cta__relative">
+            <aside className="home-final-cta__card" aria-label="Prévia do guia gratuito Antes da Consulta">
+              <p className="home-final-cta__card-title">Antes da Consulta</p>
+              <ul>
+                <li>
+                  <svg aria-hidden="true" viewBox="0 0 26 26">
+                    <path d="m6.5 13 4.1 4.1 8.9-9" />
+                  </svg>
+                  <span>Motivo, rotina e expectativas</span>
+                  <small>Perguntas para aprofundar na consulta</small>
+                </li>
+              </ul>
+            </aside>
           </div>
+          <GuideCaptureAction
+            buttonId="final-guide-trigger"
+            dialogId="final-guide-dialog"
+            buttonClassName="home-final-cta__button"
+            buttonVariant="wine"
+            label="Quero meu e-book"
+          />
+          <span className="home-final-cta__note">Guia gratuito · confirme seu e-mail para receber</span>
+        </div>
+        <div className="home-final-cta__hills" aria-hidden="true">
+          <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="#DDE3D6" d="M0,170 C180,110 330,205 520,165 C720,122 860,60 1080,118 C1240,160 1340,138 1440,108 L1440,320 L0,320Z" />
+            <path fill="#B8C5A8" d="M0,222 C160,186 300,246 480,220 C700,190 820,148 1010,186 C1200,224 1320,202 1440,178 L1440,320 L0,320Z" />
+            <path fill="#82845A" d="M0,262 C200,232 380,280 600,256 C820,232 980,214 1180,244 C1300,262 1380,252 1440,240 L1440,320 L0,320Z" />
+            <path fill="#641D24" d="M0,300 C220,276 420,312 660,292 C900,272 1080,268 1260,288 C1350,298 1400,296 1440,290 L1440,320 L0,320Z" />
+            <g opacity=".9">
+              <circle cx="120" cy="236" r="3.5" fill="#fff" />
+              <circle cx="260" cy="262" r="2.6" fill="#F2C14E" />
+              <circle cx="410" cy="250" r="3" fill="#fff" />
+              <circle cx="560" cy="276" r="2.4" fill="#641D24" />
+              <circle cx="700" cy="238" r="3.2" fill="#fff" />
+              <circle cx="850" cy="254" r="2.6" fill="#F2C14E" />
+              <circle cx="990" cy="226" r="3" fill="#fff" />
+              <circle cx="1130" cy="262" r="2.6" fill="#641D24" />
+              <circle cx="1290" cy="270" r="3.2" fill="#fff" />
+              <circle cx="1380" cy="262" r="2.4" fill="#F2C14E" />
+            </g>
+          </svg>
         </div>
       </section>
 

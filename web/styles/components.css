@@ -490,24 +490,115 @@ body { background: var(--color-background-page); }
 .home-faq__item summary:focus-visible { outline:2px solid var(--color-focus); outline-offset:4px; border-radius:2px; }
 .home-faq__item p { max-width: 44rem; margin: 0; padding: 0 0 22px; color:var(--color-text-muted); font-family: var(--font-body); font-size:18px; line-height:1.65; }
 .home-faq__item strong { color:var(--color-brand-primary); }
-.home-contact__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-.home-contact__card {
-  min-height: 168px;
-  border: 0;
-  border-radius: 24px;
-  background: var(--color-background-library-soft);
-  box-shadow: 0 4px 14px rgba(48, 38, 41, 0.08);
+
+/* CTA final: estrutura da seção Hoje da Ser Bene, com a paleta B2B Nutris. */
+.home-final-cta {
+  position: relative;
+  overflow: clip;
+  padding: 56px 0 0;
+  text-align: center;
+  background: #F8F8F9;
 }
-.home-contact__card:hover { box-shadow: 0 4px 14px rgba(48, 38, 41, 0.08); }
-.home-contact__card .card__body { padding: 22px 24px 24px; }
-.home-contact__card .card__title {
+.home-final-cta__container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+.home-final-cta__eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 12px;
+}
+.home-final-cta__eyebrow::before {
+  content: "";
+  width: 34px;
+  height: 4px;
+  flex: none;
+  background-image: radial-gradient(circle, currentColor 1.6px, transparent 1.9px);
+  background-size: 9px 4px;
+}
+.home-final-cta .home-final-cta__title { max-width: 40rem; margin: 0 auto; text-align: center; }
+.home-final-cta__title > em { color: #6A6D55; }
+.home-final-cta .home-final-cta__description { max-width: 36rem; margin: 20px auto 0; text-align: center; }
+.home-final-cta__relative { position: relative; }
+.home-final-cta__card {
+  width: 100%;
+  max-width: 390px;
+  margin: 40px auto 0;
+  padding: 26px 26px 24px 32px;
+  border-left: 6px solid #DDE3D6;
+  border-radius: 6px 22px 22px 6px;
+  background: var(--color-surface);
+  box-shadow: 0 30px 60px -28px rgb(100 29 36 / 35%), 0 2px 0 rgb(100 29 36 / 6%);
+  text-align: left;
+  transform: rotate(-1.2deg);
+}
+.home-final-cta__card-title {
+  margin: 0 0 10px;
   color: var(--color-brand-primary);
   font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: var(--weight-bold);
-  line-height: 1.3;
+  font-size: 1.7rem;
+  font-style: italic;
+  line-height: 1.65;
 }
-.home-contact__card .card__desc { margin-top: 9px; color: var(--color-text-muted); font-size: 16px; line-height: 1.5; }
+.home-final-cta__card ul { margin: 0; padding: 0; list-style: none; }
+.home-final-cta__card li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 6px 0 11px;
+  color: var(--color-brand-primary);
+  font-size: 1.14rem;
+  font-weight: var(--weight-semibold);
+  line-height: 1.65;
+}
+.home-final-cta__card li svg {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  padding: 5px;
+  border-radius: 50%;
+  background: var(--color-brand-olive);
+  fill: none;
+  stroke: #fff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.home-final-cta__card li small {
+  flex-basis: 100%;
+  margin-top: -6px;
+  padding-left: 40px;
+  color: #6A6D55;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: var(--weight-medium);
+  line-height: 1.65;
+}
+.home-final-cta__button {
+  display: flex;
+  width: min(100%, 420px);
+  min-height: 62px;
+  margin: 30px auto 0;
+  border-radius: 999px;
+  font-size: var(--text-body);
+}
+.home-final-cta__note { display: block; margin-top: 14px; color: var(--color-text-muted); font-size: var(--text-body); }
+.home-final-cta__hills { position: relative; width: 100%; height: clamp(200px, 34vw, 340px); margin-top: 20px; }
+.home-final-cta__hills svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+@media (min-width: 900px) {
+  .home-final-cta { padding-top: 108px; }
+  .home-final-cta__container { padding-inline: 32px; }
+}
+
 .guide-section { display:grid; grid-template-columns:minmax(0, 1.1fr) minmax(280px, .9fr); gap:clamp(var(--space-7), 6vw, var(--space-18)); align-items:center; }
 .guide-section__copy { display:grid; justify-items:start; gap:var(--space-4); }
 .guide-section__copy h2 { color:var(--color-brand-primary); font-family:var(--font-display); font-size:clamp(30px, 4vw, 46px); line-height:1.12; }
@@ -1188,8 +1279,6 @@ body { background: var(--color-background-page); }
 .home-solution-material__screen-image.is-active { opacity: 1; }
 @media (max-width: 899px) {
   .home-section .home-editorial-heading { width: 100%; }
-  .home-contact__card { min-height: 0; }
-  .home-contact__card .card__body { padding: 20px 22px; }
   .home-solution-demo__layout,
   .home-solution-material__layout {
     grid-template-columns: minmax(0, 1fr);
@@ -1213,8 +1302,6 @@ body { background: var(--color-background-page); }
 }
 @media (max-width: 720px) {
   .home-solution__intro { font-size: 18px; }
-  .home-contact__grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .home-contact__card .card__body { padding: 18px 20px; }
   .home-solution-demo__layout { margin-top: 32px; }
   .home-solution-demo__card { padding: 19px 20px; }
   .home-solution-practice__stage { padding: 18px 20px; }
@@ -1230,7 +1317,6 @@ body { background: var(--color-background-page); }
   .home-solution-material__screen { border-radius: 30px; }
   .home-solution-demo__card-title { font-size: 22px; }
   .home-solution-practice__stage h3 { font-size: 19px; }
-  .home-contact__card .card__title { font-size: 19px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .home-solution-demo__screen-image,

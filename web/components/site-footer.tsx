@@ -14,7 +14,6 @@ export function SiteFooter() {
             <Link href="/">Início</Link>
             <Link href="/ebooks">E-books</Link>
             <Link href="/#sobre">Sobre a autora</Link>
-            <Link href="/#contato">Contato</Link>
           </nav>
           <nav className="foundation-footer__links" aria-label="Informações institucionais">
             <strong>Informações</strong>
