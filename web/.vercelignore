@@ -1,11 +1,13 @@
-# Exclude PDFs by default; publish only the six authorized five-page samples.
+# Exclude PDFs by default; publish only the seven authorized three-page samples.
 **/*.pdf
+!public/samples/antes-da-consulta.pdf
 !public/samples/da-escuta-a-conduta.pdf
 !public/samples/guia-visual-das-vitaminas.pdf
 !public/samples/mente-clinica-vol-01.pdf
 !public/samples/mente-clinica-vol-02.pdf
 !public/samples/minerais.pdf
 !public/samples/suplementacao-clinica.pdf
+!web/public/samples/antes-da-consulta.pdf
 !web/public/samples/da-escuta-a-conduta.pdf
 !web/public/samples/guia-visual-das-vitaminas.pdf
 !web/public/samples/mente-clinica-vol-01.pdf
