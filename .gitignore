@@ -26,8 +26,9 @@ yarn-debug.log*
 pnpm-debug.log*
 
 # Keep commercial PDFs and unpublished editorial drafts out of Git.
-# Only the separately authorized five-page samples may be versioned.
+# Only the separately authorized three-page samples may be versioned.
 **/*.pdf
+!web/public/samples/antes-da-consulta.pdf
 !amostras-revisao/da-escuta-a-conduta.pdf
 !amostras-revisao/guia-visual-das-vitaminas.pdf
 !amostras-revisao/mente-clinica-vol-01.pdf
