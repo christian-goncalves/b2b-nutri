@@ -6,7 +6,6 @@ export interface GuideMail { kind: "confirmation" | "delivery"; email: string; u
 export interface GuideDependencies {
   store: GuideStore;
   sheet: { verify(): Promise<void>; ensureNew(email: string): Promise<void>; write(state: GuideState): Promise<void> };
-  legacySuppressed?(email: string): Promise<boolean>;
   send(mail: GuideMail): Promise<void>;
   verifyPdf(): Promise<void>;
   openPdf(): Promise<{ stream: ReadableStream<Uint8Array>; size: number }>;
@@ -72,7 +71,8 @@ export class GuideService {
       const at = this.date(); const id = identifier();
       const request: GuideRequest = { id, key: `admin-${id}`, at, version: GUIDE_CONSENT_VERSION,
         tokenHash: tokenHash(makeToken("confirm", person, id, this.deps.secret)),
-        confirmation: { status: "pendente" }, delivery: { status: "pendente" } };
+        confirmation: { status: "pendente" }, delivery: { status: "pendente" },
+        newsStatus: state.news, newsChangedAt: state.newsChangedAt };
       state.requests.push(request);
       await this.project(session, state);
       await this.attempt(session, state, request, "confirmation", person);
@@ -81,7 +81,10 @@ export class GuideService {
     if (admin.confirmationChanged) {
       if (!state.window || this.now() >= state.window.expiresAt) state.window = { id: identifier(), expiresAt: this.now() + 7 * DAY, used: 0 };
       latest.windowId = state.window.id;
-      if (state.news === "pendente") { state.news = "ativo"; state.newsChangedAt = latest.confirmedAt!; }
+      if (state.news === "pendente" && state.requests.at(-1)?.id === latest.id) {
+        state.news = "ativo"; state.newsChangedAt = latest.confirmedAt!;
+        latest.newsStatus = "ativo"; latest.newsChangedAt = latest.confirmedAt!;
+      }
       latest.delivery = { status: "pendente" };
       await this.project(session, state);
       await this.attempt(session, state, latest, "delivery", person);
@@ -116,10 +119,16 @@ export class GuideService {
       const at = this.date(); const id = identifier();
       const request: GuideRequest = { id, key, at, version: GUIDE_CONSENT_VERSION,
         tokenHash: tokenHash(makeToken("confirm", person, id, this.deps.secret)),
-        confirmation: { status: "pendente" }, delivery: { status: "pendente" } };
+        confirmation: { status: "pendente" }, delivery: { status: "pendente" },
+        newsStatus: "pendente", newsChangedAt: at };
       if (!state) {
-        const suppressed = await this.deps.legacySuppressed?.(email);
-        state = { schema: 1, email, requests: [], consent: { version: GUIDE_CONSENT_VERSION, at }, news: suppressed ? "descadastrado" : "pendente", newsChangedAt: suppressed ? "" : at, projection: "dirty" };
+        state = { schema: 1, email, requests: [], consent: { version: request.version, at }, news: "pendente", newsChangedAt: at, projection: "dirty" };
+      } else {
+        state.consent = { version: request.version, at };
+        if (state.news !== "pendente") {
+          state.news = "pendente";
+          state.newsChangedAt = at;
+        }
       }
       state.requests.push(request);
       await this.project(session, state);
@@ -142,7 +151,12 @@ export class GuideService {
       await this.deps.sheet.verify();
       await this.deps.verifyPdf();
       request.confirmedAt = this.date(); state.confirmedAt = request.confirmedAt;
-      if (state.news === "pendente") { state.news = "ativo"; state.newsChangedAt = request.confirmedAt; }
+      if (state.news === "pendente" && state.requests.at(-1)?.id === request.id) {
+        state.news = "ativo";
+        state.newsChangedAt = request.confirmedAt;
+        request.newsStatus = "ativo";
+        request.newsChangedAt = request.confirmedAt;
+      }
       if (!state.window || this.now() >= state.window.expiresAt) state.window = { id: identifier(), expiresAt: this.now() + 7 * DAY, used: 0 };
       request.windowId = state.window.id;
       await this.project(session, state);
@@ -173,9 +187,12 @@ export class GuideService {
     await this.deps.store.exclusive(parsed.person, async session => {
       const state = this.readable(session.state);
       await this.applyAdmin(session, state, parsed.person);
-      if (!state.requests.some(item => item.id === parsed.id)) throw new GuideError(400, "Este link de descadastro é inválido.");
+      if (state.requests.at(-1)?.id !== parsed.id) throw new GuideError(400, "Este link de descadastro é inválido ou foi substituído por uma solicitação mais recente.");
       await this.deps.sheet.verify();
       if (state.news !== "descadastrado") { state.news = "descadastrado"; state.newsChangedAt = this.date(); }
+      const latest = state.requests.at(-1)!;
+      latest.newsStatus = "descadastrado";
+      latest.newsChangedAt = state.newsChangedAt;
       await this.project(session, state);
     });
   }

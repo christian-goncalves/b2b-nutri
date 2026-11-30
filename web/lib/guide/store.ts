@@ -22,9 +22,6 @@ export class GuideRedisStore implements GuideStore {
     if (!data || data.error || !("result" in data)) throw new Error("Invalid guide storage response");
     return data.result;
   }
-  async legacySuppressed(email: string): Promise<boolean> {
-    return await this.command(["GET", `b2b-nutri:forms:${subject(`newsletter:${email}`)}`]) === "suppressed";
-  }
   async exclusive<T>(person: string, work: (session: GuideSession) => Promise<T>): Promise<T> {
     if (!/^[a-f0-9]{64}$/.test(person)) throw new Error("Invalid guide subject");
     const key = `b2b-nutri:guide:${person}`; const lock = `${key}:lock`; const owner = randomUUID();

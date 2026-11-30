@@ -5,6 +5,31 @@
 
 Este registro complementa [roteiro.md](roteiro.md). Onde uma decisão abaixo divergir do roteiro, vale a decisão explícita mais recente do responsável pelo projeto. Os requisitos, as implementações e as validações relatadas aparecem em seções distintas.
 
+## Decisão posterior sobre os PDFs originais e as amostras (2026-11-30)
+
+- Os sete PDFs em `ebooks/` são a fonte de verdade dos e-books.
+- A capa correspondente já cadastrada em `web/public/images/books/` substitui a página 1 de cada PDF original. As páginas internas mantêm seu conteúdo e sua ordem.
+- Cada amostra separada contém as páginas 1 a 3 do PDF original atualizado, com a capa na página 1.
+- Esta decisão substitui a regra anterior de cinco páginas e atualiza o escopo de seis para sete materiais. A amostra continua sendo um arquivo separado do PDF original.
+
+## Decisão posterior sobre recadastro de novidades no guia (2026-11-30)
+
+- Cada novo envio do formulário do guia com autorização explícita substitui a preferência anterior para esse fluxo e coloca novidades em `pendente` até a confirmação desse pedido.
+- A confirmação só ativa novidades quando pertence à solicitação mais recente. Confirmações de pedidos anteriores ainda podem concluir a entrega do material, mas não ativam a autorização mais recente.
+- Links de descadastro ficam vinculados à solicitação mais recente. Um novo pedido invalida links de descadastro enviados em mensagens anteriores.
+- Uma supressão antiga da newsletter não substitui o novo consentimento explícito do formulário do guia. O registro legado da newsletter permanece inalterado por este fluxo.
+- Esta decisão substitui, para recadastro do guia, as regras anteriores de não reativação em `docs/especificacao-fluxo-guia-email.md`, seções 6.1 e 7. Ela não implementa campanhas nem altera a rota legada da newsletter.
+- A especificação funcional e os limites desta decisão estão em [especificacao-fluxo-guia-email.md](especificacao-fluxo-guia-email.md#12-decisao-posterior-sobre-recadastro-e-descadastro-do-guia).
+
+## Decisão posterior sobre registros individuais do guia (2026-11-30)
+
+- Cada solicitação aceita gera uma linha própria na aba `Guia Antes da Consulta` e uma linha técnica própria na aba `Guia Estado`, vinculadas pelo ID estável da solicitação. O mesmo endereço pode aparecer em várias linhas.
+- `Guia Estado` mantém também uma linha agregada por endereço para reconstruir o estado operacional e coordenar a janela de acesso. Cada linha de solicitação preserva seu pedido, consentimento, confirmação e tentativas de envio.
+- A situação de novidades é registrada por solicitação. A situação efetiva do endereço corresponde à solicitação mais recente; pedidos antigos permanecem como histórico.
+- O prazo e o saldo de downloads continuam compartilhados por endereço durante a janela vigente de sete dias. As linhas individuais exibem a projeção atual desse saldo, sem reiniciá-lo no recadastro.
+- Os registros existentes foram separados a partir dos IDs e estados técnicos disponíveis. Os horários já apresentados na planilha foram preservados.
+- A especificação do fluxo detalha o esquema e a relação entre as duas abas em [especificacao-fluxo-guia-email.md](especificacao-fluxo-guia-email.md#13-registros-individuais-por-solicitacao).
+
 ## Decisão posterior sobre confirmação de contato (2026-11-16)
 
 - Depois de registrar uma mensagem de contato e enviar a notificação à equipe, enviar uma confirmação ao endereço informado pelo visitante.
@@ -87,7 +112,7 @@ Esta decisão substitui especificamente o double opt-in descrito em `roteiro.md`
 - O tratamento automatizado de descadastro e a supressão permanecem pendentes. Não iniciar campanhas antes de implementar e validar esses controles.
 - O plano do CP-05 cobre falhas, deduplicação concorrente da newsletter, idempotência de contato e proteção contra abuso. O token de confirmação com expiração descrito no roteiro antigo não se aplica ao single opt-in.
 - Mensagens de contato devem ser apagadas ou anonimizadas 12 meses após a resolução do assunto. Esse prazo é distinto da validade da inscrição da newsletter.
-- Os arquivos de amostra separados ainda precisam ser preparados e revisados. Os links Hotmart também dependem dos endereços fornecidos para cada produto.
+- As sete amostras locais foram atualizadas para três páginas. A validação da navegação no navegador ainda está pendente; os links Hotmart também dependem dos endereços fornecidos para cada produto.
 
 ## Próximas dependências para implementação
 
@@ -95,5 +120,5 @@ Esta decisão substitui especificamente o double opt-in descrito em `roteiro.md`
 2. Definir e implementar armazenamento atômico para deduplicação concorrente e idempotência.
 3. Definir o limite e a janela do rate limit e implementar armazenamento compartilhado para esse controle.
 4. Implementar o fluxo de descadastro e a lista de supressão antes de campanhas.
-5. Preparar os seis PDFs de amostra de cinco páginas e revisar acessibilidade de cada arquivo.
+5. Validar no navegador a navegação das sete amostras e a indicação de três páginas antes de concluir o CP-06.
 

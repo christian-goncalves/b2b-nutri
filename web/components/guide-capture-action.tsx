@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { GuideCaptureForm } from "@/components/guide-capture-form";
 
 type GuideCaptureActionProps = {
@@ -15,6 +15,7 @@ type GuideCaptureActionProps = {
 export function GuideCaptureAction({ buttonId, dialogId, buttonClassName, buttonVariant = "primary", label, note }: GuideCaptureActionProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
+  const [formRevision, setFormRevision] = useState(0);
   const titleId = `${dialogId}-title`;
 
   function openDialog() {
@@ -24,6 +25,7 @@ export function GuideCaptureAction({ buttonId, dialogId, buttonClassName, button
 
   function closeDialog() {
     dialogRef.current?.close();
+    setFormRevision(revision => revision + 1);
     triggerRef.current?.focus();
   }
 
@@ -65,7 +67,7 @@ export function GuideCaptureAction({ buttonId, dialogId, buttonClassName, button
             Receba o Guia <em>Antes da Consulta</em>
           </h2>
           <p className="guide-dialog__intro">Informe seu e-mail e marque a autorização. Você receberá uma mensagem para confirmar o endereço e, depois, o acesso ao guia.</p>
-          <GuideCaptureForm idPrefix={dialogId} compact />
+          <GuideCaptureForm key={formRevision} idPrefix={dialogId} compact />
         </div>
       </dialog>
     </>

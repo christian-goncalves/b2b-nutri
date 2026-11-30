@@ -7,7 +7,7 @@ const { DAY, GuideError, subject, makeToken, readToken } = load('model');
 const { guideRow, guideDisplayDate, GuideSheets, GUIDE_HEADERS } = load('projection');
 const { GuideRedisStore, GuideSheetStore } = load('store');
 
-function fixture({ suppressed = false } = {}) {
+function fixture() {
   let now = Date.parse('2026-11-29T14:00:00Z');
   const data = new Map(); const locks = new Set(); const mail = []; const rows = [];
   let failSheet = false, failMail = false, failBlob = false, admin;
@@ -18,8 +18,7 @@ function fixture({ suppressed = false } = {}) {
     try { return await work(session); } finally { locks.delete(id); }
   } };
   const service = new GuideService({ store, secret: 'a'.repeat(40), origin: 'http://localhost:3000', now: () => now,
-    legacySuppressed: async () => suppressed,
-    sheet: { verify: async () => {}, ensureNew: async () => { if (rows.length) throw new GuideError(503, 'existing sheet row without state'); }, write: async state => { if (failSheet) throw new Error('timeout'); rows.push(guideRow(state)); } },
+    sheet: { verify: async () => {}, ensureNew: async email => { if (rows.some(row => row[1] === email)) throw new GuideError(503, 'orphaned visible row'); }, write: async state => { if (failSheet) throw new Error('timeout'); for (const request of state.requests) { const index = rows.findIndex(row => row[0] === request.id); const row = guideRow(state, request); if (index < 0) rows.push(row); else rows[index] = row; } } },
     verifyPdf: async () => { if (failBlob) throw new Error('blob down'); },
     send: async item => { mail.push(item); if (failMail) throw new Error('SMTP timeout after DATA'); },
     openPdf: async () => { if (failBlob) throw new Error('blob down'); return { stream: new ReadableStream({ start(c) { c.enqueue(new TextEncoder().encode('%PDF-1.7')); c.close(); } }), size: 8 }; },
@@ -81,13 +80,14 @@ test('seven day expiry denies old link and new confirmation starts a new window'
   await assert.rejects(f.service.download(old), { status: 410 });
 });
 
-test('unsubscribe persists and a new request never silently reactivates it', async () => {
+test('unsubscribe persists until a new explicit request is confirmed', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
   const token = new URL(f.mail[0].unsubscribe).searchParams.get('token');
   await f.service.unsubscribe(token); const changed = f.state().newsChangedAt;
   await f.service.download(f.token('delivery'));
   f.advance(61_000); await f.request('request-000000000004'); await f.service.confirm(f.token('confirmation'));
-  assert.equal(f.state().news, 'descadastrado'); assert.equal(f.state().newsChangedAt, changed);
+  assert.equal(f.state().news, 'ativo'); assert.notEqual(f.state().newsChangedAt, changed);
+  assert.equal(f.state().requests[0].newsStatus, 'descadastrado'); assert.equal(f.state().requests[1].newsStatus, 'ativo');
 });
 
 test('uncertain persistence sends no message and blocks an automatic second append', async () => {
@@ -123,13 +123,45 @@ test('one minute cooldown and three requests per hour do not create rejected his
   assert.equal(f.state().requests.length, 3);
 });
 
-test('projection updates an existing row instead of appending and rejects duplicate matches', async () => {
-  let rows = [['teste@example.com']]; const updates = []; const appends = [];
-  const sheet = new GuideSheets({ verifyHeaders: async (name, headers) => assert.equal(headers.length, name === 'Guia Estado' ? 2 : 11), readValues: async () => rows,
-    updateValues: async (...args) => updates.push(args), append: async (...args) => appends.push(args) });
+test('projection creates one visible row per request even when the email repeats', async () => {
+  let rows = []; const updates = []; const appends = [];
+  const sheet = new GuideSheets({ verifyHeaders: async (name, headers) => assert.equal(headers.length, name === 'Guia Estado' ? 4 : 12),
+    readValues: async () => rows,
+    updateValues: async (range, values) => { updates.push([range, values]); const index = Number(/A(\d+):L/.exec(range)[1]) - 2; rows[index] = values; },
+    append: async (name, values) => { appends.push([name, values]); rows.push(values); } });
   const f = fixture(); await f.request(); await sheet.verify(); await sheet.write(f.state());
-  assert.equal(updates.length, 1); assert.equal(appends.length, 0); assert.equal(updates[0][1].length, GUIDE_HEADERS.length);
-  rows = [['teste@example.com'], ['teste@example.com']]; await assert.rejects(sheet.write(f.state()));
+  f.advance(61_000); await f.request('request-000000000002'); await sheet.write(f.state());
+  assert.equal(rows.length, 2); assert.equal(rows[0][1], f.email); assert.equal(rows[1][1], f.email);
+  assert.notEqual(rows[0][0], rows[1][0]); assert.equal(rows[0][0], f.state().requests[0].id); assert.equal(rows[1][0], f.state().requests[1].id);
+  assert.equal(appends.length, 2); assert.equal(updates.length, 1); assert.equal(updates[0][1].length, GUIDE_HEADERS.length);
+  rows.push(rows[1]); await assert.rejects(sheet.write(f.state()), /Duplicate guide request rows/);
+});
+
+test('technical sheet keeps a canonical address state and one linked row per request', async () => {
+  const f = fixture(); const technical = []; const visible = [];
+  const sheet = new GuideSheets({
+    readValues: async range => range.includes('Guia Estado') ? technical : visible,
+    append: async (name, values) => (name === 'Guia Estado' ? technical : visible).push(values),
+    updateValues: async (range, values) => {
+      const rows = range.includes('Guia Estado') ? technical : visible;
+      const index = Number(/A(\d+):/.exec(range)[1]) - 2;
+      rows[index] = values;
+    },
+  });
+  await f.request(); await sheet.write(f.state()); await sheet.saveState(subject(f.email), f.state());
+  await f.service.confirm(f.token('confirmation'));
+  await sheet.write(f.state()); await sheet.saveState(subject(f.email), f.state());
+  f.advance(61_000); await f.request('request-000000000002');
+  await sheet.write(f.state()); await sheet.saveState(subject(f.email), f.state());
+  const person = subject(f.email);
+  const result = await sheet.readState(person);
+  assert.equal(visible.length, 2);
+  assert.equal(technical.filter(row => row[1] === 'estado').length, 1);
+  assert.equal(technical.filter(row => row[1] === 'solicitacao').length, 2);
+  assert.deepEqual(technical.filter(row => row[1] === 'solicitacao').map(row => row[0]), f.state().requests.map(request => request.id));
+  assert.equal(result.state.requests.length, 2);
+  assert.equal(result.state.requests[0].newsStatus, 'ativo');
+  assert.equal(result.state.requests[1].newsStatus, 'pendente');
 });
 
 test('legacy guide flow verifies only the visible sheet while technical state is unavailable', async () => {
@@ -143,25 +175,27 @@ test('legacy guide flow verifies only the visible sheet while technical state is
   await assert.rejects(sheet.verifyTechnical(), /technical header missing/);
 });
 
-test('guide sheet displays request history and four dates in Brasília time', async () => {
+test('guide sheet displays one request per row and dates in Brasília time', async () => {
   assert.equal(guideDisplayDate('2026-11-29T13:05:07.245Z'), '29/11/26 | 10:05');
   assert.equal(guideDisplayDate('2026-12-06T13:14:47.277Z'), '06/12/26 | 10:14');
   assert.equal(guideDisplayDate(''), '');
   const f = fixture(); await f.request();
   let row = guideRow(f.state());
-  assert.equal(row[1], '29/11/26 | 11:00');
-  assert.equal(row[3], '29/11/26 | 11:00'); assert.equal(row[4], ''); assert.equal(row[6], '29/11/26 | 11:00'); assert.equal(row[9], '');
+  assert.equal(row[2], '29/11/26 | 11:00');
+  assert.equal(row[4], '29/11/26 | 11:00'); assert.equal(row[5], ''); assert.equal(row[7], '29/11/26 | 11:00'); assert.equal(row[10], '');
   f.advance(61_000); await f.request('request-000000000002'); row = guideRow(f.state());
-  assert.equal(row[1], '29/11/26 | 11:00\n29/11/26 | 11:01');
+  assert.equal(row[2], '29/11/26 | 11:01');
   await f.service.confirm(f.token('confirmation')); row = guideRow(f.state());
-  assert.equal(row[4], '29/11/26 | 11:01'); assert.equal(row[9], '06/12/26 | 11:01');
+  assert.equal(row[5], '29/11/26 | 11:01'); assert.equal(row[10], '06/12/26 | 11:01');
 });
 
 test('visible guide controls override technical state while resend remains an explicit command', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
   const state = structuredClone(f.state()); const visible = guideRow(state);
-  visible[5] = 'descadastrado'; visible[8] = 'reenviar'; visible[9] = '08/12/26 | 11:00'; visible[10] = '1';
-  const sheet = new GuideSheets({ readValues: async range => range.includes('Guia Estado') ? [[subject(f.email), JSON.stringify(state)]] : [visible] });
+  visible[6] = 'descadastrado'; visible[9] = 'reenviar'; visible[10] = '08/12/26 | 11:00'; visible[11] = '1';
+  const technical = [[`estado:${subject(f.email)}`, 'estado', subject(f.email), JSON.stringify(state)],
+    [state.requests[0].id, 'solicitacao', subject(f.email), JSON.stringify({ ...state, requests: [state.requests[0]] })]];
+  const sheet = new GuideSheets({ readValues: async range => range.includes('Guia Estado') ? technical : [visible] });
   const result = await sheet.readState(subject(f.email));
   assert.equal(result.state.news, 'descadastrado');
   assert.equal(result.state.window.used, 1);
@@ -192,11 +226,14 @@ test('sheet store keeps guide state in Sheets and uses Redis only for the lock',
 test('sheet source honors a manually reduced download count on the next download', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
   const technical = structuredClone(f.state()); const visible = guideRow(technical);
-  visible[10] = '1';
-  let saved;
+  visible[11] = '1';
+  let saved = structuredClone(technical);
+  const stateRows = () => [[`estado:${subject(f.email)}`, 'estado', subject(f.email), JSON.stringify(saved)],
+    ...saved.requests.map(request => [request.id, 'solicitacao', subject(f.email), JSON.stringify({ ...saved, requests: [request] })])];
   const sheets = new GuideSheets({
-    readValues: async range => range.includes('Guia Estado') ? [[subject(f.email), JSON.stringify(saved || technical)]] : [visible],
-    updateValues: async (range, values) => { if (range.includes('Guia Estado')) saved = JSON.parse(values[1]); else visible.splice(0, visible.length, ...values); },
+    readValues: async range => range.includes('Guia Estado') ? stateRows() : [visible],
+    updateValues: async (range, values) => { if (range.includes('Guia Estado')) saved = JSON.parse(values[3]); else visible.splice(0, visible.length, ...values); },
+    append: async (name, values) => { if (name === 'Guia Estado') saved = JSON.parse(values[3]); else visible.splice(0, visible.length, ...values); },
     verifyHeaders: async () => {},
   });
   let owner;
@@ -209,7 +246,7 @@ test('sheet source honors a manually reduced download count on the next download
   const service = new GuideService({ store, sheet: sheets, secret: 'a'.repeat(40), origin: 'http://localhost:3000',
     send: async () => {}, verifyPdf: async () => {}, openPdf: async () => ({ stream: new ReadableStream({ start(c) { c.close(); } }), size: 1 }) });
   await service.download(f.token('delivery'));
-  assert.equal(visible[10], '2'); assert.equal(saved.window.used, 2);
+  assert.equal(visible[11], '2'); assert.equal(saved.window.used, 2);
 });
 
 test('administrative confirmation and explicit resend send the material without duplicating the request', async () => {
@@ -247,12 +284,12 @@ test('loss of operational state cannot reset the row, suppression or download qu
   await f.service.download(f.token('delivery'));
   f.data.clear(); f.advance(61_000);
   await assert.rejects(f.request('request-000000000005'), { status: 503 });
-  assert.equal(f.mail.length, 2); assert.equal(f.rows.at(-1)[10], '1');
+  assert.equal(f.mail.length, 2); assert.equal(f.rows.at(-1)[11], '1');
 });
 
-test('a previous newsletter suppression remains suppressed after guide confirmation', async () => {
-  const f = fixture({ suppressed: true }); await f.request(); await f.service.confirm(f.token('confirmation'));
-  assert.equal(f.state().news, 'descadastrado'); assert.equal(f.mail.length, 2);
+test('an explicit guide consent activates after confirmation regardless of a legacy suppression', async () => {
+  const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
+  assert.equal(f.state().news, 'ativo'); assert.equal(f.state().requests[0].newsStatus, 'ativo'); assert.equal(f.mail.length, 2);
 });
 
 

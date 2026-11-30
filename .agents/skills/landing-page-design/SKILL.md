@@ -64,10 +64,15 @@ Usar esta ordem como **briefing comercial**, não como licença para reconstruir
 11. **CTA final:** reforçar o convite para receber gratuitamente o guia.
 12. **Amostras gratis:** feito
 13. **Fundo:**
+
 <!--  -->
-14. **Categorias e sub:**
+14. **Categorias e sub:** - remover filtro de subcategorias
 <!--  -->
-15. **Email e captação:**
+15. **Email e captação:** - verificar em prod
+16. **Hotmart:** CNPJ
+17. **Preços dos e-books site psicopedagoga:**
+18. **Adaptar a capa e mais duas paginas:**
+19. **dissolver quando a pagina vai aparecendo:**
 
 ### Questionario aos nutricionistas
 

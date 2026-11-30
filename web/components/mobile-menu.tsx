@@ -6,7 +6,13 @@ import { usePathname } from "next/navigation";
 
 type MenuLink = { href: string; label: string };
 
-export function MobileMenu({ links }: { links: MenuLink[] }) {
+export function MobileMenu({
+  links,
+  onOpenChange,
+}: {
+  links: MenuLink[];
+  onOpenChange: (isOpen: boolean) => void;
+}) {
   const menuRef = useRef<HTMLDetailsElement>(null);
   const pathname = usePathname();
 
@@ -15,7 +21,11 @@ export function MobileMenu({ links }: { links: MenuLink[] }) {
   }, [pathname]);
 
   return (
-    <details ref={menuRef} className="foundation-mobile-menu">
+    <details
+      ref={menuRef}
+      className="foundation-mobile-menu"
+      onToggle={(event) => onOpenChange(event.currentTarget.open)}
+    >
       <summary aria-label="Abrir menu">
         <span className="foundation-menu-icon" aria-hidden="true">
           <span />

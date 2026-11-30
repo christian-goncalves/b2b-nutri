@@ -23,7 +23,7 @@ export function guideService() {
   const legacy = new GuideRedisStore(redis);
   const store = process.env.GUIDE_SHEETS_SOURCE_OF_TRUTH === "true" ? new GuideSheetStore(redis, sheet) : legacy;
   return new GuideService({
-    store, legacySuppressed: email => legacy.legacySuppressed(email), sheet,
+    store, sheet,
     send: sendGuideMail, origin: config.origin, secret: config.secret,
     verifyPdf: async () => {
       const file = await head(config.pathname);

@@ -10,6 +10,6 @@ export function getAuthorizedSamplePath(ebook: HomeBook) {
   const publicDir = join(process.cwd(), "public");
   const pageDir = join(publicDir, "samples", "pages", sample.path.split("/").pop()!.slice(0, -4));
   const complete = existsSync(join(publicDir, sample.path.slice(1))) &&
-    [1, 2, 3, 4, 5].every((page) => existsSync(join(pageDir, `${page}.webp`)));
+    [1, 2, 3].every((page) => existsSync(join(pageDir, `${page}.webp`)));
   return complete ? sample.path : null;
 }

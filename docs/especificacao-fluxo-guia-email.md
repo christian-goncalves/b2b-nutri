@@ -227,3 +227,29 @@ Os botões principais dos dois e-mails passaram a ocupar a largura do conteúdo,
 O responsável decidiu que o Sheets será a fonte de verdade do guia. A aba visível mantém as onze colunas e uma aba oculta `Guia Estado` guarda o estado técnico necessário para tokens, idempotência e histórico de envios. O Redis permanece apenas como trava temporária do fluxo do guia; a consulta à supressão da newsletter antiga continua separada. Alterações manuais de `downloads_utilizados`, `acesso_expira_em` e `novidades_status` passam a valer na próxima operação do endereço. Escrever `reenviar` em `envio_confirmacao` ou `envio_material` solicita uma nova tentativa na próxima operação. Preencher `confirmado_em` pode confirmar administrativamente e acionar o e-mail do material. Essas ações não são disparadas só pela edição da célula.
 
 A aba técnica `Guia Estado` foi criada com os cabeçalhos `subject` e `state_json`, confirmados por leitura da API. O responsável excluiu os registros de teste da aba visível; o estado correspondente foi removido do Redis. Uma nova solicitação de teste gerou outra linha e um estado no adaptador anterior; após autorização do responsável, a linha foi excluída e o estado removido. As duas abas estavam sem registros na conferência final. O ambiente local usa `GUIDE_SHEETS_SOURCE_OF_TRUTH=true`. Os 23 testes isolados do guia, a verificação de tipos e o build passaram, mas ainda não houve novo teste integrado de pedido, confirmação e download com o Sheets como fonte de verdade. A supressão antiga da newsletter não foi alterada.
+
+## 12. Decisão posterior sobre recadastro e descadastro do guia
+
+Em 2026-11-30, o responsável definiu que cada novo envio aceito do formulário, que exige autorização explícita, representa um novo consentimento para este fluxo. A decisão substitui as frases anteriores das seções 6.1 e 7 que impediam a reativação após descadastro. A decisão de implementação correspondente está em [decisoes-implementacao.md](decisoes-implementacao.md#decisao-posterior-sobre-recadastro-de-novidades-no-guia-2026-11-30).
+
+Ao aceitar um novo pedido, a aplicação atualiza a versão e o horário da autorização vigente e define novidades como `pendente`. Se o status anterior era `ativo` ou `descadastrado`, `novidades_alterado_em` recebe o horário do novo pedido. Se já estava `pendente`, o horário da última mudança de status é preservado. A supressão antiga da newsletter não bloqueia nem substitui essa autorização nova; este fluxo não apaga nem altera o registro legado.
+
+Somente a confirmação da solicitação mais recente muda `pendente` para `ativo`. A confirmação de uma solicitação anterior pode completar sua entrega do guia, mas não ativa a autorização registrada por um pedido posterior.
+
+Cada e-mail inclui um link de descadastro vinculado à solicitação que o emitiu. O link só pode descadastrar quando essa solicitação continua sendo a mais recente. Um novo pedido torna inválidos os links anteriores; o link da solicitação vigente continua permitindo descadastrar novidades. O descadastro não revoga o acesso ao PDF já emitido.
+
+Esta regra se aplica à preferência de novidades no fluxo do guia. Ela não reativa a inscrição na rota antiga da newsletter, não remove supressões legadas dessa rota e não habilita campanhas. Nenhuma campanha pode inferir autorização apenas de um registro histórico sem conciliar o consentimento e os descadastros aplicáveis.
+
+Fechar o modal da solicitação reinicia o formulário. Ao reabri-lo, a pessoa pode enviar novamente o mesmo endereço e registrar um novo consentimento explícito. A chave de idempotência continua protegendo uma repetição técnica do mesmo envio.
+
+## 13. Registros individuais por solicitação
+
+Cada solicitação aceita ocupa uma linha própria nas abas `Guia Antes da Consulta` e `Guia Estado`, identificada pelo mesmo `solicitacao_id`. O e-mail pode se repetir. A contagem de retornos corresponde à quantidade de IDs de solicitação distintos, sem interpretar quebras de linha em uma célula.
+
+A aba visível começa com as colunas `solicitacao_id`, `email` e `solicitacao_em`, seguidas pela versão e horário do consentimento, confirmação, situação de novidades, resultados de envio, expiração e quantidade de downloads. Cada linha descreve uma solicitação. A situação de novidades pertence à solicitação correspondente; a situação vigente do endereço é a da solicitação mais recente.
+
+A aba técnica começa com `registro_id`, `tipo`, `subject` e `state_json`. Uma linha `estado` por endereço contém o estado operacional agregado usado pelo serviço. Uma linha `solicitacao` por pedido contém o respectivo registro e compartilha o ID com a linha visível. `subject` continua sendo o hash do endereço e serve para localizar o estado agregado, não para deduplicar pedidos.
+
+A janela de acesso e o saldo de até três downloads continuam compartilhados por endereço durante os sete dias vigentes. A projeção visível repete a expiração e o saldo atuais nas linhas daquele endereço. Um novo pedido dentro da janela não cria outro limite nem altera o vencimento.
+
+No carregamento do estado, a aplicação confere se cada pedido agregado tem uma linha técnica e uma linha visível com o mesmo ID. Registros ausentes, duplicados ou sem estado agregado bloqueiam a operação para conferência, em vez de associar linhas apenas pelo e-mail.

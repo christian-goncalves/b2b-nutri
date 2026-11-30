@@ -24,15 +24,22 @@ summary:focus-visible {
 }
 
 .foundation-header {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 2;
   background: var(--color-brand-primary);
   border-bottom-color: var(--color-text-on-dark-muted);
+  transform: translateY(0);
+  transition: transform 180ms ease;
+}
+
+.foundation-header--hidden {
+  transform: translateY(-100%);
 }
 
 .foundation-header__inner {
   display: flex;
-  min-height: 84px;
+  min-height: 70px;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-6);
@@ -318,7 +325,7 @@ summary:focus-visible {
 
 .library-article-browser__filters--general {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .library-article-browser__filters--general .library-article-browser__field {
@@ -329,23 +336,9 @@ summary:focus-visible {
   font-size: var(--text-small);
 }
 
-.library-article-browser__field--search {
-  grid-column: 1 / -1;
-}
-
-.library-article-browser__filters--general > button {
-  justify-self: start;
-}
-
-@media (min-width: 720px) {
+@media (max-width: 720px) {
   .library-article-browser__filters--general {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1100px) {
-  .library-article-browser__filters--general {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
   }
 }
 
@@ -870,7 +863,11 @@ summary:focus-visible {
 
 @media (max-width: 720px) {
   .foundation-header__inner {
-    min-height: 70px;
+    min-height: 55px;
+  }
+
+  .foundation-brand {
+    font-size: 0.8em;
   }
 
   .foundation-nav {
@@ -880,9 +877,17 @@ summary:focus-visible {
   .foundation-mobile-menu {
     display: block;
   }
+
+  .foundation-menu-icon {
+    transform: scaleY(0.8);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .foundation-header {
+    transition: none;
+  }
+
   html {
     scroll-behavior: auto;
   }
@@ -1019,11 +1024,16 @@ summary:focus-visible {
   gap: clamp(var(--space-8), 6vw, var(--space-19));
 }
 
+.product-detail__visual {
+  display: grid;
+  gap: var(--space-4);
+}
+
 .product-detail__cover {
   display: grid;
   min-height: 300px;
   place-items: center;
-  padding: clamp(var(--space-4), 3vw, var(--space-8));
+  padding: var(--space-6);
   border: 1px solid var(--color-border-warm);
   border-radius: var(--radius-lg);
   background: var(--color-surface);
@@ -1036,6 +1046,12 @@ summary:focus-visible {
   height: auto;
   max-height: 540px;
   object-fit: contain;
+  border-radius: var(--radius-md);
+}
+
+.product-detail__visual > .btn {
+  width: 100%;
+  border-radius: 999px;
 }
 
 .product-detail__content {
@@ -1045,6 +1061,14 @@ summary:focus-visible {
   gap: var(--space-4);
 }
 
+.product-detail__content > .section-heading__eyebrow + .content-subcategories {
+  margin-top: calc(-1 * var(--space-3));
+}
+
+.product-detail__content .content-subcategories {
+  font-size: 12px;
+}
+
 .product-detail__collection {
   margin-top: calc(-1 * var(--space-3));
   color: var(--color-text-muted);
@@ -1052,16 +1076,24 @@ summary:focus-visible {
 }
 
 .product-detail__short-description {
+  margin-top: var(--space-2);
+  margin-bottom: calc(-1 * var(--space-10px));
   color: var(--color-brand-olive);
-  font-size: clamp(1.1rem, 2.2vw, 1.35rem);
+  font-size: 17.6px;
   font-weight: var(--weight-semibold);
+  line-height: 1.25;
 }
 
 .product-detail__long-description,
 .product-detail__audience {
   max-width: 62ch;
   color: var(--color-text-muted);
-  line-height: 1.75;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.product-highlights {
+  margin-top: var(--space-5);
 }
 
 .product-highlights h2,
@@ -1071,7 +1103,9 @@ summary:focus-visible {
 }
 
 .product-highlights h2 {
+  margin-bottom: 0;
   color: var(--color-brand-olive);
+  font-size: 17.6px;
 }
 
 .product-sample h2 {
@@ -1084,9 +1118,12 @@ summary:focus-visible {
 
 .product-highlights ul {
   display: grid;
-  gap: var(--space-2);
+  gap: 0;
+  margin-top: var(--space-2);
   padding-left: var(--space-reader-list-indent);
   color: var(--color-text-muted);
+  font-size: 15px;
+  line-height: 1.5;
 }
 
 .product-detail__pending {
@@ -1095,7 +1132,7 @@ summary:focus-visible {
   border-left: 3px solid var(--color-action-primary);
   background: var(--color-surface-alt);
   color: var(--color-text-muted);
-  font-size: var(--text-small);
+  font-size: 12px;
 }
 
 .product-detail__free {

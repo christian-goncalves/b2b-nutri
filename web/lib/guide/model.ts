@@ -7,6 +7,8 @@ export interface GuideRequest {
   id: string; key: string; at: string; version: string; tokenHash: string;
   confirmedAt?: string; windowId?: string; confirmation: Attempt; delivery: Attempt;
   deliveryResends?: number;
+  newsStatus?: "pendente" | "ativo" | "descadastrado";
+  newsChangedAt?: string;
 }
 export interface GuideState {
   schema: 1; email: string; requests: GuideRequest[];

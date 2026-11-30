@@ -108,7 +108,7 @@ export default function HomePage() {
               <em style={{ marginTop: "10px" }}>não para perder tempo procurando informações.</em>
             </h2>
             <p className="home-problem__intro">
-              Artigos, publicações, aulas e materiais se acumulam em lugares diferentes. Quando você precisa consultar uma informação, nem sempre lembra onde está — e acaba procurando de novo.
+              Artigos, publicações, aulas e materiais se acumulam em lugares diferentes. Quando você precisa consultar uma informação, nem sempre lembra onde está, e acaba procurando de novo.
             </p>
             <ul className="home-problem__points">
               <li>
@@ -222,7 +222,7 @@ export default function HomePage() {
                 eyebrow="Conheça a autora"
                 titleLead="Conheça"
                 titleEmphasis="Bianca Gonçalves"
-                description="Bianca Gonçalves é nutricionista clínica (CRN-3 89451/P), formada pela Universidade Paulista (UNIP) e pós-graduada em Neurociência e Comportamento Alimentar pela PUC Campinas. Possui formação em Mindful Eating e atua em atendimentos particulares on-line, considerando a alimentação, o comportamento, o sono e as emoções em sua prática."
+                description="Bianca Gonçalves é nutricionista clínica (CRN-3 89451), formada pela Universidade Paulista (UNIP) e pós-graduada em Neurociência e Comportamento Alimentar pela PUC Campinas. Possui formação em Mindful Eating e atua em atendimentos particulares on-line, considerando a alimentação, o comportamento, o sono e as emoções em sua prática."
               />
             </div>
           </div>

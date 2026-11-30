@@ -66,13 +66,16 @@ export default async function EbookDetailPage({ params }: EbookPageProps) {
           </nav>
 
           <div className="product-detail__layout">
-            <div className="product-detail__cover">
-              <Image
-                src={ebook.cover}
-                alt={ebook.coverAlt}
-                sizes="(max-width: 720px) 100vw, 48vw"
-                preload
-              />
+            <div className="product-detail__visual">
+              <div className="product-detail__cover">
+                <Image
+                  src={ebook.cover}
+                  alt={ebook.coverAlt}
+                  sizes="(max-width: 720px) 100vw, 48vw"
+                  preload
+                />
+              </div>
+              {samplePath && <Link className="btn btn--primary btn--lg" href={`/ebooks/${ebook.slug}/amostra`}>VISUALIZAR AMOSTRA GRÁTIS</Link>}
             </div>
             <div className="product-detail__content">
               <p className="section-heading__eyebrow">{getContentCategory(ebook.category).name}</p>
@@ -102,7 +105,6 @@ export default async function EbookDetailPage({ params }: EbookPageProps) {
               ) : (
                 <p className="product-detail__pending" role="status">O link individual de compra na Hotmart ainda não foi informado.</p>
               )}
-              {samplePath && <Link className="btn btn--primary btn--lg" href={`/ebooks/${ebook.slug}/amostra`}>VISUALIZAR AMOSTRA GRÁTIS</Link>}
             </div>
           </div>
         </div>

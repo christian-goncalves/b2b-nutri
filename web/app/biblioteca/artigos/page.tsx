@@ -7,7 +7,7 @@ import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Todos os artigos",
-  description: "Explore os artigos da biblioteca científica B2B Nutris. Busque por título, resumo ou tags e filtre por categoria e subcategoria.",
+  description: "Explore os artigos da biblioteca científica B2B Nutris. Busque por título, resumo ou tags e filtre por categoria.",
   path: "/biblioteca/artigos",
 });
 
