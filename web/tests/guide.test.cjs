@@ -52,32 +52,60 @@ test('confirmation expires at 24h and altered/type-confused tokens are refused',
   assert.equal(f.mail.length, 1); assert.equal(f.state().news, 'pendente');
 });
 
-test('three downloads and new confirmed request shares deadline and quota', async () => {
+test('permanent link stays valid, permits repeated downloads and counts completed receipts once', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
-  const token = f.token('delivery'); const end = f.state().window.expiresAt;
-  for (let n = 0; n < 2; n++) await f.service.download(token);
+  const token = f.token('delivery'); const accessId = f.state().requests[0].windowId;
+  for (let n = 0; n < 6; n++) await f.service.download(token, String(n + 1).padStart(32, '0'));
+  await f.service.completeDownload(token, String(1).padStart(32, '0'));
+  await f.service.completeDownload(token, String(1).padStart(32, '0'));
+  await f.service.completeDownload(token, String(2).padStart(32, '0'));
+  assert.equal(f.state().downloadReceipts.filter(item => item.completed).length, 2);
+  f.advance(30 * DAY); await f.service.download(token, '7'.repeat(32));
   f.advance(61_000); await f.request('request-000000000002'); await f.service.confirm(f.token('confirmation'));
-  assert.equal(f.state().window.expiresAt, end); assert.equal(f.state().window.used, 2);
-  await f.service.download(f.token('delivery'));
-  await assert.rejects(f.service.download(token), { status: 403 });
-  assert.equal(f.state().requests.length, 2); assert.equal(f.state().window.used, 3);
+  assert.equal(f.state().accesses.length, 1); assert.equal(f.state().requests[1].windowId, accessId);
+  assert.equal(f.rows.at(-1)[10], 'permanente'); assert.equal(f.rows.at(-1)[11], '2');
 });
 
-test('concurrent downloads and confirmations cannot exceed quota or duplicate delivery', async () => {
+test('permanent downloads remain available and completion IDs are idempotent', async () => {
   const f = fixture(); await f.request();
   await Promise.allSettled(Array.from({ length: 12 }, () => f.service.confirm(f.token('confirmation'))));
   assert.equal(f.mail.length, 2);
-  for (let n = 0; n < 5; n++) await Promise.allSettled(Array.from({ length: 12 }, () => f.service.download(f.token('delivery'))));
-  assert.equal(f.state().window.used, 3);
+  const downloads = [];
+  for (let n = 0; n < 12; n++) downloads.push(await f.service.download(f.token('delivery'), String(n + 1).padStart(32, '0')));
+  assert.equal(downloads.length, 12);
+  for (let n = 0; n < 12; n++) await f.service.completeDownload(f.token('delivery'), String(n + 1).padStart(32, '0'));
+  assert.equal(f.state().downloadReceipts.filter(item => item.completed).length, 12);
+  await f.service.completeDownload(f.token('delivery'), '1'.padStart(32, '0'));
+  assert.equal(f.state().downloadReceipts.filter(item => item.completed).length, 12);
 });
 
-test('seven day expiry denies old link and new confirmation starts a new window', async () => {
+test('legacy valid links preserve expiry and limit; expired links require new confirmation', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
-  const old = f.token('delivery'); await f.service.download(old); f.advance(7 * DAY);
+  const state = structuredClone(f.state()); const oldId = '9'.repeat(32);
+  state.accesses = undefined; state.window = { id: oldId, expiresAt: Date.parse('2026-12-06T14:00:00Z'), used: 0 };
+  state.requests[0].windowId = oldId; f.setState(state);
+  const old = makeToken('download', subject(f.email), oldId, 'a'.repeat(40));
+  for (let n = 0; n < 3; n++) await f.service.download(old, String(n + 1).padStart(32, '0'));
+  await assert.rejects(f.service.download(old), { status: 403 }); f.advance(7 * DAY);
   await assert.rejects(f.service.download(old), { status: 410 });
   await f.request('request-000000000003'); await f.service.confirm(f.token('confirmation'));
-  assert.equal(f.state().window.used, 0); assert.notEqual(f.token('delivery'), old);
+  assert.equal(f.state().window.used, 3); assert.notEqual(f.token('delivery'), old);
   await assert.rejects(f.service.download(old), { status: 410 });
+});
+
+test('revoking a permanent link invalidates the original and forwarded copies', async () => {
+  const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
+  const link = f.token('delivery'); const state = structuredClone(f.state());
+  assert.equal(state.accesses[0].id, state.requests[0].windowId);
+  const row = guideRow(state); row[10] = 'revogar';
+  const sheet = new GuideSheets({ readValues: async () => [row] });
+  const admin = await sheet.readAdmin(state);
+  assert.equal(admin.revokeAccess, true);
+  assert.equal(f.state().accesses[0].id, f.state().requests[0].windowId);
+  f.setAdmin(admin); await assert.rejects(f.service.download(link), { status: 410 });
+  assert.ok(f.state().accesses[0].revokedAt);
+  f.setAdmin(undefined);
+  await assert.rejects(f.service.download(link), { status: 410 });
 });
 
 test('unsubscribe persists until a new explicit request is confirmed', async () => {
@@ -112,7 +140,8 @@ test('delivery failure preserves confirmation and repeating token does not send 
 
 test('unavailable PDF consumes no quota', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation')); f.blobFails(true);
-  await assert.rejects(f.service.download(f.token('delivery'))); assert.equal(f.state().window.used, 0);
+  await assert.rejects(f.service.download(f.token('delivery')));
+  assert.equal(f.state().accesses.length, 1); assert.equal(f.state().downloadReceipts, undefined);
 });
 
 test('one minute cooldown and three requests per hour do not create rejected history entries', async () => {
@@ -186,12 +215,15 @@ test('guide sheet displays one request per row and dates in Brasília time', asy
   f.advance(61_000); await f.request('request-000000000002'); row = guideRow(f.state());
   assert.equal(row[2], '29/11/26 | 11:01');
   await f.service.confirm(f.token('confirmation')); row = guideRow(f.state());
-  assert.equal(row[5], '29/11/26 | 11:01'); assert.equal(row[10], '06/12/26 | 11:01');
+  assert.equal(row[5], '29/11/26 | 11:01'); assert.equal(row[10], 'permanente');
 });
 
 test('visible guide controls override technical state while resend remains an explicit command', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
-  const state = structuredClone(f.state()); const visible = guideRow(state);
+  const state = structuredClone(f.state()); const legacyId = '7'.repeat(32);
+  state.accesses = undefined; state.window = { id: legacyId, expiresAt: Date.parse('2026-12-06T14:00:00Z'), used: 0 };
+  state.requests[0].windowId = legacyId;
+  const visible = guideRow(state);
   visible[6] = 'descadastrado'; visible[9] = 'reenviar'; visible[10] = '08/12/26 | 11:00'; visible[11] = '1';
   const technical = [[`estado:${subject(f.email)}`, 'estado', subject(f.email), JSON.stringify(state)],
     [state.requests[0].id, 'solicitacao', subject(f.email), JSON.stringify({ ...state, requests: [state.requests[0]] })]];
@@ -225,7 +257,13 @@ test('sheet store keeps guide state in Sheets and uses Redis only for the lock',
 
 test('sheet source honors a manually reduced download count on the next download', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
-  const technical = structuredClone(f.state()); const visible = guideRow(technical);
+  const technical = structuredClone(f.state());
+  const legacyId = '8'.repeat(32);
+  technical.accesses = undefined;
+  technical.window = { id: legacyId, expiresAt: Date.parse('2026-12-06T14:00:00Z'), used: 0 };
+  technical.requests[0].windowId = legacyId;
+  f.setState(technical);
+  const visible = guideRow(technical);
   visible[11] = '1';
   let saved = structuredClone(technical);
   const stateRows = () => [[`estado:${subject(f.email)}`, 'estado', subject(f.email), JSON.stringify(saved)],
@@ -245,7 +283,8 @@ test('sheet source honors a manually reduced download count on the next download
   });
   const service = new GuideService({ store, sheet: sheets, secret: 'a'.repeat(40), origin: 'http://localhost:3000',
     send: async () => {}, verifyPdf: async () => {}, openPdf: async () => ({ stream: new ReadableStream({ start(c) { c.close(); } }), size: 1 }) });
-  await service.download(f.token('delivery'));
+  const legacyToken = makeToken('download', subject(f.email), legacyId, 'a'.repeat(40));
+  await service.download(legacyToken);
   assert.equal(visible[11], '2'); assert.equal(saved.window.used, 2);
 });
 
@@ -279,9 +318,10 @@ test('Redis adapter uses owner-checked atomic save and refuses an expired lease'
 });
 
 
-test('loss of operational state cannot reset the row, suppression or download quota', async () => {
+test('loss of operational state cannot reset the row, suppression or completed download history', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
-  await f.service.download(f.token('delivery'));
+  await f.service.download(f.token('delivery'), '4'.repeat(32));
+  await f.service.completeDownload(f.token('delivery'), '4'.repeat(32));
   f.data.clear(); f.advance(61_000);
   await assert.rejects(f.request('request-000000000005'), { status: 503 });
   assert.equal(f.mail.length, 2); assert.equal(f.rows.at(-1)[11], '1');
@@ -324,6 +364,9 @@ test('HTTP guards reject missing consent and cross-origin requests; GET never ch
     const downloadHtml=await downloadPage.text();
     assert.match(downloadHtml,/id="guide-download-status"/);
     assert.match(downloadHtml,/fetch\(location.pathname/);
+    assert.match(downloadHtml,/receipt_id/);
+    assert.match(downloadHtml,/baixar\/concluido/);
+    assert.doesNotMatch(downloadHtml,/X-Guide-Receipt/);
     assert.match(downloadHtml,/link\.click\(\)/);
     assert.match(downloadHtml,/Baixar o E-book/);
     assert.doesNotMatch(downloadHtml,/Voltar ao início/);

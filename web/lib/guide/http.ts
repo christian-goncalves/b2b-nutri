@@ -6,7 +6,30 @@ import { guideService, guideSettings } from "./runtime";
 export const PRIVATE_HEADERS = { "Cache-Control": "private, no-store, max-age=0", "Referrer-Policy": "origin", "X-Robots-Tag": "noindex, nofollow, noarchive", "X-Content-Type-Options": "nosniff" };
 const escape = (text: string) => text.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const AUTO_SUBMIT_SCRIPT = "const form=document.getElementById('guide-action');form.hidden=true;form.requestSubmit();";
-const AUTO_DOWNLOAD_SCRIPT = "const form=document.getElementById('guide-action');const status=document.getElementById('guide-download-status');const title=document.getElementById('guide-download-title');form.hidden=true;(async()=>{try{const response=await fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)),cache:'no-store'});if(!response.ok||!response.headers.get('content-type')?.startsWith('application/pdf'))throw new Error('download');const url=URL.createObjectURL(await response.blob());const link=document.createElement('a');link.href=url;link.download='antes-da-consulta.pdf';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);title.textContent='Download iniciado';status.textContent='O e-book deve aparecer nos downloads do navegador.'}catch{title.textContent='Não foi possível iniciar o download';status.innerHTML='O acesso pode ter vencido ou atingido o limite. Após o prazo de sete dias, acesse <a class=\"site-link\" href=\"https://b2bnutris.com\">b2bnutris.com</a>, preencha seu e-mail e solicite o e-book novamente.'}})();";
+const AUTO_DOWNLOAD_SCRIPT = `const form=document.getElementById('guide-action');const status=document.getElementById('guide-download-status');const title=document.getElementById('guide-download-title');form.hidden=true;
+(async()=>{
+  const show=(heading,message)=>{title.textContent=heading;status.textContent=message};
+  let receiptId;
+  try{receiptId=Array.from(crypto.getRandomValues(new Uint8Array(16)),byte=>byte.toString(16).padStart(2,'0')).join('')}
+  catch{show('Não foi possível iniciar o download','Este navegador não conseguiu preparar a confirmação de recebimento. Tente abrir o link em outro navegador.');return}
+  const formData=new FormData(form);formData.append('receipt_id',receiptId);
+  let response;
+  try{response=await fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(formData),cache:'no-store'})}
+  catch{show('Conexão interrompida','Não foi possível contatar o serviço. Confira a conexão e tente novamente pelo link do e-mail.');return}
+  if(!response.ok){
+    const messages={400:'O link não é válido. Solicite um novo acesso pelo formulário.',403:'O limite deste link antigo foi atingido. Solicite um novo acesso pelo formulário.',410:'Este link não está mais disponível. Solicite um novo acesso pelo formulário.',429:'Muitas solicitações foram feitas. Aguarde e tente novamente.',503:'O serviço está temporariamente indisponível. Tente novamente mais tarde.'};
+    show('Não foi possível baixar o e-book',messages[response.status]||'O serviço retornou um erro. Tente novamente mais tarde.');return;
+  }
+  if(!response.headers.get('content-type')?.toLowerCase().startsWith('application/pdf')){show('Resposta inesperada','O serviço não retornou um arquivo PDF. Tente novamente mais tarde.');return}
+  let blob;
+  try{blob=await response.blob();const size=Number(response.headers.get('content-length'));if(size>0&&blob.size!==size)throw new Error('incomplete')}
+  catch{show('Transferência interrompida','O navegador não recebeu o PDF por completo. Confira a conexão e tente novamente.');return}
+  let recorded=false;
+  try{const ack=await fetch('/api/guia/baixar/concluido',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:form.elements.namedItem('token').value,receiptId}),cache:'no-store'});recorded=ack.ok}catch{}
+  try{const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='antes-da-consulta.pdf';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
+  catch{show('PDF recebido pelo navegador','Não foi possível iniciar o salvamento automaticamente. Confira os downloads do navegador.');return}
+  show('Download iniciado',recorded?'O navegador recebeu o PDF completo. Confira os downloads do navegador.':'O navegador recebeu o PDF, mas não foi possível confirmar o registro. Confira os downloads do navegador.');
+})();`;
 const CLOSE_SCRIPT = "document.getElementById('guide-close').addEventListener('click',()=>{window.close();setTimeout(()=>{document.getElementById('guide-close-note').hidden=false},300)});";
 const scriptHash = (source: string) => createHash("sha256").update(source).digest("base64");
 export function html(title: string, message: string, status = 200, action?: { token: string; label: string; autoSubmit?: boolean; download?: boolean }, close = false) {
@@ -42,7 +65,7 @@ async function boundedBody(request: Request, limit = 4096): Promise<string> {
 export async function capture(request: Request) {
   try {
     sameOrigin(request);
-    if (!request.headers.get("content-type")?.startsWith("application/json")) throw new GuideError(415, "Conteúdo inválido.");
+    if (request.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json") throw new GuideError(415, "Conteúdo inválido.");
     const ip = process.env.NODE_ENV === "development" ? "guide-local" : request.headers.get("x-real-ip");
     if (!ip) throw new GuideError(503, "Não foi possível validar a solicitação.");
     const rate = new UpstashFormStateStore(upstashConfig());
@@ -57,10 +80,21 @@ export async function capture(request: Request) {
     return Response.json({ message: "Confira seu e-mail e siga o link para confirmar o endereço. Se não encontrar, verifique o spam." }, { status: 202, headers: PRIVATE_HEADERS });
   } catch (error) { return failure(error, true); }
 }
+export async function completeDownload(request: Request) {
+  try {
+    sameOrigin(request);
+    if (!request.headers.get("content-type")?.startsWith("application/json")) throw new GuideError(415, "Conteúdo inválido.");
+    let data: unknown;
+    try { data = JSON.parse(await boundedBody(request, 1024)); } catch (error) { if (error instanceof GuideError) throw error; throw new GuideError(400, "Dados inválidos."); }
+    if (!data || typeof data !== "object" || typeof (data as Record<string, unknown>).token !== "string" || typeof (data as Record<string, unknown>).receiptId !== "string") throw new GuideError(400, "Confirmação inválida.");
+    await guideService().completeDownload((data as { token: string }).token, (data as { receiptId: string }).receiptId);
+    return Response.json({ ok: true }, { headers: PRIVATE_HEADERS });
+  } catch (error) { return failure(error, true); }
+}
 const actions = {
   confirm: { title: "Confirme seu e-mail", message: "Confirme o endereço e a autorização escolhida no formulário para receber o guia Antes da Consulta e informações da B2B Nutris.", label: "Confirmar meu e-mail" },
-  download: { title: "Preparando o e-book", message: "O download deve começar automaticamente. Confira os downloads do navegador. Cada transferência iniciada conta como uma das três tentativas disponíveis em sete dias.", label: "Baixar o E-book" },
-  unsubscribe: { title: "Cancelar novidades", message: "Confirme para deixar de receber novidades da B2B Nutris neste cadastro. O acesso ao guia já emitido mantém seu prazo e saldo.", label: "Cancelar recebimento de novidades" },
+  download: { title: "Preparando o e-book", message: "O download deve começar automaticamente. Confira os downloads do navegador.", label: "Baixar o E-book" },
+  unsubscribe: { title: "Cancelar novidades", message: "Confirme para deixar de receber novidades da B2B Nutris neste cadastro. O cancelamento não altera o acesso ao guia.", label: "Cancelar recebimento de novidades" },
 };
 export function landing(request: Request, kind: TokenKind) {
   try {
@@ -74,7 +108,8 @@ export async function perform(request: Request, kind: TokenKind) {
   try {
     sameOrigin(request);
     if (!request.headers.get("content-type")?.startsWith("application/x-www-form-urlencoded")) throw new GuideError(415, "Conteúdo inválido.");
-    const token = new URLSearchParams(await boundedBody(request)).get("token") || "";
+    const form = new URLSearchParams(await boundedBody(request));
+    const token = form.get("token") || "";
     const service = guideService();
     if (kind === "confirm") {
       await service.confirm(token);
@@ -82,9 +117,10 @@ export async function perform(request: Request, kind: TokenKind) {
     }
     if (kind === "unsubscribe") {
       await service.unsubscribe(token);
-      return html("Recebimento cancelado", "Este cadastro não receberá mais novidades. O prazo e o saldo do guia já emitido foram preservados.");
+      return html("Recebimento cancelado", "Este cadastro não receberá mais novidades. O acesso ao guia não foi alterado.");
     }
-    const file = await service.download(token);
+    const receiptId = form.get("receipt_id") || "";
+    const file = await service.download(token, receiptId);
     return new Response(file.stream, { headers: { ...PRIVATE_HEADERS, "Content-Type": "application/pdf", "Content-Disposition": 'attachment; filename="antes-da-consulta.pdf"', "Content-Length": String(file.size) } });
   } catch (error) { return failure(error); }
 }

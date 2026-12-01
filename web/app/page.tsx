@@ -259,7 +259,7 @@ export default function HomePage() {
             </details>
             <details className="home-faq__item">
               <summary>Como funciona o guia Antes da Consulta?</summary>
-              <p>Informe seu e-mail, marque a autorização e confirme o endereço pela mensagem recebida. Depois da confirmação, outra mensagem traz o link do guia, com até três downloads em sete dias e sem necessidade de criar conta.</p>
+              <p>Informe seu e-mail, marque a autorização e confirme o endereço pela mensagem recebida. Depois da confirmação, outra mensagem traz o link do guia, sem necessidade de criar conta.</p>
             </details>
           </div>
         </div>

@@ -31,9 +31,9 @@ export default function PrivacyPage() {
       <ul>
         <li>
           <strong>Pedido do guia gratuito:</strong> e-mail e registros necessários para confirmar o
-          endereço, enviar o material, controlar o prazo e o limite de downloads e evitar pedidos
-          automatizados. A confirmação do endereço vence em 24 horas; o link de acesso ao guia, em
-          sete dias.
+          endereço, enviar o material, registrar os downloads concluídos e evitar pedidos
+          automatizados. A confirmação do endereço vence em 24 horas. O link de acesso não tem
+          expiração automática e pode ser revogado administrativamente.
         </li>
         <li>
           <strong>Mensagens de contato:</strong> nome, e-mail, assunto e conteúdo da mensagem, para

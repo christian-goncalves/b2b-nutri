@@ -11,7 +11,8 @@ redis.call('SET',KEYS[2],ARGV[2]); redis.call('PEXPIRE',KEYS[1],180000); return 
 const RELEASE = `if redis.call('GET',KEYS[1]) == ARGV[1] then return redis.call('DEL',KEYS[1]) end return 0`;
 
 export class GuideRedisStore implements GuideStore {
-  constructor(private config: UpstashConfig, private request: typeof fetch = fetch) {}
+  constructor(private config: UpstashConfig, private request: typeof fetch = fetch,
+    private readAdmin?: (state: GuideState) => Promise<GuideAdminEdits>) {}
   private async command(command: string[]): Promise<unknown> {
     const response = await this.request(this.config.url, {
       method: "POST", headers: { Authorization: `Bearer ${this.config.token}`, "Content-Type": "application/json" },
@@ -30,7 +31,7 @@ export class GuideRedisStore implements GuideStore {
       const raw = await this.command(["GET", key]);
       const state: GuideState | null = raw === null ? null : JSON.parse(String(raw));
       if (state && (state.schema !== 1 || !Array.isArray(state.requests))) throw new Error("Invalid guide state");
-      const session: GuideSession = { state, save: async next => {
+      const session: GuideSession = { state, admin: state && this.readAdmin ? await this.readAdmin(state) : undefined, save: async next => {
         if (await this.command(["EVAL", SAVE, "2", lock, key, owner, JSON.stringify(next)]) !== 1) throw new Error("Guide storage lease lost");
         session.state = next;
       } };

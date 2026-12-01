@@ -20,7 +20,7 @@ export function guideService() {
   const config = guideSettings();
   const redis = upstashConfig();
   const sheet = new GuideSheets(new Sheets(sheetsConfig()));
-  const legacy = new GuideRedisStore(redis);
+  const legacy = new GuideRedisStore(redis, fetch, state => sheet.readAdmin(state));
   const store = process.env.GUIDE_SHEETS_SOURCE_OF_TRUTH === "true" ? new GuideSheetStore(redis, sheet) : legacy;
   return new GuideService({
     store, sheet,

@@ -2,7 +2,7 @@ import { GUIDE_CONSENT_VERSION } from "./consent";
 import { DAY, GuideError, identifier, makeToken, readToken, subject, tokenHash, type Attempt, type GuideRequest, type GuideState, type TokenKind } from "./model";
 import type { GuideSession, GuideStore } from "./store";
 
-export interface GuideMail { kind: "confirmation" | "delivery"; email: string; url: string; unsubscribe: string; messageId: string; expiresAt?: number }
+export interface GuideMail { kind: "confirmation" | "delivery"; email: string; url: string; unsubscribe: string; messageId: string }
 export interface GuideDependencies {
   store: GuideStore;
   sheet: { verify(): Promise<void>; ensureNew(email: string): Promise<void>; write(state: GuideState): Promise<void> };
@@ -48,7 +48,7 @@ export class GuideService {
     try {
       await this.deps.send({ kind, email: state.email, messageId: attempt.messageId,
         url: kind === "confirmation" ? this.link("confirm", person, request.id) : this.link("download", person, request.windowId!),
-        unsubscribe: this.link("unsubscribe", person, request.id), expiresAt: state.window?.expiresAt });
+        unsubscribe: this.link("unsubscribe", person, request.id) });
       attempt.status = "aceito_smtp";
     } catch (error) {
       const code = typeof error === "object" && error !== null && "responseCode" in error ? Number(error.responseCode) : 0;
@@ -62,11 +62,18 @@ export class GuideService {
   private async applyAdmin(session: GuideSession, state: GuideState, person: string): Promise<void> {
     const admin = session.admin;
     if (!admin || !Object.values(admin).some(Boolean)) return;
-    session.admin = { confirmationChanged: false, resendConfirmation: false, resendMaterial: false };
+    session.admin = { confirmationChanged: false, resendConfirmation: false, resendMaterial: false, revokeAccess: false };
     const latest = state.requests.at(-1);
     if (!latest) throw new GuideError(503, "Não há solicitação para executar a ação administrativa.");
     await this.deps.sheet.verify();
     await this.deps.verifyPdf();
+    if (admin.revokeAccess) {
+      const access = state.accesses?.find(item => item.id === latest.windowId);
+      if (!access || access.revokedAt) throw new GuideError(503, "O link permanente não está disponível para revogação.");
+      access.revokedAt = this.date();
+      await this.project(session, state);
+      return;
+    }
     if (admin.resendConfirmation) {
       const at = this.date(); const id = identifier();
       const request: GuideRequest = { id, key: `admin-${id}`, at, version: GUIDE_CONSENT_VERSION,
@@ -79,8 +86,13 @@ export class GuideService {
       return;
     }
     if (admin.confirmationChanged) {
-      if (!state.window || this.now() >= state.window.expiresAt) state.window = { id: identifier(), expiresAt: this.now() + 7 * DAY, used: 0 };
-      latest.windowId = state.window.id;
+      let access = state.accesses?.find(item => item.id === latest.windowId && !item.revokedAt)
+        || state.accesses?.find(item => !item.revokedAt);
+      if (!access) {
+        access = { id: identifier(), createdAt: this.date() };
+        state.accesses = [...(state.accesses || []), access];
+      }
+      latest.windowId = access.id;
       if (state.news === "pendente" && state.requests.at(-1)?.id === latest.id) {
         state.news = "ativo"; state.newsChangedAt = latest.confirmedAt!;
         latest.newsStatus = "ativo"; latest.newsChangedAt = latest.confirmedAt!;
@@ -91,7 +103,9 @@ export class GuideService {
       return;
     }
     if (admin.resendMaterial) {
-      if (!latest.confirmedAt || !state.window || !latest.windowId || this.now() >= state.window.expiresAt || state.window.used >= 3) throw new GuideError(409, "Ajuste a validade e o saldo antes de reenviar o material.");
+      const access = state.accesses?.find(item => item.id === latest.windowId);
+      const legacy = state.window?.id === latest.windowId ? state.window : undefined;
+      if (!latest.confirmedAt || !latest.windowId || access?.revokedAt || (!access && (!legacy || this.now() >= legacy.expiresAt || legacy.used >= 3))) throw new GuideError(409, "O acesso atual não permite reenviar o material.");
       latest.deliveryResends = (latest.deliveryResends || 0) + 1;
       latest.delivery = { status: "pendente" };
       await this.project(session, state);
@@ -157,28 +171,53 @@ export class GuideService {
         request.newsStatus = "ativo";
         request.newsChangedAt = request.confirmedAt;
       }
-      if (!state.window || this.now() >= state.window.expiresAt) state.window = { id: identifier(), expiresAt: this.now() + 7 * DAY, used: 0 };
-      request.windowId = state.window.id;
+      let access = state.accesses?.find(item => !item.revokedAt);
+      if (!access) {
+        access = { id: identifier(), createdAt: this.date() };
+        state.accesses = [...(state.accesses || []), access];
+      }
+      request.windowId = access.id;
       await this.project(session, state);
       await this.attempt(session, state, request, "delivery", parsed.person);
     });
   }
-  async download(token: string): Promise<{ stream: ReadableStream<Uint8Array>; size: number }> {
+  async download(token: string, receiptId = identifier()): Promise<{ stream: ReadableStream<Uint8Array>; size: number }> {
     const parsed = readToken(token, "download", this.deps.secret);
-    if (!parsed) throw new GuideError(400, "Este link de download é inválido.");
+    if (!parsed || !/^[a-f0-9]{32}$/.test(receiptId)) throw new GuideError(400, "Este link de download é inválido.");
     return this.deps.store.exclusive(parsed.person, async session => {
       const state = this.readable(session.state);
       await this.applyAdmin(session, state, parsed.person);
-      if (!state.window || state.window.id !== parsed.id || this.now() >= state.window.expiresAt) throw new GuideError(410, "O acesso ao material venceu. Solicite novamente na página inicial.");
-      if (state.window.used >= 3) throw new GuideError(403, "Os três downloads deste período já foram utilizados.");
+      const permanent = state.accesses?.find(item => item.id === parsed.id);
+      const legacy = state.window?.id === parsed.id ? state.window : undefined;
+      if (permanent?.revokedAt) throw new GuideError(410, "Este link não está mais disponível. Solicite um novo acesso pelo formulário.");
+      if (!permanent && (!legacy || this.now() >= legacy.expiresAt)) throw new GuideError(410, "Este link não está mais disponível. Solicite um novo acesso pelo formulário.");
+      if (legacy && legacy.used >= 3) throw new GuideError(403, "O limite de downloads deste link foi atingido. Solicite um novo acesso pelo formulário.");
       await this.deps.sheet.verify();
       const file = await this.deps.openPdf();
+      const previous = state.downloadReceipts?.find(receipt => receipt.id === receiptId);
+      if (previous && previous.accessId !== parsed.id) { await file.stream.cancel().catch(() => undefined); throw new GuideError(400, "A confirmação do recebimento é inválida."); }
       try {
-        state.window.used += 1;
-        // Saving before the transfer prevents concurrent requests from exceeding the quota.
+        if (!previous) {
+          if (legacy) legacy.used += 1;
+          state.downloadReceipts ||= [];
+          state.downloadReceipts.push({ id: receiptId, accessId: parsed.id, completed: false });
+        }
         await this.project(session, state);
       } catch (error) { await file.stream.cancel().catch(() => undefined); throw error; }
       return file;
+    });
+  }
+  async completeDownload(token: string, receiptId: string): Promise<void> {
+    const parsed = readToken(token, "download", this.deps.secret);
+    if (!parsed || !/^[a-f0-9]{32}$/.test(receiptId)) throw new GuideError(400, "A confirmação do recebimento é inválida.");
+    await this.deps.store.exclusive(parsed.person, async session => {
+      const state = this.readable(session.state);
+      await this.applyAdmin(session, state, parsed.person);
+      const receipt = state.downloadReceipts?.find(item => item.id === receiptId && item.accessId === parsed.id);
+      if (!receipt) throw new GuideError(400, "A confirmação do recebimento é inválida.");
+      if (receipt.completed) return;
+      receipt.completed = true;
+      await this.project(session, state);
     });
   }
   async unsubscribe(token: string): Promise<void> {

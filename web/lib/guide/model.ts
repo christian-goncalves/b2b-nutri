@@ -10,11 +10,14 @@ export interface GuideRequest {
   newsStatus?: "pendente" | "ativo" | "descadastrado";
   newsChangedAt?: string;
 }
+export interface GuideAccess { id: string; createdAt: string; revokedAt?: string }
 export interface GuideState {
   schema: 1; email: string; requests: GuideRequest[];
   consent: { version: string; at: string };
   confirmedAt?: string;
   news: "pendente" | "ativo" | "descadastrado"; newsChangedAt: string;
+  accesses?: GuideAccess[];
+  downloadReceipts?: { id: string; accessId: string; completed: boolean }[];
   window?: { id: string; expiresAt: number; used: number };
   projection: "dirty" | "writing" | "clean" | "incerto";
 }

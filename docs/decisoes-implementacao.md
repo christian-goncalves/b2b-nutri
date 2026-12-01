@@ -96,6 +96,16 @@ Esta decisão substitui especificamente o double opt-in descrito em `roteiro.md`
 - Revisar tags e ordem de leitura de cada PDF. Manter a amostra daquele título indisponível até a revisão ou até haver alternativa acessível.
 - A limitação protege o restante do e-book; não impede cópia ou captura das cinco páginas exibidas.
 
+### Decisão posterior sobre acesso ao guia Antes da Consulta — 2026-11-30
+
+- Manter o formulário, a confirmação obrigatória do endereço e, sem qualquer alteração, o texto e o comportamento atuais do checkbox.
+- Após confirmar, enviar a mensagem de entrega com link para o PDF no Blob privado. Não anexar o arquivo. Remover avisos de prazo dos textos de entrega e das páginas aplicáveis; não incluir explicações sobre encaminhamento, compartilhamento ou permissões.
+- Novos links não expiram automaticamente, permitem downloads repetidos e podem ser encaminhados. A pessoa responsável pode revogar administrativamente o acesso; a revogação invalida o mesmo link e todas as cópias.
+- Links antigos continuam sob a janela e o limite que já tinham. Links vencidos não são promovidos a permanentes e exigem novo pedido e confirmação.
+- Registrar a contagem de downloads concluídos associada ao endereço de origem, inclusive quando o link é encaminhado. Não usar essa contagem para bloquear o acesso. Considerar concluído somente depois que o navegador terminar de ler o corpo integral da resposta e enviar a confirmação; isso não comprova que o arquivo foi salvo em disco.
+- A confirmação do navegador deve ser idempotente. Falhas no envio do PDF, na leitura do corpo ou na confirmação posterior não podem ser confundidas com expiração ou limite. Não gravar tokens ou URLs assinadas em logs.
+- Não definir nem iniciar retenção para o histórico de downloads nesta etapa. Preservar os registros existentes; apresentar as opções de retenção para decisão posterior.
+
 ### Privacidade e qualidade
 
 - Adotar WCAG 2.2 nível AA como critério de qualidade para a interface e o leitor.

@@ -7,8 +7,6 @@ export async function sendGuideMail(mail: GuideMail): Promise<void> {
   const confirmation = mail.kind === "confirmation";
   const title = confirmation ? "Confirme seu e-mail para receber o guia" : "Seu guia Antes da Consulta está disponível";
   const heading = confirmation ? "Confirme seu e-mail" : title;
-  const expiration = confirmation ? null : new Date(mail.expiresAt!);
-  const expiresAt = expiration ? `${expiration.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })} às ${expiration.toLocaleTimeString("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit", hour12: false })}` : "";
   const paragraphs = confirmation ? [
     { text: "Você solicitou o guia gratuito Antes da Consulta e marcou esta autorização:", html: "Você solicitou o guia gratuito <strong>Antes da Consulta</strong> e marcou esta autorização:" },
     { text: `“${GUIDE_CONSENT_TEXT}”`, html: `“${escape(GUIDE_CONSENT_TEXT)}”` },
@@ -16,7 +14,6 @@ export async function sendGuideMail(mail: GuideMail): Promise<void> {
     { text: "Se você não fez este pedido, ignore esta mensagem.", html: "Se você não fez este pedido, ignore esta mensagem." },
   ] : [
     { text: "Endereço confirmado. Clique no botão abaixo para baixar o seu e-book. O download começará automaticamente.", html: "Endereço confirmado. Clique no botão abaixo para baixar o seu e-book. O download começará automaticamente." },
-    { text: `O acesso permite até três downloads em sete dias. Válido até ${expiresAt} (horário de Brasília).`, html: `O acesso permite até três downloads em sete dias. Válido até ${escape(expiresAt)} (horário de Brasília).` },
     { text: "Não é necessário criar conta.", html: "Não é necessário criar conta." },
   ];
   const text = paragraphs.map(paragraph => paragraph.text).join("\n\n");
