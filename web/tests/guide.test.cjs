@@ -5,7 +5,7 @@ const load = name => require(path.join(process.env.GUIDE_TEST_BUILD, `guide/${na
 const { GuideService } = load('service');
 const { DAY, GuideError, subject, makeToken, readToken } = load('model');
 const { guideRow, guideDisplayDate, GuideSheets, GUIDE_HEADERS } = load('projection');
-const { GuideRedisStore, GuideSheetStore } = load('store');
+const { GuideSheetStore } = load('store');
 
 function fixture() {
   let now = Date.parse('2026-11-29T14:00:00Z');
@@ -236,23 +236,16 @@ test('visible guide controls override technical state while resend remains an ex
   assert.equal(result.admin.resendConfirmation, false);
 });
 
-test('sheet store keeps guide state in Sheets and uses Redis only for the lock', async () => {
+test('sheet store reads and writes guide state without an external lock', async () => {
   const f = fixture(); await f.request();
-  const commands = []; const saved = []; let owner; let technicalVerified = false;
+  const saved = []; let technicalVerified = false;
   const sheets = { verifyTechnical: async () => { technicalVerified = true; }, readState: async () => ({ state: structuredClone(f.state()), admin: { confirmationChanged: false, resendConfirmation: false, resendMaterial: false } }),
     saveState: async (...args) => saved.push(args) };
-  const store = new GuideSheetStore({ url: 'https://fake.invalid', token: 'fake' }, sheets, async (_, init) => {
-    const command = JSON.parse(init.body); commands.push(command);
-    if (command[0] === 'SET') { owner = command[2]; return Response.json({ result: 'OK' }); }
-    if (command[0] === 'GET') return Response.json({ result: owner });
-    return Response.json({ result: 1 });
-  });
+  const store = new GuideSheetStore(sheets);
   await store.exclusive(subject(f.email), async session => { assert.equal(session.state.email, f.email); await session.save(session.state); });
   assert.equal(saved.length, 1);
   assert.equal(technicalVerified, true);
   assert.equal(saved[0][0], subject(f.email));
-  assert.deepEqual(commands.map(item => item[0]), ['SET', 'GET', 'EVAL']);
-  assert.ok(commands.every(item => !JSON.stringify(item).includes(f.email)));
 });
 
 test('sheet source honors a manually reduced download count on the next download', async () => {
@@ -274,13 +267,7 @@ test('sheet source honors a manually reduced download count on the next download
     append: async (name, values) => { if (name === 'Guia Estado') saved = JSON.parse(values[3]); else visible.splice(0, visible.length, ...values); },
     verifyHeaders: async () => {},
   });
-  let owner;
-  const store = new GuideSheetStore({ url: 'https://fake.invalid', token: 'fake' }, sheets, async (_, init) => {
-    const command = JSON.parse(init.body);
-    if (command[0] === 'SET') { owner = command[2]; return Response.json({ result: 'OK' }); }
-    if (command[0] === 'GET') return Response.json({ result: owner });
-    return Response.json({ result: 1 });
-  });
+  const store = new GuideSheetStore(sheets);
   const service = new GuideService({ store, sheet: sheets, secret: 'a'.repeat(40), origin: 'http://localhost:3000',
     send: async () => {}, verifyPdf: async () => {}, openPdf: async () => ({ stream: new ReadableStream({ start(c) { c.close(); } }), size: 1 }) });
   const legacyToken = makeToken('download', subject(f.email), legacyId, 'a'.repeat(40));
@@ -303,20 +290,6 @@ test('administrative confirmation and explicit resend send the material without 
   assert.equal(f.mail.filter(item => item.kind === 'delivery').length, 2);
   assert.notEqual(f.mail.at(-1).messageId, previousId);
 });
-
-test('Redis adapter uses owner-checked atomic save and refuses an expired lease', async () => {
-  let save = true; const calls = [];
-  const redis = new GuideRedisStore({ url: 'https://fake.invalid', token: 'fake' }, async (_, init) => {
-    const command = JSON.parse(init.body); calls.push(command);
-    const result = command[0] === 'SET' ? 'OK' : command[0] === 'GET' ? null : command[1].includes("PEXPIRE") ? (save ? 1 : 0) : 1;
-    return Response.json({ result });
-  });
-  const f = fixture(); await f.request();
-  await redis.exclusive(subject(f.email), session => session.save(f.state()));
-  save = false; await assert.rejects(redis.exclusive(subject(f.email), session => session.save(f.state())));
-  assert.ok(calls.some(c => c[0] === 'EVAL' && c[1].includes("GET',KEYS[1]") && c[1].includes('PEXPIRE')));
-});
-
 
 test('loss of operational state cannot reset the row, suppression or completed download history', async () => {
   const f = fixture(); await f.request(); await f.service.confirm(f.token('confirmation'));
@@ -343,9 +316,9 @@ test('HTTP guards reject missing consent and cross-origin requests; GET never ch
   const oldEnv = { ...process.env }; const oldFetch = global.fetch; const calls = [];
   try {
     Object.assign(process.env, { GUIDE_ENABLED: 'true', GUIDE_ALLOWED_ORIGIN: 'https://guide.example.test', GUIDE_BLOB_PATH: 'test.pdf', GUIDE_TOKEN_SECRET: 's'.repeat(40),
-      UPSTASH_REDIS_REST_URL: 'https://redis.example.invalid', UPSTASH_REDIS_REST_TOKEN: 'test', GOOGLE_SHEETS_ID: 'test', GOOGLE_SERVICE_ACCOUNT_EMAIL: 'test@example.test', GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY: 'fake-test-key' });
+      GOOGLE_SHEETS_ID: 'test', GOOGLE_SERVICE_ACCOUNT_EMAIL: 'test@example.test', GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY: 'fake-test-key' });
     global.fetch = async (url, init) => {
-      calls.push(String(url)); assert.equal(String(url), 'https://redis.example.invalid');
+      calls.push(String(url));
       return Response.json({ result: 1 });
     };
     const { capture, landing, perform, html } = load('http');
@@ -381,6 +354,6 @@ test('HTTP guards reject missing consent and cross-origin requests; GET never ch
     assert.equal((await capture(request({email:'not-an-email',consentimento:true}))).status,400);
     const invalid=new Request('https://guide.example.test/guia/confirmar',{method:'POST',headers:{origin:'https://guide.example.test','content-type':'application/x-www-form-urlencoded'},body:'token=invalid'});
     assert.equal((await perform(invalid,'confirm')).status,400);
-    assert.ok(calls.every(url=>url==='https://redis.example.invalid'));
+    assert.deepEqual(calls, []);
   } finally { global.fetch=oldFetch; for(const k of Object.keys(process.env)) if(!(k in oldEnv)) delete process.env[k]; Object.assign(process.env,oldEnv); }
 });

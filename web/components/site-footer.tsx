@@ -19,6 +19,7 @@ export function SiteFooter() {
             <strong>Informações</strong>
             <Link href="/privacidade">Privacidade</Link>
             <Link href="/termos">Termos de uso</Link>
+            <a href="mailto:contato@b2bnutris.com">Contato</a>
           </nav>
         </div>
         <div className="foundation-footer__bottom">

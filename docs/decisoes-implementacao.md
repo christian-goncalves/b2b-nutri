@@ -106,6 +106,16 @@ Esta decisão substitui especificamente o double opt-in descrito em `roteiro.md`
 - A confirmação do navegador deve ser idempotente. Falhas no envio do PDF, na leitura do corpo ou na confirmação posterior não podem ser confundidas com expiração ou limite. Não gravar tokens ou URLs assinadas em logs.
 - Não definir nem iniciar retenção para o histórico de downloads nesta etapa. Preservar os registros existentes; apresentar as opções de retenção para decisão posterior.
 
+### Simplificação do fluxo do guia sem Redis — 2026-12-02
+
+- O estado operacional do guia permanece no Google Sheets, nas abas `Guia Antes da Consulta` e `Guia Estado`. Remover Upstash Redis do runtime do guia, incluindo a trava por endereço e o limite de pedidos por IP.
+- Não alterar o fluxo de newsletter ou contato. As variáveis Redis permanecem necessárias para esses outros formulários; não removê-las da Vercel ou do projeto nesta decisão.
+- Manter validação de origem e campos, consentimento obrigatório, chave de idempotência, limite de novos pedidos por endereço, confirmação por e-mail e envio da mensagem de entrega.
+- Não usar contagem de download para bloquear acesso permanente. Os links novos continuam permanentes e revogáveis; os links legados que ainda estejam representados em Sheets mantêm validade e limite antigos.
+- A gravação no Sheets deixa de ser serializada por lock distribuído. O responsável aceitou o risco de operações simultâneas no mesmo endereço poderem ler e sobrescrever estado concorrente; a sequência normal de uma operação por vez permanece o fluxo esperado.
+- A decisão substitui, somente para o fluxo do guia, a exigência de rate limit com armazenamento compartilhado do CP-05 e a trava Redis descrita anteriormente em `docs/especificacao-fluxo-guia-email.md`. Não reabre nem altera o escopo aprovado do CP-05 para newsletter e contato.
+- Production foi consultada em modo somente leitura: `GUIDE_SHEETS_SOURCE_OF_TRUTH=true` e deployment `READY` no commit `786973b3c081cfbcf9f3145deecb23e5f3e256b3`. A DB Upstash consultada não apresentou chaves do padrão do guia, mas não foi possível confirmar que ela corresponde exatamente às credenciais conectadas à Vercel. Nenhum dado ou serviço externo foi alterado.
+
 ### Privacidade e qualidade
 
 - Adotar WCAG 2.2 nível AA como critério de qualidade para a interface e o leitor.

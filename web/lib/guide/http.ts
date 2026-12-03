@@ -1,4 +1,3 @@
-import { UpstashFormStateStore, upstashConfig } from "../forms/shared-kv";
 import { createHash } from "node:crypto";
 import { GuideError, readToken, type TokenKind } from "./model";
 import { guideService, guideSettings } from "./runtime";
@@ -66,10 +65,6 @@ export async function capture(request: Request) {
   try {
     sameOrigin(request);
     if (request.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json") throw new GuideError(415, "Conteúdo inválido.");
-    const ip = process.env.NODE_ENV === "development" ? "guide-local" : request.headers.get("x-real-ip");
-    if (!ip) throw new GuideError(503, "Não foi possível validar a solicitação.");
-    const rate = new UpstashFormStateStore(upstashConfig());
-    if (await rate.consumeRateLimit(`guide:${ip}`) > 5) throw new GuideError(429, "Limite de pedidos atingido. Tente novamente em 15 minutos.");
     let data: unknown;
     try { data = JSON.parse(await boundedBody(request)); } catch (error) { if (error instanceof GuideError) throw error; throw new GuideError(400, "Dados inválidos."); }
     if (!data || typeof data !== "object" || Array.isArray(data)) throw new GuideError(400, "Dados inválidos.");

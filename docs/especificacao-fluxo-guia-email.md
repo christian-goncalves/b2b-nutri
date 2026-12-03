@@ -228,6 +228,12 @@ O responsável decidiu que o Sheets será a fonte de verdade do guia. A aba vis�
 
 A aba técnica `Guia Estado` foi criada com os cabeçalhos `subject` e `state_json`, confirmados por leitura da API. O responsável excluiu os registros de teste da aba visível; o estado correspondente foi removido do Redis. Uma nova solicitação de teste gerou outra linha e um estado no adaptador anterior; após autorização do responsável, a linha foi excluída e o estado removido. As duas abas estavam sem registros na conferência final. O ambiente local usa `GUIDE_SHEETS_SOURCE_OF_TRUTH=true`. Os 23 testes isolados do guia, a verificação de tipos e o build passaram, mas ainda não houve novo teste integrado de pedido, confirmação e download com o Sheets como fonte de verdade. A supressão antiga da newsletter não foi alterada.
 
+### Decisão posterior: retirar Redis do fluxo do guia — 2026-12-02
+
+O estado do guia continua nas abas `Guia Antes da Consulta` e `Guia Estado`. O runtime do guia não usa mais Redis para ler estado, coordenar operações ou limitar pedidos por IP. O limite de novos pedidos por endereço, a idempotência, a validação de origem e a confirmação de e-mail permanecem. Newsletter e contato continuam usando a integração Redis compartilhada já existente. A remoção do lock permite que operações concorrentes no mesmo endereço leiam ou sobrescrevam estado uma da outra; o responsável aceitou esse risco para simplificar o fluxo.
+
+Links legados que ainda tenham estado no Sheets continuam seguindo sua janela e o limite anterior. Esta mudança não converte estados existentes em acessos permanentes e não altera o estado externo. A evidência atual de Production indica `GUIDE_SHEETS_SOURCE_OF_TRUTH=true`; uma consulta read-only à DB Upstash indicada anteriormente encontrou zero chaves do padrão do guia, mas não comprovou que essa seja a DB conectada às variáveis protegidas da Vercel.
+
 ## 12. Decisão posterior sobre recadastro e descadastro do guia
 
 Em 2026-11-30, o responsável definiu que cada novo envio aceito do formulário, que exige autorização explícita, representa um novo consentimento para este fluxo. A decisão substitui as frases anteriores das seções 6.1 e 7 que impediam a reativação após descadastro. A decisão de implementação correspondente está em [decisoes-implementacao.md](decisoes-implementacao.md#decisao-posterior-sobre-recadastro-de-novidades-no-guia-2026-11-30).

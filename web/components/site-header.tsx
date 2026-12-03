@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { MobileMenu } from "./mobile-menu";
 
@@ -72,7 +73,15 @@ export function SiteHeader() {
     >
       <div className="site-container foundation-header__inner">
         <Link className="foundation-brand" href="/" aria-label="B2B Nutris — início">
-          <span>B2B NUTRIS</span>
+          <Image
+            className="foundation-brand__logo"
+            src="/images/logo.png"
+            alt=""
+            width={1254}
+            height={1254}
+            priority
+          />
+          <span className="foundation-brand__name">B2B Nutris</span>
         </Link>
 
         <nav className="foundation-nav" aria-label="Navegação principal">

@@ -1,7 +1,6 @@
 import { get, head } from "@vercel/blob";
 import { Sheets, sheetsConfig } from "../forms/sheets";
-import { upstashConfig } from "../forms/shared-kv";
-import { GuideRedisStore, GuideSheetStore } from "./store";
+import { GuideSheetStore } from "./store";
 import { GuideSheets } from "./projection";
 import { GuideService } from "./service";
 import { sendGuideMail } from "./email";
@@ -18,10 +17,8 @@ export function guideSettings() {
 }
 export function guideService() {
   const config = guideSettings();
-  const redis = upstashConfig();
   const sheet = new GuideSheets(new Sheets(sheetsConfig()));
-  const legacy = new GuideRedisStore(redis, fetch, state => sheet.readAdmin(state));
-  const store = process.env.GUIDE_SHEETS_SOURCE_OF_TRUTH === "true" ? new GuideSheetStore(redis, sheet) : legacy;
+  const store = new GuideSheetStore(sheet);
   return new GuideService({
     store, sheet,
     send: sendGuideMail, origin: config.origin, secret: config.secret,

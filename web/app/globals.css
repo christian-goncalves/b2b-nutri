@@ -48,10 +48,25 @@ summary:focus-visible {
 .foundation-brand {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--space-6px);
   color: var(--color-text-on-dark);
   font-weight: var(--weight-bold);
   text-decoration: none;
+}
+
+.foundation-brand__logo {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 50px;
+  max-height: 50px;
+  object-fit: contain;
+}
+
+.foundation-brand__name {
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1;
 }
 
 .foundation-nav {
@@ -926,6 +941,15 @@ summary:focus-visible {
 
   .foundation-brand {
     font-size: 0.8em;
+  }
+
+  .foundation-brand__logo {
+    max-width: 35px;
+    max-height: 35px;
+  }
+
+  .foundation-brand__name {
+    font-size: 15px;
   }
 
   .foundation-nav {

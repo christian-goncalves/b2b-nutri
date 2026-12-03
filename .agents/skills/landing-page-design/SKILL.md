@@ -62,17 +62,29 @@ Usar esta ordem como **briefing comercial**, não como licença para reconstruir
 
 10. **Contato:** preservar o fragmento `/#contato`; exibir **“WhatsApp: em breve”** e **“Instagram: em breve”** sem links ativos.
 11. **CTA final:** reforçar o convite para receber gratuitamente o guia.
-12. **Amostras gratis:** feito
 13. **Fundo:**
 
 <!--  -->
-14. **Categorias e sub:** - remover filtro de subcategorias
 <!--  -->
 15. **Email e captação:** - verificar em prod
 16. **Hotmart:** CNPJ
 17. **Preços dos e-books site psicopedagoga:**
-18. **Adaptar a capa e mais duas paginas:**
 19. **dissolver quando a pagina vai aparecendo:**
+
+20. **email em prod:**
+### Depende de você
+
+- Confirmar que o PDF está no Blob privado e informar o caminho exato do arquivo.
+- Confirmar se `GUIDE_SHEETS_SOURCE_OF_TRUTH` deve ser `true` em Production.
+- Autorizar que eu configure as variáveis na Vercel e faça um novo deploy.
+- Para testar o envio real, indicar um e-mail de teste e autorizar a gravação do pedido em Production. Não envie segredos pelo chat.
+
+### Depende de mim
+
+- Configurar `GUIDE_ENABLED=true`, `GUIDE_ALLOWED_ORIGIN=https://b2bnutris.com` e `GUIDE_BLOB_PATH` com o caminho confirmado.
+- Verificar se `FORMS_UNSUBSCRIBE_SECRET` atende ao mínimo de 32 caracteres; se não, configurar `GUIDE_TOKEN_SECRET`.
+- Configurar a seleção do armazenamento conforme sua decisão.
+- Fazer o novo deploy e verificar o fluxo autorizado, sem expor valores secretos.
 
 ### Questionario aos nutricionistas
 
