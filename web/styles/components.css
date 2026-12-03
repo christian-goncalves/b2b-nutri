@@ -501,7 +501,7 @@ body { background: var(--color-background-page); }
 }
 .home-final-cta__container {
   position: relative;
-  z-index: 2;
+  z-index: 1;
   width: 100%;
   max-width: 1180px;
   margin-inline: auto;
