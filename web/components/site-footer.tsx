@@ -17,7 +17,7 @@ export function SiteFooter() {
           </nav>
           <nav className="foundation-footer__links" aria-label="Informações institucionais">
             <strong>Informações</strong>
-            <Link href="/privacidade">Privacidade</Link>
+            <Link href="/privacidade">Política de privacidade</Link>
             <Link href="/termos">Termos de uso</Link>
             <a href="mailto:contato@b2bnutris.com">Contato</a>
           </nav>
