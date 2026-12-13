@@ -8,6 +8,7 @@ import { ebooks } from "@/data/home-books";
 import { createPageMetadata } from "@/lib/seo";
 import { getAuthorizedSamplePath } from "@/lib/sample-pdf";
 import type { HomeBook } from "@/types/home-book";
+import { EbookPurchaseCta } from "@/components/ebook-purchase-cta";
 
 export const dynamicParams = false;
 
@@ -96,14 +97,10 @@ export default async function EbookDetailPage({ params }: EbookPageProps) {
 
               {ebook.audience && <p className="product-detail__audience"><strong>Indicado para:</strong> {ebook.audience}</p>}
 
-              {ebook.hotmartUrl ? (
-                <a className="btn btn--primary btn--lg" href={ebook.hotmartUrl} target="_blank" rel="noreferrer">
-                  COMPRAR NA HOTMART
-                </a>
-              ) : ebook.isFree ? (
+              {ebook.isFree ? (
                 <p className="product-detail__free" role="status">Material gratuito para nutricionistas.</p>
               ) : (
-                <p className="product-detail__pending" role="status">O link individual de compra na Hotmart ainda não foi informado.</p>
+                <EbookPurchaseCta book={ebook} size="large" />
               )}
             </div>
           </div>

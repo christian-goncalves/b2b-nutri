@@ -263,6 +263,7 @@ body { background: var(--color-background-page); }
 .guide-form--compact .btn { min-height: var(--control-md); }
 .btn--wine { background: var(--color-brand-primary); color: var(--color-text-on-dark); }
 .btn--wine:hover:not(:disabled) { background: var(--color-primary-hover); }
+.ebook-purchase-cta:disabled { background: var(--color-brand-primary); color: var(--color-text-on-dark); border-color: transparent; cursor: not-allowed; }
 .home-sticky-cta { display: none; }
 .home-sticky-cta--visible { display: flex; }
 .home-sticky-cta__copy { display: grid; min-width: 0; line-height: 1.25; }
@@ -330,7 +331,7 @@ body { background: var(--color-background-page); }
 .book-cover--olive { background:linear-gradient(160deg,var(--color-brand-olive),var(--color-brand-primary)); }
 .book-cover--coral { background:linear-gradient(160deg,var(--color-brand-coral),var(--color-brand-primary)); }
 .book-card .card__body { gap:var(--space-3); }
-.book-card .card__action { margin-top:auto; padding-top:0; border:0; }
+.book-card .card__action { display:flex; flex-direction:column; gap:var(--space-2); margin-top:auto; padding-top:0; border:0; }
 .book-card .btn { width:100%; border-radius:999px; box-shadow:var(--shadow-card-hover); }
 
 /* 03. About author with nested cream newsletter */

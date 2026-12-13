@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getSiteOrigin, isProductionIndexingEnabled } from "@/lib/seo";
@@ -51,6 +52,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" data-scroll-behavior="smooth">
+      <GoogleTagManager gtmId="GTM-5CVHGKN8" />
       <body className={`${inter.variable} ${playfair.variable}`}>
         <SiteHeader />
         {children}

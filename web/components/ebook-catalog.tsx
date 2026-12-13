@@ -8,9 +8,10 @@ import type { HomeBook } from "@/types/home-book";
 type EbookCatalogProps = {
   books: HomeBook[];
   categories: ContentCategoryId[];
+  purchaseMode?: boolean;
 };
 
-export function EbookCatalog({ books, categories }: EbookCatalogProps) {
+export function EbookCatalog({ books, categories, purchaseMode = false }: EbookCatalogProps) {
   const [selectedCategory, setSelectedCategory] = useState<ContentCategoryId | "Todos">("Todos");
   const visibleBooks = useMemo(
     () => selectedCategory === "Todos" ? books : books.filter((book) => book.category === selectedCategory),
@@ -35,7 +36,9 @@ export function EbookCatalog({ books, categories }: EbookCatalogProps) {
       </div>
       {visibleBooks.length > 0 ? (
         <div className="book-grid">
-          {visibleBooks.map((book) => <BookCard key={book.id} book={book} headingLevel="h2" />)}
+          {visibleBooks.map((book) => (
+            <BookCard key={book.id} book={book} headingLevel="h2" purchaseMode={purchaseMode} />
+          ))}
         </div>
       ) : (
         <p className="catalog-browser__empty">Ainda não há materiais publicados nesta categoria.</p>

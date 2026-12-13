@@ -295,7 +295,7 @@ export default function HomePage() {
             buttonVariant="wine"
             label="Quero meu e-book"
           />
-          <span className="home-final-cta__note">Guia gratuito · confirme seu e-mail para receber</span>
+          <span className="home-final-cta__note">Receba gratuitamente o e-book Antes da Consulta.</span>
         </div>
         <div className="home-final-cta__hills" aria-hidden="true">
           <svg viewBox="0 0 1440 320" preserveAspectRatio="none">

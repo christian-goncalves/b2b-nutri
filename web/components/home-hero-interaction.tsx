@@ -54,7 +54,7 @@ export function HomeHeroInteraction() {
         </div>
         <Link
           className="btn btn--primary home-hero__cta"
-          href="/ebooks"
+          href="/ebooks/comprar-ebook"
           tabIndex={showStickyLink ? 0 : -1}
         >
           Comprar e-book

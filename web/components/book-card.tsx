@@ -2,8 +2,18 @@ import { getContentCategory } from "@/data/content-taxonomy";
 import Image from "next/image";
 import Link from "next/link";
 import type { HomeBook } from "@/types/home-book";
+import { GuideCaptureAction } from "@/components/guide-capture-action";
+import { EbookPurchaseCta } from "@/components/ebook-purchase-cta";
 
-export function BookCard({ book, headingLevel = "h3" }: { book: HomeBook; headingLevel?: "h2" | "h3" }) {
+export function BookCard({
+  book,
+  headingLevel = "h3",
+  purchaseMode = false,
+}: {
+  book: HomeBook;
+  headingLevel?: "h2" | "h3";
+  purchaseMode?: boolean;
+}) {
   const href = `/ebooks/${book.slug}`;
   const Heading = headingLevel;
   return (
@@ -16,9 +26,23 @@ export function BookCard({ book, headingLevel = "h3" }: { book: HomeBook; headin
         <Heading className="card__title"><Link href={href}>{book.title}</Link></Heading>
         <p className="card__desc">{book.description}</p>
         <div className="card__action">
-          <Link href={href} className="btn btn--primary">
-            Ver e-book
-          </Link>
+          {purchaseMode ? (
+            book.isFree ? (
+              <GuideCaptureAction
+                buttonId={`download-guide-${book.slug}`}
+                dialogId={`download-guide-dialog-${book.slug}`}
+                buttonClassName="ebook-download-cta"
+                buttonVariant="wine"
+                label="BAIXAR E-BOOK"
+              />
+            ) : (
+              <EbookPurchaseCta book={book} />
+            )
+          ) : (
+            <Link href={href} className="btn btn--primary">
+              Ver e-book
+            </Link>
+          )}
         </div>
       </div>
     </article>
